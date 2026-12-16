@@ -3,21 +3,21 @@
   "initialized_at": "2026-12-16T15:00:00Z",
   "sources": {
     "diplo-china-16a": {
-      "hash": "c95b8a61da3cc0a78e40cef2d2b57fffe126bc3e39c13f6193eee4033ae670c1",
-      "updated_at": "2026-12-16T16:07:41Z"
+      "hash": "ec53dc854e05f7479ddccec91ffb1e9ba7a2734af2f48fa4c7e98c70a53d7148",
+      "updated_at": "2026-12-16T16:09:54Z"
     },
     "make-it-in-germany-ausbildung": {
-      "hash": "ec33141d669e932515dac6c584a6dfc8df8a34d385458485a17e3ff536ac9e9a",
-      "updated_at": "2026-12-16T16:07:41Z"
+      "hash": "528cdd40d3e526e59cf74ac40f72069ea4a625b283fcf639f2e69d4650675a45",
+      "updated_at": "2026-12-16T16:09:54Z"
     },
     "tvaoed-azubi-salary": {
-      "hash": "4f844c465a0b4ad96e179d4631fdf23285585dc441d07117b4cd97e986ccd715",
-      "updated_at": "2026-12-16T16:07:41Z"
+      "hash": "3cbd4fcca85886245fdaf944794356b2d923d07a4fa38dd1652034b35918a7fb",
+      "updated_at": "2026-12-16T16:09:54Z"
     },
     "bibb-tarif-verguetung": {
-      "hash": "e8e3587ff40dfbcbb28f7a6add6ddbb0419e7a35e42b238c7a4e60dc9f949e5b",
-      "updated_at": "2026-12-16T16:07:41Z"
+      "hash": "340ef498d55f225766bd0ce421dc70adbc7c2ce5f8a3ff86fef589f4a11a6209",
+      "updated_at": "2026-12-16T16:09:54Z"
     }
   },
-  "updated_at": "2026-12-16T16:07:41Z"
+  "updated_at": "2026-12-16T16:09:54Z"
 }

@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_checked_at": "2026-12-16T16:07:41Z",
-    "overall_status": "normal",
-    "overall_status_label": "正常 · §16a 免自保金基准未见突变",
+    "last_checked_at": "2026-12-16T16:09:54Z",
+    "overall_status": "changed",
+    "overall_status_label": "检测到 3 项政策/薪资页面新变动 · 请核查",
     "redline_brutto_eur": 1048,
     "redline_netto_eur": 822,
     "budget_rmb_range": "30,000 – 40,000 RMB",
@@ -15,9 +15,9 @@
       "de_name": "Auswärtiges Amt China – Nationales Visum Berufsausbildung (§16a)",
       "url": "https://china.diplo.de/cn-zh/service/visa-einreise",
       "focus_metric": "免自保金最低月薪线：≥ 1,048 € 税前 / ≥ 822 € 净收入",
-      "last_checked_at": "2026-12-16T16:07:41Z",
-      "last_status": "baseline_created",
-      "content_hash": "c95b8a61da3cc0a7"
+      "last_checked_at": "2026-12-16T16:09:54Z",
+      "last_status": "unchanged",
+      "content_hash": "ec53dc854e05f747"
     },
     {
       "id": "make-it-in-germany-ausbildung",
@@ -25,9 +25,9 @@
       "de_name": "Make it in Germany – Visum zur Berufsausbildung",
       "url": "https://www.make-it-in-germany.com/de/visum-aufenthalt/arten/berufsausbildung",
       "focus_metric": "联邦生活费基准（BAföG 挂钩）与每周最多 20 小时兼职许可条款",
-      "last_checked_at": "2026-12-16T16:07:41Z",
-      "last_status": "baseline_created",
-      "content_hash": "ec33141d669e9325"
+      "last_checked_at": "2026-12-16T16:09:54Z",
+      "last_status": "changed",
+      "content_hash": "528cdd40d3e526e5"
     },
     {
       "id": "tvaoed-azubi-salary",
@@ -35,9 +35,9 @@
       "de_name": "TVAöD-BBiG / TVAöD-Pflege Ausbildungsvergütung",
       "url": "https://oeffentlicher-dienst.info/tvoed/bund/azubi.html",
       "focus_metric": "公立医院 MTR/MTL/OTA/ATA/Pflege 首年税前薪资（当前 > 1,215 €）",
-      "last_checked_at": "2026-12-16T16:07:41Z",
-      "last_status": "baseline_created",
-      "content_hash": "4f844c465a0b4ad9"
+      "last_checked_at": "2026-12-16T16:09:54Z",
+      "last_status": "changed",
+      "content_hash": "3cbd4fcca8588624"
     },
     {
       "id": "bibb-tarif-verguetung",
@@ -45,12 +45,57 @@
       "de_name": "BIBB – Tarifliche Ausbildungsvergütungen",
       "url": "https://www.bibb.de/ausbildungplus/de/index.php",
       "focus_metric": "金属电气（医械工业）与公共服务行业全国首年均薪动态",
-      "last_checked_at": "2026-12-16T16:07:41Z",
-      "last_status": "baseline_created",
-      "content_hash": "e8e3587ff40dfbcb"
+      "last_checked_at": "2026-12-16T16:09:54Z",
+      "last_status": "changed",
+      "content_hash": "340ef498d55f2257"
     }
   ],
   "updates": [
+    {
+      "id": "POL-DIFF-20261216160956-make-it-in-germany-ausbildung",
+      "source_id": "make-it-in-germany-ausbildung",
+      "source_name": "Make it in Germany · 双元制签证与资金证明标准",
+      "source_url": "https://www.make-it-in-germany.com/de/visum-aufenthalt/arten/berufsausbildung",
+      "detected_at": "2026-12-16T16:09:54Z",
+      "risk_level": "medium",
+      "data_origin": "live_diff",
+      "ai_status": "rule_fallback:no_api_key",
+      "zh_title": "检测到「Make it in Germany · 双元制签证与资金证明标准」页面正文更新（规则引擎摘要）",
+      "zh_change_summary": "系统通过快照哈希与 difflib 检测到官方页面正文发生实质文本变更（当前未启用 Gemini 或处于降级模式，请展开下方 Diff 原文核查关键数字）。",
+      "bme_impact_assessment": "请重点核查 Diff 中是否涉及 §16a 免自保金标准（当前基线 1048 € 税前 / 822 € 净收入）、B1/B2 语言证书要求或 TVAöD 学徒首年津贴金额。",
+      "action_required": "点击来源直达链接比对官方原文，或将下方 Diff 片段复制至 Gemini 网页版进行深度解读。",
+      "diff_preview": "--- previous_snapshot\n+++ current_snapshot\n@@ -1,4 +1,3 @@\n-Radware Page\n Verifying your browser before proceeding...\n Incident ID:\n-ef1a8be3-dy0y-477a-a787-981c06b9343b\n+225cc6f8-dy0y-4547-8adb-f67cdb2d7579"
+    },
+    {
+      "id": "POL-DIFF-20261216160957-tvaoed-azubi-salary",
+      "source_id": "tvaoed-azubi-salary",
+      "source_name": "Öffentlicher-Dienst.Info · 公立医院学徒集体薪资表 TVAöD",
+      "source_url": "https://oeffentlicher-dienst.info/tvoed/bund/azubi.html",
+      "detected_at": "2026-12-16T16:09:54Z",
+      "risk_level": "low",
+      "data_origin": "live_diff",
+      "ai_status": "rule_fallback:no_api_key",
+      "zh_title": "检测到「Öffentlicher-Dienst.Info · 公立医院学徒集体薪资表 TVAöD」页面正文更新（规则引擎摘要）",
+      "zh_change_summary": "系统通过快照哈希与 difflib 检测到官方页面正文发生实质文本变更（当前未启用 Gemini 或处于降级模式，请展开下方 Diff 原文核查关键数字）。",
+      "bme_impact_assessment": "请重点核查 Diff 中是否涉及 §16a 免自保金标准（当前基线 1048 € 税前 / 822 € 净收入）、B1/B2 语言证书要求或 TVAöD 学徒首年津贴金额。",
+      "action_required": "点击来源直达链接比对官方原文，或将下方 Diff 片段复制至 Gemini 网页版进行深度解读。",
+      "diff_preview": "--- previous_snapshot\n+++ current_snapshot\n@@ -1,11 +1,11 @@\n-ffentlicher-Dienst.Info - TVoeD - Auszubildende\n-TVD\n+Startseite\n+TVöD\n Bund\n Archiv\n-Tarifvertrge\n-Kommunen&nbsp;\n-TVD-SuE\n-TVD-P\n-TVD-S\n-TVD-E/F/V\n+Tarifverträge\n+Kommunen\n+TVöD-SuE\n+TVöD-P\n+TVöD-S\n+TVöD-E/F/V\n TV-N\n@@ -16,11 +16,8 @@\n Beamte\n-rzte\n-&nbsp;\n-Kirchen,&nbsp;Wohlfahrt\n+Ärzte\n+Kirchen, Wohlfahrt\n Sozialversicherungen\n-weitere&nbsp;Tarifvertrge\n-&nbsp;\n+weitere Tarifverträge\n Stellenanzeigen\n Service\n-&nbsp;\n Forum\n@@ -29,50 +26,8 @@\n Datenschutzeinstellungen\n-&nbsp;\n... (共 193 行变更，已截断展示前 40 行)"
+    },
+    {
+      "id": "POL-DIFF-20261216160958-bibb-tarif-verguetung",
+      "source_id": "bibb-tarif-verguetung",
+      "source_name": "BIBB 联邦职教所 · 全国集体协议学徒津贴统计",
+      "source_url": "https://www.bibb.de/ausbildungplus/de/index.php",
+      "detected_at": "2026-12-16T16:09:54Z",
+      "risk_level": "medium",
+      "data_origin": "live_diff",
+      "ai_status": "rule_fallback:no_api_key",
+      "zh_title": "检测到「BIBB 联邦职教所 · 全国集体协议学徒津贴统计」页面正文更新（规则引擎摘要）",
+      "zh_change_summary": "系统通过快照哈希与 difflib 检测到官方页面正文发生实质文本变更（当前未启用 Gemini 或处于降级模式，请展开下方 Diff 原文核查关键数字）。",
+      "bme_impact_assessment": "请重点核查 Diff 中是否涉及 §16a 免自保金标准（当前基线 1048 € 税前 / 822 € 净收入）、B1/B2 语言证书要求或 TVAöD 学徒首年津贴金额。",
+      "action_required": "点击来源直达链接比对官方原文，或将下方 Diff 片段复制至 Gemini 网页版进行深度解读。",
+      "diff_preview": "--- previous_snapshot\n+++ current_snapshot\n@@ -1,9 +1,5 @@\n-Startseite | AusbildungPlus\n-Zur Hauptnavigation springen\n-Zum Seiteninhalt springen\n-BP:\n AusbildungPlus\n-Portal f&uuml;r duales Studium und Zusatzqualifikationen in der beruflichen Erstausbildung\n-Duale Studieng&auml;nge immer beliebter\n-Der Aufw&auml;rtstrend bei den dualen Studieng&auml;ngen h&auml;lt weiterhin an: Die Auswertung der BIBB-Datenbank „AusbildungPlus“ zum Stichtag 28. Februar 2024 ergab, dass 1.824 duale Studieng&auml;nge erfasst waren. Im Vergleich zum Jahr 2022 kann demnach ein Zuwachs von rund 4 Prozent verzeichnet werden.\n+Portal für duales Studium und Zusatzqualifikationen in der beruflichen Erstausbildung\n+Duale Studiengänge immer beliebter\n+Der Aufwärtstrend bei den dualen Studiengängen hält weiterhin an: Die Auswertung der BIBB-Datenbank „AusbildungPlus“ zum Stichtag 28. Februar 2024 ergab, dass 1.824 duale Studiengänge erfasst waren. Im Vergleich zum Jahr 2022 kann demnach ein Zuwachs von rund 4 Prozent verzeichnet werden.\n weiterlesen\n@@ -11,5 +7,3 @@\n Ausbildungplus in Zahlen und Downloads\n-Download\n Zusatzqualifikationen in Zahlen 2025 (PDF, 1.1 MB)\n-Download\n Download\n@@ -17,5 +11,3 @@\n Download\n-Download\n AusbildungPlus Folder (PDF, 1.7 MB)\n-Download\n Download\n@@ -23,5 +15,3 @@\n Download\n-Download\n Duales Studium in Zahlen 2022 (PDF, 675 KB)\n-Download\n Download\n@@ -29,5 +19,3 @@\n Download\n-Download\n Zusatzqualifikationen in Zahlen 2019: Sonderauswertung der Kammerangebote (PDF, 933 KB)\n-Download\n Download\n@@ -35,8 +23,5 @@\n... (共 135 行变更，已截断展示前 40 行)"
+    },
     {
       "id": "POL-BASE-202612-01",
       "source_id": "diplo-china-16a",
