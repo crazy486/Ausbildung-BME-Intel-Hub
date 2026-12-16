@@ -1,0 +1,23 @@
+{
+  "description": "网页纯文本快照元数据索引。GitHub Actions 运行 scripts/watch_policies.py 时会将各监控源清洗后的纯文本保存至此目录（*.txt）进行 SHA-256 与 difflib 增量对比。",
+  "initialized_at": "2026-12-16T15:00:00Z",
+  "sources": {
+    "diplo-china-16a": {
+      "hash": "c95b8a61da3cc0a78e40cef2d2b57fffe126bc3e39c13f6193eee4033ae670c1",
+      "updated_at": "2026-12-16T16:07:41Z"
+    },
+    "make-it-in-germany-ausbildung": {
+      "hash": "ec33141d669e932515dac6c584a6dfc8df8a34d385458485a17e3ff536ac9e9a",
+      "updated_at": "2026-12-16T16:07:41Z"
+    },
+    "tvaoed-azubi-salary": {
+      "hash": "4f844c465a0b4ad96e179d4631fdf23285585dc441d07117b4cd97e986ccd715",
+      "updated_at": "2026-12-16T16:07:41Z"
+    },
+    "bibb-tarif-verguetung": {
+      "hash": "e8e3587ff40dfbcbb28f7a6add6ddbb0419e7a35e42b238c7a4e60dc9f949e5b",
+      "updated_at": "2026-12-16T16:07:41Z"
+    }
+  },
+  "updated_at": "2026-12-16T16:07:41Z"
+}

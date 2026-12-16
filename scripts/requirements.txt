@@ -1,0 +1,4 @@
+# 官方新版 Google GenAI SDK（严禁使用已废弃的 google-generativeai）
+google-genai>=1.0.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0

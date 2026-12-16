@@ -1,0 +1,18 @@
+# Ausbildung-BME-Hub (德国双元制生医工个人情报中枢)
+
+> 面向国内生物医学工程（Biomedical Engineering, BME）本科在读生的德国双元制职业培训（Ausbildung）零成本纯 DIY 申请情报导航、§16a 免自保金政策变动监控、联邦就业局对口岗位雷达与外部 AI Agent（Gemini / NotebookLM）协作中枢。
+
+## 核心业务约束与风控基线 (Domain Rules)
+
+- 目标路径：德国企业/公立大学医院双元制职业培训（Ausbildung），非 Duales Studium，零中介费纯 DIY。
+- §16a 免自保金薪资红线：培训首年税前月薪 >= 1048 EUR（或净收入 >= 822 EUR），免冻结 Sperrkonto 自保金。
+- 启动资金底线：总预算控制在 30,000 – 40,000 RMB。
+- 18 个月时间轴：第 10 个月末达标德语 B1（秋招网申），第 14 个月末达标德语 B2（正式合同与签证）。
+- 核心对口方向：公立/大学医院医疗技术岗（MTR / MTL / OTA / ATA，TVAöD 高津贴）、医械工业企业岗（Mechatroniker / Elektroniker für Geräte und Systeme / Industriemechaniker / Feinwerkmechaniker，限定 Medizintechnik 领域）、高津贴保底方向（Pflegefachmann/-frau）。
+
+## Agent 可读静态情报接口 (Static Intelligence Endpoints)
+
+- [最新结构化情报周报 (Markdown)](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/exports/latest_briefing.md): 汇总最新 §16a 签证与 TVAöD 薪资监控结论、本期高匹配 BME 双元制岗位清单及阶段行动建议，适合直接导入 NotebookLM 或喂给 Gemini Gem 做参谋复盘。
+- [BME 双元制岗位雷达数据库 (JSON, 当前 65 条)](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/data/jobs.json): 对接德国联邦就业局 Jobsuche API (angebotsart=4) 并经 Gemini 清洗的结构化岗位列表，包含 `category`、`is_public_or_major`、`bme_match_score` (1-10)、`stipend_safety_note`、`zh_summary` 及 `data_origin` (`sample` / `live`)。
+- [政策与集体薪资变动监控日志 (JSON)](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/data/policy_updates.json): 针对德国驻华使馆 §16a 页面、Make it in Germany、Öffentlicher-Dienst.Info (TVAöD) 及 BIBB 的网页快照哈希状态与中文影响评估时间线。
+- [六大官方一手 DIY 渠道门户库 (JSON, 共 29 个入口)](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/data/resources.json): 权威官方签证/认证门户、薪资条例库、免费职位平台、VUD/BVMed/SPECTARIS 医械直投名录、免费德语课程及工会维权入口。

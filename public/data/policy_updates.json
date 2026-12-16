@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "last_checked_at": "2026-12-16T16:07:41Z",
+    "overall_status": "normal",
+    "overall_status_label": "正常 · §16a 免自保金基准未见突变",
+    "redline_brutto_eur": 1048,
+    "redline_netto_eur": 822,
+    "budget_rmb_range": "30,000 – 40,000 RMB",
+    "data_mode": "live_monitored"
+  },
+  "sources": [
+    {
+      "id": "diplo-china-16a",
+      "zh_name": "德国驻华使领馆 · §16a 职业培训签证须知",
+      "de_name": "Auswärtiges Amt China – Nationales Visum Berufsausbildung (§16a)",
+      "url": "https://china.diplo.de/cn-zh/service/visa-einreise",
+      "focus_metric": "免自保金最低月薪线：≥ 1,048 € 税前 / ≥ 822 € 净收入",
+      "last_checked_at": "2026-12-16T16:07:41Z",
+      "last_status": "baseline_created",
+      "content_hash": "c95b8a61da3cc0a7"
+    },
+    {
+      "id": "make-it-in-germany-ausbildung",
+      "zh_name": "Make it in Germany · 双元制签证与资金证明标准",
+      "de_name": "Make it in Germany – Visum zur Berufsausbildung",
+      "url": "https://www.make-it-in-germany.com/de/visum-aufenthalt/arten/berufsausbildung",
+      "focus_metric": "联邦生活费基准（BAföG 挂钩）与每周最多 20 小时兼职许可条款",
+      "last_checked_at": "2026-12-16T16:07:41Z",
+      "last_status": "baseline_created",
+      "content_hash": "ec33141d669e9325"
+    },
+    {
+      "id": "tvaoed-azubi-salary",
+      "zh_name": "Öffentlicher-Dienst.Info · 公立医院学徒集体薪资表 TVAöD",
+      "de_name": "TVAöD-BBiG / TVAöD-Pflege Ausbildungsvergütung",
+      "url": "https://oeffentlicher-dienst.info/tvoed/bund/azubi.html",
+      "focus_metric": "公立医院 MTR/MTL/OTA/ATA/Pflege 首年税前薪资（当前 > 1,215 €）",
+      "last_checked_at": "2026-12-16T16:07:41Z",
+      "last_status": "baseline_created",
+      "content_hash": "4f844c465a0b4ad9"
+    },
+    {
+      "id": "bibb-tarif-verguetung",
+      "zh_name": "BIBB 联邦职教所 · 全国集体协议学徒津贴统计",
+      "de_name": "BIBB – Tarifliche Ausbildungsvergütungen",
+      "url": "https://www.bibb.de/ausbildungplus/de/index.php",
+      "focus_metric": "金属电气（医械工业）与公共服务行业全国首年均薪动态",
+      "last_checked_at": "2026-12-16T16:07:41Z",
+      "last_status": "baseline_created",
+      "content_hash": "e8e3587ff40dfbcb"
+    }
+  ],
+  "updates": [
+    {
+      "id": "POL-BASE-202612-01",
+      "source_id": "diplo-china-16a",
+      "source_name": "德国驻华使领馆 · §16a 职业培训签证须知",
+      "source_url": "https://china.diplo.de/cn-zh/service/visa-einreise/nationales-visum",
+      "detected_at": "2026-12-16T15:00:00Z",
+      "risk_level": "low",
+      "data_origin": "sample_baseline",
+      "ai_status": "sample_curated",
+      "zh_title": "【基线核验】§16a 企业双元制免自保金红线维持 1,048 € 税前 / 822 € 净收入",
+      "zh_change_summary": "初始化基线建立：德国驻华使领馆对企业类职业培训（betriebliche Berufsausbildung）的生活费要求挂钩联邦 BAföG 基准，首年合同税前月薪 ≥ 1,048 欧元（或税后净额 ≥ 822 欧元）即可直接以培训合同作为生活费证明，免开立冻结自保金账户（Sperrkonto）。",
+      "bme_impact_assessment": "对瞄准大学医院（TVAöD 首年 1,215 €–1,340 €）与医械大厂（IG Metall 首年 1,140 €–1,200 €）的 BME 申请者属于重大利好，可 100% 守住 3–4 万 RMB 启动预算底线；但每年秋季德国若调整 BAföG 标准，此红线可能同步微调 30–60 €，需由本监控脚本持续盯防。",
+      "action_required": "网申筛选岗位时坚持将 1,100 € 税前设为安全缓冲线（预留未来 18 个月政策微涨空间）。",
+      "diff_preview": "@@ Baseline Snapshot Initialized @@\n+ Lebensunterhaltssicherung bei betrieblicher Ausbildung (§ 16a AufenthG):\n+ Bruttovergütung mindestens 1.048 EUR/Monat (bzw. 822 EUR netto) -> kein Sperrkonto erforderlich."
+    },
+    {
+      "id": "POL-BASE-202612-02",
+      "source_id": "make-it-in-germany-ausbildung",
+      "source_name": "Make it in Germany · Auslandsportal 电子化递签与 §16a 新政指引",
+      "source_url": "https://www.make-it-in-germany.com/de/visum-aufenthalt/arten/berufsausbildung",
+      "detected_at": "2026-12-10T09:00:00Z",
+      "risk_level": "medium",
+      "data_origin": "sample_baseline",
+      "ai_status": "sample_curated",
+      "zh_title": "【流程提示】外交部 Auslandsportal 线上预审常态化 & 年龄/副业条款放宽核验",
+      "zh_change_summary": "德国外交部领事服务门户（digital.diplo.de）支持在线提交 §16a 职业培训签证电子申请材料进行预审；同时专业人才移民法修订后，职业培训签证持有人每周享有最多 20 小时与培训无关的合法兼职许可。",
+      "bme_impact_assessment": "电子预审显著降低了 DIY 申请者因材料细微缺漏而在柜台往返补件的时间风险；但德国联邦就业局（BA）的预批函（Vorabzustimmung）最好在拿到合同后立即请医院或医械企业 HR 协助向当地劳动局申请，可将国内下签周期压缩至 2–4 周。",
+      "action_required": "在第 14 个月拿到正式 Ausbildungsvertrag 时，主动礼貌请求雇主 HR 同步申请 BA Vorabzustimmung 并使用 Auslandsportal 线上建档。",
+      "diff_preview": "@@ Policy Reference Baseline @@\n+ Online-Antragstellung über das Auslandsportal (digital.diplo.de)\n+ Nebenbeschäftigung bis zu 20 Stunden pro Woche während der qualifizierten Berufsausbildung erlaubt."
+    },
+    {
+      "id": "POL-BASE-202612-03",
+      "source_id": "tvaoed-azubi-salary",
+      "source_name": "Öffentlicher-Dienst.Info · 公立医院 TVAöD 学徒津贴基线",
+      "source_url": "https://oeffentlicher-dienst.info/tvoed/bund/azubi.html",
+      "detected_at": "2026-12-01T08:00:00Z",
+      "risk_level": "low",
+      "data_origin": "sample_baseline",
+      "ai_status": "sample_curated",
+      "zh_title": "【薪资基线】公立医院医疗技术（MTR/MTL/OTA/ATA）与护理学徒薪资稳居安全区",
+      "zh_change_summary": "当前 TVAöD 体系下，公立医疗机构首年学徒税前津贴稳定在 1,218 €（BBiG 一般岗）至 1,340 €+（Pflege/部分临床医技岗）区间，远高于 1,048 € 免自保金门槛，且享有每年年终特别津贴（Jahressonderzahlung）与结业奖励。",
+      "bme_impact_assessment": "证实了「VUD 37 家大学医院 + 市属公立医院集团（如 Vivantes、München Klinik）」是 BME 本科生零自保金赴德最稳健的基本盘。",
+      "action_required": "优先锁定执行 TVAöD / TVA-L / TV-UK / AVR Caritas & Diakonie 集体协议的教学医院。",
+      "diff_preview": "@@ TVAöD Baseline @@\n+ 1. Ausbildungsjahr TVAöD-BBiG / TVAöD-Pflege: > 1.218 EUR - 1.340 EUR brutto/Monat"
+    }
+  ]
+}
