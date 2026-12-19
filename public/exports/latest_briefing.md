@@ -1,7 +1,7 @@
 # Ausbildung-BME-Hub · 留德双元制（BME）最新情报周报
 
-> **生成时间**：2026-12-16 16:10 UTC
-> **数据状态**：`live_and_sample`（BA 实抓岗位：72 条 · 基准示例岗位：11 条）
+> **生成时间**：2026-12-19 05:53 UTC
+> **数据状态**：`live_and_sample`（BA 实抓岗位：108 条 · 基准示例岗位：11 条）
 > **目标画像**：国内生物医学工程（BME）本科在读 · 18 个月毕业倒计时 · 纯 DIY 申请企业/公立大学医院双元制（Ausbildung）
 
 ---
@@ -11,7 +11,7 @@
 - **§16a 免自保金月薪红线**：首年税前 **≥ 1,048 € / 月**（或税后净收入 **≥ 822 € / 月**）。达标可凭培训合同免开立高额冻结自保金账户（Sperrkonto）。
 - **DIY 启动总预算底线**：**30,000 – 40,000 RMB**（覆盖德语考位、公证签证机票、首月合租房押金与生活备用金，拒绝付费中介）。
 - **18 个月备战关键节点**：**第 10 个月末**考出德语 B1（赶秋招网申窗口） → **第 14 个月末**考出德语 B2（换正式合同并走 Auslandsportal 线上递签）。
-- **政策监控总状态**：**检测到 3 项政策/薪资页面新变动 · 请核查**（最近检查：`2026-12-16T16:09:54Z`）。
+- **政策监控总状态**：**正常 · §16a 免自保金基准未见突变**（最近检查：`2026-12-19T05:53:25Z`）。
 
 ---
 
@@ -55,14 +55,14 @@
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 🟢实抓 | **10/10** | `MTR` | [Ausbildung zum Medizinischen Technologen für Radiologie (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/20610-990040449-S)<br/>放射医学技术员（MTR）双元制培训 | **Klinikum Fürth Anstalt des öffentlichen Recht der Stadt Fürth** (Fürth, Bayern, Bayern) | ~1,230 € | 🟢 达标安全 |
 | 🟢实抓 | **10/10** | `MTL` | [Ausbildung zum Medizinischen Technologen für Laboratoriumsanalytik (m/w/d) 2026](https://www.arbeitsagentur.de/jobsuche/jobdetail/14927-i7e5ulv2n9-S)<br/>医学检验分析技术员（MTL）双元制培训 | **Harzklinikum Dorothea Christiane Erxleben GmbH** (Quedlinburg, Sachsen-Anhalt) | ~1,230 € | 🟢 达标安全 |
+| 🟢实抓 | **10/10** | `MTR` | [Ausbildung April 2027 zum/zur Medizinischen Technologen/in - Radiologie (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208953692-S)<br/>放射医学技术员（MTR）双元制培训 | **Schwarzwald-Baar Klinikum Villingen-Schwenningen GmbH** (Villingen-Schwenningen, Baden-Württemberg) | ~1,230 € | 🟢 达标安全 |
 | 🟢实抓 | **10/10** | `MTL` | [Ausbildung zum Medizinischen Technologen (m/w/d) für Laboratoriumsanalytik 2027](https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208143632-S)<br/>医学检验分析技术员（MTL）双元制培训 | **Universitätsklinikum Würzburg** (Würzburg, Bayern) | ~1,230 € | 🟢 达标安全 |
+| 🟢实抓 | **10/10** | `MTR` | [Ausbildung zum Medizinischen Technologen für Radiologie (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003378200-S)<br/>放射医学技术员（MTR）双元制培训 | **Elblandkliniken Stiftung & Co.KG Elblandklinikum Meißen** (Meißen, Sachsen, Sachsen) | ~1,230 € | 🟢 达标安全 |
+| 🟢实抓 | **10/10** | `MTL` | [Ausbildung zur/zum Medizinischen Technologin/Technologen für Laboratoriumsanalytik (m/w/d) 2027](https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1207677334-S)<br/>医学检验分析技术员（MTL）双元制培训 | **Städtisches Klinikum Görlitz gGmbH** (Görlitz, Neiße, Sachsen) | ~1,230 € | 🟢 达标安全 |
 | 🟢实抓 | **10/10** | `MTL` | [Ausbildung zum Medizinischen Technologen (m/w/d) für Laboratoriumsanalytik](https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1207577541-S)<br/>医学检验分析技术员（MTL）双元制培训 | **Universitätsklinikum Würzburg** (Würzburg, Bayern) | ~1,230 € | 🟢 达标安全 |
 | 🟢实抓 | **10/10** | `MTL` | [2027-Auszubildenden zum Medizinischen Technologen (m/w/d) für Laboratoriumsanalytik (MTL)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208448958-S)<br/>医学检验分析技术员（MTL）双元制培训 | **Klinikum Kulmbach Zweckverband** (Kulmbach, Bayern) | ~1,230 € | 🟢 达标安全 |
+| 🟢实抓 | **10/10** | `MTR` | [Ausbildung zum Medizinischen Technologen (m/w/d) für Radiologie](https://www.arbeitsagentur.de/jobsuche/jobdetail/14742-3142723_4080599-S)<br/>放射医学技术员（MTR）双元制培训 | **AMEOS Klinikum Bernburg GmbH** (Bernburg (Saale), Sachsen-Anhalt) | ~1,230 € | 🟢 达标安全 |
 | 🟢实抓 | **10/10** | `MTR` | [Ausbildung zum Medizinischen Technologen (m/w/d) für Radiologie](https://www.arbeitsagentur.de/jobsuche/jobdetail/14742-3142973_4081258-S)<br/>放射医学技术员（MTR）双元制培训 | **AMEOS Klinikum Schönebeck GmbH** (Schönebeck (Elbe), Sachsen-Anhalt) | ~1,230 € | 🟢 达标安全 |
-| 🟢实抓 | **10/10** | `MTR` | [Ausbildung zum Medizinischen Technologen (m/w/d) für Radiologie](https://www.arbeitsagentur.de/jobsuche/jobdetail/14742-3143000_4080924-S)<br/>放射医学技术员（MTR）双元制培训 | **AMEOS Klinikum Halberstadt GmbH** (Halberstadt, Sachsen-Anhalt) | ~1,230 € | 🟢 达标安全 |
-| 🟢实抓 | **10/10** | `MTR` | [Ausbildung zur/zum Medizinischen Technologen/-in (m/w/d) in der Radiologie](https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208137913-S)<br/>放射医学技术员（MTR）双元制培训 | **Klinikum St. Marien Amberg** (Amberg, Oberpfalz, Bayern) | ~1,230 € | 🟢 达标安全 |
-| 🟢实抓 | **10/10** | `MTL` | [Ausbildung zur/zum Medizinischen Technologen/-in (m/w/d) für Laboratoriumsanalytik](https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208137391-S)<br/>医学检验分析技术员（MTL）双元制培训 | **Klinikum St. Marien Amberg** (Amberg, Oberpfalz, Bayern) | ~1,230 € | 🟢 达标安全 |
-| 🟢实抓 | **10/10** | `MTL` | [Medizinischen Technologen/in für Laboratoriumsanalytik (m/w/d) im Klinikum Südstadt Rostock](https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208049213-S)<br/>医学检验分析技术员（MTL）双元制培训 | **Klinikum Südstadt Rostock** (Rostock, Mecklenburg-Vorpommern) | ~1,230 € | 🟢 达标安全 |
 
 ---
 

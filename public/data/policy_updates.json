@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_checked_at": "2026-12-16T16:09:54Z",
-    "overall_status": "changed",
-    "overall_status_label": "检测到 3 项政策/薪资页面新变动 · 请核查",
+    "last_checked_at": "2026-12-19T05:53:25Z",
+    "overall_status": "normal",
+    "overall_status_label": "正常 · §16a 免自保金基准未见突变",
     "redline_brutto_eur": 1048,
     "redline_netto_eur": 822,
     "budget_rmb_range": "30,000 – 40,000 RMB",
@@ -15,7 +15,7 @@
       "de_name": "Auswärtiges Amt China – Nationales Visum Berufsausbildung (§16a)",
       "url": "https://china.diplo.de/cn-zh/service/visa-einreise",
       "focus_metric": "免自保金最低月薪线：≥ 1,048 € 税前 / ≥ 822 € 净收入",
-      "last_checked_at": "2026-12-16T16:09:54Z",
+      "last_checked_at": "2026-12-19T05:53:25Z",
       "last_status": "unchanged",
       "content_hash": "ec53dc854e05f747"
     },
@@ -25,9 +25,9 @@
       "de_name": "Make it in Germany – Visum zur Berufsausbildung",
       "url": "https://www.make-it-in-germany.com/de/visum-aufenthalt/arten/berufsausbildung",
       "focus_metric": "联邦生活费基准（BAföG 挂钩）与每周最多 20 小时兼职许可条款",
-      "last_checked_at": "2026-12-16T16:09:54Z",
-      "last_status": "changed",
-      "content_hash": "528cdd40d3e526e5"
+      "last_checked_at": "2026-12-19T05:53:25Z",
+      "last_status": "unchanged",
+      "content_hash": "8391e23c04d3d1b7"
     },
     {
       "id": "tvaoed-azubi-salary",
@@ -35,8 +35,8 @@
       "de_name": "TVAöD-BBiG / TVAöD-Pflege Ausbildungsvergütung",
       "url": "https://oeffentlicher-dienst.info/tvoed/bund/azubi.html",
       "focus_metric": "公立医院 MTR/MTL/OTA/ATA/Pflege 首年税前薪资（当前 > 1,215 €）",
-      "last_checked_at": "2026-12-16T16:09:54Z",
-      "last_status": "changed",
+      "last_checked_at": "2026-12-19T05:53:25Z",
+      "last_status": "unchanged",
       "content_hash": "3cbd4fcca8588624"
     },
     {
@@ -45,8 +45,8 @@
       "de_name": "BIBB – Tarifliche Ausbildungsvergütungen",
       "url": "https://www.bibb.de/ausbildungplus/de/index.php",
       "focus_metric": "金属电气（医械工业）与公共服务行业全国首年均薪动态",
-      "last_checked_at": "2026-12-16T16:09:54Z",
-      "last_status": "changed",
+      "last_checked_at": "2026-12-19T05:53:25Z",
+      "last_status": "unchanged",
       "content_hash": "340ef498d55f2257"
     }
   ],

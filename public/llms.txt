@@ -13,6 +13,6 @@
 ## Agent 可读静态情报接口 (Static Intelligence Endpoints)
 
 - [最新结构化情报周报 (Markdown)](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/exports/latest_briefing.md): 汇总最新 §16a 签证与 TVAöD 薪资监控结论、本期高匹配 BME 双元制岗位清单及阶段行动建议，适合直接导入 NotebookLM 或喂给 Gemini Gem 做参谋复盘。
-- [BME 双元制岗位雷达数据库 (JSON, 当前 83 条)](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/data/jobs.json): 对接德国联邦就业局 Jobsuche API (angebotsart=4) 并经 Gemini 清洗的结构化岗位列表，包含 `category`、`is_public_or_major`、`bme_match_score` (1-10)、`stipend_safety_note`、`zh_summary` 及 `data_origin` (`sample` / `live`)。
+- [BME 双元制岗位雷达数据库 (JSON, 当前 119 条)](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/data/jobs.json): 对接德国联邦就业局 Jobsuche API (angebotsart=4) 并经 Gemini 清洗的结构化岗位列表，包含 `category`、`is_public_or_major`、`bme_match_score` (1-10)、`stipend_safety_note`、`zh_summary` 及 `data_origin` (`sample` / `live`)。
 - [政策与集体薪资变动监控日志 (JSON)](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/data/policy_updates.json): 针对德国驻华使馆 §16a 页面、Make it in Germany、Öffentlicher-Dienst.Info (TVAöD) 及 BIBB 的网页快照哈希状态与中文影响评估时间线。
 - [六大官方一手 DIY 渠道门户库 (JSON, 共 29 个入口)](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/data/resources.json): 权威官方签证/认证门户、薪资条例库、免费职位平台、VUD/BVMed/SPECTARIS 医械直投名录、免费德语课程及工会维权入口。
