@@ -1,0 +1,115 @@
+{
+  "id": "bibb-ausbildung-ordnungen",
+  "category": "beruf_anerkennung",
+  "category_label": "职业条例与学历认证",
+  "order": 4,
+  "zh_title": "BIBB 联邦学徒津贴统计与五大对口职业（MTBG / ATA-OTA-G / BBiG）法定培训大纲",
+  "de_title": "BIBB Tarifliche Ausbildungsvergütungen & Ausbildungsordnungen (MTBG / ATA-OTA-G / BBiG)",
+  "issuing_authority": "德国联邦职业教育研究所 (BIBB) & 联邦卫生部 / 经济部",
+  "issuing_authority_de": "Bundesinstitut für Berufsbildung (BIBB) & Bundesministerium für Gesundheit",
+  "official_url": "https://www.bibb.de",
+  "statutory_url": "https://www.gesetze-im-internet.de/mtbg/__1.html",
+  "archived_pdf_path": "docs/files/bibb-mtbg-bbig-ausbildungsordnung.pdf",
+  "archived_txt_path": "docs/files/bibb-mtbg-bbig-ausbildungsordnung.txt",
+  "fetch_mode": "auto_live",
+  "fetch_mode_label": "MTBG 法条直连 + BIBB 行业统计归档",
+  "version_tag": "MTBG 2023+ 现代医疗技术法 & BIBB 2026 统计版",
+  "last_verified_at": "2026-12-19T03:32:00Z",
+  "content_hash": "0f634159baafafc3",
+  "key_metrics": [
+    {
+      "label": "医疗技术法法定学时（MTR/MTL）",
+      "value": "2,600h 理论 + 2,000h 临床",
+      "sub": "三年全日制，全面废除私立学校学费并强制发放合理津贴",
+      "tone": "brand"
+    },
+    {
+      "label": "医械金属电气行业首年均薪",
+      "value": "1,120 – 1,250 € / 月",
+      "sub": "IG Metall 集体协议企业首年稳超 1,048 € 红线",
+      "tone": "safe"
+    },
+    {
+      "label": "需坚决避雷的低薪手工作坊线",
+      "value": "682 – 880 € / 月",
+      "sub": "仅按 BBiG §17 法定最低津贴发放的小微作坊必须剔除",
+      "tone": "warn"
+    }
+  ],
+  "update_summary": {
+    "updated_at": "2026-01-01",
+    "previous_version_date": "2024-01-01",
+    "current_version_date": "2026-12-19",
+    "risk_level": "low",
+    "change_count": 2,
+    "zh_headline": "MTBG 新法全面落地使 MTR/MTL 正式告别旧称 MTRA/MTLA 并确立高标准临床带教；BBiG §17 法定底薪虽微调至 682–724 € 但仍远低于签证免自保金线",
+    "zh_impact_points": [
+      "写德语动机信（Anschreiben）与搜索岗位时必须使用法定新职称『Medizinische/r Technologe/-in für Radiologie (MTR) / Laboratoriumsanalytik (MTL)』，展现对德国最新立法的专业认知。",
+      "识别低薪陷阱：德国 BBiG 法定最低学徒底薪（Mindestausbildungsvergütung）仅约 682–724 €/月，无集体协议约束的非医械小厂常按此发薪，必须通过岗位雷达的薪资安全器筛除。"
+    ]
+  },
+  "checklist": [
+    {
+      "id": "bibb-1",
+      "text": "在动机信中准确使用新法定职业名称 MTR / MTL（替代已废止的旧称 MTRA / MTLA）"
+    },
+    {
+      "id": "bibb-2",
+      "text": "将本科《医学影像物理 / 解剖生理 / 模电传感器 / 分析化学》课程成绩单与下方五大职业法定培养模块一一映射"
+    },
+    {
+      "id": "bibb-3",
+      "text": "利用寒暑假完成 2–4 周医院放射/检验/设备科或医械售后短期体验见习（Schnupperpraktikum），绝不因长实习打断每日 3h 德语学习"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sec-bibb-mtbg",
+      "zh_heading": "一、 医疗技术与手术麻醉赛道法定大纲（MTBG & ATA-OTA-G）",
+      "de_heading": "Gesetz über die Berufe in der medizinischen Technologie (MTBG) & ATA-OTA-Gesetz",
+      "zh_digest": "受联邦卫生部专项立法的三大医院技术岗位与生医工（BME）本科知识树重合度高达 75% 以上，是面试官眼里『最具说服力的跨国申请组合』：",
+      "zh_bullets": [
+        "MTR（放射医学技术员，MTBG § 1 Nr. 2）：核心覆盖三大支柱——① 放射诊断与三维断层成像（CT、MRI 序列参数、DSA 数字减影血管造影）；② 放射肿瘤治疗（直线加速器物理剂量计与精准摆位）；③ 核医学（PET-CT 放射性核素示踪与辐射防护 Strahlenschutz）。直接对接你本科的医学影像原理与辐射物理基础。",
+        "MTL（医学检验分析技术员，MTBG § 1 Nr. 1）：核心覆盖四大实验室——① 临床化学与免疫学自动分析仪流水线；② 血液学与凝血检测；③ 组织病理切片染色；④ 微生物学与 PCR 分子诊断及实验室质量管理（QM）。直接对接生物医学检验仪器与生化实验课程。",
+        "OTA / ATA（手术室 / 麻醉技术助理，ATA-OTA-G）：3 年制（2,100h 理论 + 2,500h 临床轮转），OTA 聚焦微创内窥镜、达芬奇手术机器人器械准备、无菌供应链（AEMP）与术中配合；ATA 聚焦麻醉机呼吸回路自检、生命体征多参数监护仪与围术期急救支持。"
+      ],
+      "de_verbatim": "§ 1 MTBG – Erlaubnis zum Führen der Berufsbezeichnung:\n(1) Wer die Berufsbezeichnung\n1. 'Medizinische Technologin für Laboratoriumsanalytik' oder 'Medizinischer Technologe für Laboratoriumsanalytik' (MTL),\n2. 'Medizinische Technologin für Radiologie' oder 'Medizinischer Technologe für Radiologie' (MTR)\nführen will, bedarf der staatlichen Erlaubnis.\nAusbildungsstruktur (MTAPrV): 3 Jahre Vollzeit, mindestens 2.600 Stunden theoretischer und praktischer Unterricht sowie 2.000 Stunden praktische Ausbildung im Krankenhaus / Klinikum mit angemessener Ausbildungsvergütung (§ 37 MTBG)."
+    },
+    {
+      "id": "sec-bibb-medtech",
+      "zh_heading": "二、 医械工业制造赛道法定大纲（BBiG / IHK 3.5 年制工业技术岗）",
+      "de_heading": "Ausbildungsordnungen nach BBiG: Mechatroniker/in & Elektroniker/in für Geräte und Systeme (EGS)",
+      "zh_digest": "若更偏好无夜班倒班的工业研发生产环境，德国医疗器械企业（Medizintechnik，如 Siemens Healthineers、Dräger、Carl Zeiss、Karl Storz、B. Braun、Sartorius、Erbe）招录的 IHK 工业技术学徒是绝佳选择（标准学制 3.5 年，本科理工基础扎实者可依法向 IHK 申请缩短半年至 3 年毕业！）：",
+      "zh_bullets": [
+        "Elektroniker/in für Geräte und Systeme（设备与系统电子技师，代码 EGS）：专为精密医疗电子设备量身定制！涵盖医疗高频电路板（PCB）布局测试、微控制器嵌入式固件烧录、传感器信号校准、医疗电气安全检测（DIN EN 60601 / VDE 0751）与样机故障诊断。",
+        "Mechatroniker/in（机电一体化技师）：融合精密机械装配、气动液压、PLC/SPS 自动化控制与洁净室（Reinraum）医械整机总装调试及售后现场装机维护。",
+        "BIBB 薪资分布警示：受 IG Metall 或化工医药协议约束的医械厂首年津贴普遍在 1,120–1,250 €；而未加入雇主协会的普通小电子厂可能仅开出 800–950 €，投递前务必核验协议归属。"
+      ],
+      "de_verbatim": "BBiG-Ausbildungsberufe mit Schwerpunkt Medizintechnik (Regeldauer 3,5 Jahre, Verkürzung auf 2,5–3 Jahre nach § 8 BBiG bei Vorbildung möglich):\n- Elektroniker/in für Geräte und Systeme (EGS): Fertigung, Prüfung, Inbetriebnahme und Instandhaltung medizintechnischer Systeme, Mess- und Prüfgeräte (inkl. VDE 0751 / MPG-Konformität).\n- Mechatroniker/in: Montage mechatronischer Baugruppen, Sensorik, SPS-Steuerung und Qualitätssicherung nach ISO 13485.\nBIBB-Tarifauswertung: Tarifgebundene Betriebe der Metall- und Elektroindustrie zahlen im 1. Lehrjahr ca. 1.120–1.250 EUR brutto; die gesetzliche Mindestausbildungsvergütung (§ 17 BBiG, ca. 682–724 EUR) reicht für § 16a ohne Sperrkonto NICHT aus."
+    }
+  ],
+  "diff_blocks": [
+    {
+      "section_title": "医疗技术法定职业名称与带薪保障（MTBG vs 旧 MTA-Gesetz）",
+      "change_type": "modified",
+      "impact_tag": "立法升级 · 文书必填新职称",
+      "old_de": "Berufsbezeichnungen nach altem MTAG: MTRA / MTLA; teilweise schulgeldbelastete Privatschulen ohne Tarifvergütung.",
+      "new_de": "Neue geschützte Berufsbezeichnungen nach § 1 MTBG: MTR und MTL; Abschaffung des Schulgeldes und gesetzlicher Anspruch auf angemessene Ausbildungsvergütung (§ 37 MTBG).",
+      "old_zh": "旧法时代：职称叫 MTRA / MTLA，部分学校无津贴甚至收学费。",
+      "new_zh": "现行 MTBG 新法：统一更名为 MTR / MTL，全面废除学费并法定保障三年培训津贴（公立医院首年 1,341–1,491 €）。"
+    },
+    {
+      "section_title": "BIBB 统计：集体协议均薪 vs BBiG §17 法定底薪剪刀差",
+      "change_type": "modified",
+      "impact_tag": "选岗排雷依据",
+      "old_de": "Tariflicher Gesamtdurchschnitt ca. 1.066 EUR brutto; Mindestausbildungsvergütung § 17 BBiG im 1. Jahr 649 EUR.",
+      "new_de": "Tariflicher Durchschnitt in Öffentlichem Dienst & Metall/Elektro über 1.180–1.380 EUR brutto; gesetzliche Mindestausbildungsvergütung § 17 BBiG (682–724 EUR) weiterhin deutlich unter der §16a-Visumgrenze (1.048 EUR).",
+      "old_zh": "以往统计：全国集体协议均薪约 1,066 €，法定最低底薪 649 €。",
+      "new_zh": "最新态势：公立医疗与金属电气医械协议首年已升至 1,180–1,380 €+，但无协议小作坊的法定底薪（682–724 €）仍远低于 1,048 € 签证红线，凸显锁定公立医院与医械名企的必要性。"
+    }
+  ],
+  "available_archive_dates": [
+    "2024-01-01",
+    "2026-12-19"
+  ]
+}

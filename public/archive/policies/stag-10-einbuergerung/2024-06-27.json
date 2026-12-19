@@ -1,0 +1,34 @@
+{
+  "source_id": "stag-10-einbuergerung",
+  "source_name": "【中长期跟踪】德国《国籍法》StAG §10 五年入籍与《居留法》§18c 两年永居法定条款",
+  "source_de_name": "§ 10 Staatsangehörigkeitsgesetz (StAG) & § 18c AufenthG – Niederlassungserlaubnis & Einbürgerung",
+  "official_url": "https://www.gesetze-im-internet.de/stag/__10.html",
+  "statutory_url": "https://www.gesetze-im-internet.de/aufenthg_2004/__18c.html",
+  "date": "2024-06-27",
+  "version_label": "2024.06 国籍法现代化改革生效版",
+  "risk_level": "medium",
+  "content_hash": "03944f58ba0c78f9",
+  "previous_date": null,
+  "summary_zh": "常规入籍由 8 年降至 5 年并放开双重国籍限制，当时曾增设 C1 特殊融合 3 年例外条款。",
+  "bme_impact_zh": "精准纠偏中文自媒体过时信息：不再存在 3 年拿德国护照路径，现行法定最短常规路径统一为合法常住满 5 年（StAG § 10 Abs. 1）。",
+  "raw_text": "Staatsangehörigkeitsgesetz (StAG) § 10 - Fassung vom 27.06.2024\n- § 10 Abs. 1 StAG: Anspruchseinbürgerung nach 5 Jahren rechtmäßigem gewöhnlichem Aufenthalt.\n- § 10 Abs. 3 StAG (damals): Verkürzung auf bis zu 3 Jahre bei besonderen Integrationsleistungen und Deutsch C1.\n- Wegfall des Grundsatzes der Vermeidung von Mehrstaatigkeit im deutschen Recht.",
+  "diff_from_previous": [
+    {
+      "type": "added",
+      "text": "Staatsangehörigkeitsgesetz (StAG) § 10 - Fassung vom 27.06.2024"
+    },
+    {
+      "type": "added",
+      "text": "- § 10 Abs. 1 StAG: Anspruchseinbürgerung nach 5 Jahren rechtmäßigem gewöhnlichem Aufenthalt."
+    },
+    {
+      "type": "added",
+      "text": "- § 10 Abs. 3 StAG (damals): Verkürzung auf bis zu 3 Jahre bei besonderen Integrationsleistungen und Deutsch C1."
+    },
+    {
+      "type": "added",
+      "text": "- Wegfall des Grundsatzes der Vermeidung von Mehrstaatigkeit im deutschen Recht."
+    }
+  ],
+  "unified_diff": "@@ Initial Verified Archive Snapshot @@\n+ Staatsangehörigkeitsgesetz (StAG) § 10 - Fassung vom 27.06.2024\n+ - § 10 Abs. 1 StAG: Anspruchseinbürgerung nach 5 Jahren rechtmäßigem gewöhnlichem Aufenthalt.\n+ - § 10 Abs. 3 StAG (damals): Verkürzung auf bis zu 3 Jahre bei besonderen Integrationsleistungen und Deutsch C1.\n+ - Wegfall des Grundsatzes der Vermeidung von Mehrstaatigkeit im deutschen Recht."
+}

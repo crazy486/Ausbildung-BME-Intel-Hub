@@ -1,0 +1,34 @@
+{
+  "source_id": "auslandsportal-guide",
+  "source_name": "德国外交部 Auslandsportal 线上电子递签材料清单与预审流程规范",
+  "source_de_name": "Auslandsportal des Auswärtigen Amts (digital.diplo.de) – Leitfaden Online-Visumverfahren § 16a",
+  "official_url": "https://digital.diplo.de",
+  "statutory_url": "https://china.diplo.de/cn-zh/service/visa-einreise",
+  "date": "2024-11-01",
+  "version_label": "2024 试点上线版",
+  "risk_level": "medium",
+  "content_hash": "866dda9d5f730cd7",
+  "previous_date": null,
+  "summary_zh": "德国外交部启动 Auslandsportal 试点，部分职业培训类别仍并行传统线下预约。",
+  "bme_impact_zh": "第 15–18 个月冲刺期可边准备本科毕设答辩、边在线提交合同扫描件预审，只需在预审通过后赴辖区 VFS/领馆录一次指纹。",
+  "raw_text": "Auslandsportal (digital.diplo.de) - Pilotphase 11/2024\n- Schrittweise Einführung der Online-Antragstellung für nationale Visa (§ 16a / § 18a / § 18b AufenthG).\n- Parallele Terminbuchung über klassische Terminwartelisten in einzelnen Konsularbezirken noch aktiv.\n- Upload von Reisepass, Ausbildungsvertrag und Sprachnachweis im PDF-Format.",
+  "diff_from_previous": [
+    {
+      "type": "added",
+      "text": "Auslandsportal (digital.diplo.de) - Pilotphase 11/2024"
+    },
+    {
+      "type": "added",
+      "text": "- Schrittweise Einführung der Online-Antragstellung für nationale Visa (§ 16a / § 18a / § 18b AufenthG)."
+    },
+    {
+      "type": "added",
+      "text": "- Parallele Terminbuchung über klassische Terminwartelisten in einzelnen Konsularbezirken noch aktiv."
+    },
+    {
+      "type": "added",
+      "text": "- Upload von Reisepass, Ausbildungsvertrag und Sprachnachweis im PDF-Format."
+    }
+  ],
+  "unified_diff": "@@ Initial Verified Archive Snapshot @@\n+ Auslandsportal (digital.diplo.de) - Pilotphase 11/2024\n+ - Schrittweise Einführung der Online-Antragstellung für nationale Visa (§ 16a / § 18a / § 18b AufenthG).\n+ - Parallele Terminbuchung über klassische Terminwartelisten in einzelnen Konsularbezirken noch aktiv.\n+ - Upload von Reisepass, Ausbildungsvertrag und Sprachnachweis im PDF-Format."
+}

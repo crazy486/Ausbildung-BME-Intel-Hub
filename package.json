@@ -1,7 +1,7 @@
 {
   "name": "ausbildung-bme-hub",
   "private": true,
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "德国双元制（Ausbildung）生物医学工程（BME）个人留德情报导航、自动监控与 AI Agent 联动平台",
   "type": "module",
   "scripts": {

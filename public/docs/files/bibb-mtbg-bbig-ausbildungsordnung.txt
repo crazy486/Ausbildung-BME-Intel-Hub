@@ -1,0 +1,22 @@
+Gesetz über die Berufe in der medizinischen Technologie (MTBG) & ATA-OTA-Gesetz
+
+§ 1 MTBG – Erlaubnis zum Führen der Berufsbezeichnung:
+(1) Wer die Berufsbezeichnung
+1. 'Medizinische Technologin für Laboratoriumsanalytik' oder 'Medizinischer Technologe für Laboratoriumsanalytik' (MTL),
+2. 'Medizinische Technologin für Radiologie' oder 'Medizinischer Technologe für Radiologie' (MTR)
+führen will, bedarf der staatlichen Erlaubnis.
+Ausbildungsstruktur (MTAPrV): 3 Jahre Vollzeit, mindestens 2.600 Stunden theoretischer und praktischer Unterricht sowie 2.000 Stunden praktische Ausbildung im Krankenhaus / Klinikum mit angemessener Ausbildungsvergütung (§ 37 MTBG).
+
+Ausbildungsordnungen nach BBiG: Mechatroniker/in & Elektroniker/in für Geräte und Systeme (EGS)
+
+BBiG-Ausbildungsberufe mit Schwerpunkt Medizintechnik (Regeldauer 3,5 Jahre, Verkürzung auf 2,5–3 Jahre nach § 8 BBiG bei Vorbildung möglich):
+- Elektroniker/in für Geräte und Systeme (EGS): Fertigung, Prüfung, Inbetriebnahme und Instandhaltung medizintechnischer Systeme, Mess- und Prüfgeräte (inkl. VDE 0751 / MPG-Konformität).
+- Mechatroniker/in: Montage mechatronischer Baugruppen, Sensorik, SPS-Steuerung und Qualitätssicherung nach ISO 13485.
+BIBB-Tarifauswertung: Tarifgebundene Betriebe der Metall- und Elektroindustrie zahlen im 1. Lehrjahr ca. 1.120–1.250 EUR brutto; die gesetzliche Mindestausbildungsvergütung (§ 17 BBiG, ca. 682–724 EUR) reicht für § 16a ohne Sperrkonto NICHT aus.
+
+[Latest Verified Snapshot Summary]
+BIBB Tarifliche Ausbildungsvergütungen & MTBG / BBiG Übersicht - Verifizierter Stand 12/2026
+- Gesetzlich geschützte Berufe nach § 1 MTBG: MTR (Radiologie) und MTL (Laboratoriumsanalytik), 3 Jahre Vollzeit, § 37 MTBG Vergütungsanspruch.
+- Chirurgisch-anästhesiologische Assistenz nach ATA-OTA-G: OTA und ATA, 3 Jahre Vollzeit.
+- Industrielle Medizintechnik nach BBiG (3,5 Jahre, verkürzbar): Elektroniker/in für Geräte und Systeme (EGS), Mechatroniker/in, Feinwerkmechaniker/in.
+- Tarifniveau Öffentlicher Dienst / Metall-Elektro 1. Lehrjahr: ca. 1.160 bis 1.490 EUR brutto (sicher über § 16a-Grenze 1.048 EUR).

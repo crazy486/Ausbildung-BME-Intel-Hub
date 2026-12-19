@@ -1,0 +1,34 @@
+{
+  "source_id": "bibb-ausbildung-ordnungen",
+  "source_name": "BIBB 联邦学徒津贴统计与五大对口职业（MTBG / ATA-OTA-G / BBiG）法定培训大纲",
+  "source_de_name": "BIBB Tarifliche Ausbildungsvergütungen & Ausbildungsordnungen (MTBG / ATA-OTA-G / BBiG)",
+  "official_url": "https://www.bibb.de",
+  "statutory_url": "https://www.gesetze-im-internet.de/mtbg/__1.html",
+  "date": "2024-01-01",
+  "version_label": "2024 MTBG 过渡期与 BIBB 年度统计",
+  "risk_level": "low",
+  "content_hash": "f5f8cd6f42f9f0c4",
+  "previous_date": null,
+  "summary_zh": "MTBG 新法启动替换旧 MTA 条例，全国协议学徒均薪首次突破 1,066 €。",
+  "bme_impact_zh": "写德语动机信（Anschreiben）与搜索岗位时必须使用法定新职称『Medizinische/r Technologe/-in für Radiologie (MTR) / Laboratoriumsanalytik (MTL)』，展现对德国最新立法的专业认知。",
+  "raw_text": "BIBB Tarifliche Ausbildungsvergütungen & MTBG Übersicht - Stand 2024\n- Einführung der neuen Ausbildungsberufe MTR und MTL nach MTBG.\n- Durchschnittliche tarifliche Ausbildungsvergütung bundesweit: ca. 1.066 EUR brutto.\n- Gesetzliche Mindestausbildungsvergütung (§ 17 BBiG) 1. Lehrjahr: 649 EUR brutto.",
+  "diff_from_previous": [
+    {
+      "type": "added",
+      "text": "BIBB Tarifliche Ausbildungsvergütungen & MTBG Übersicht - Stand 2024"
+    },
+    {
+      "type": "added",
+      "text": "- Einführung der neuen Ausbildungsberufe MTR und MTL nach MTBG."
+    },
+    {
+      "type": "added",
+      "text": "- Durchschnittliche tarifliche Ausbildungsvergütung bundesweit: ca. 1.066 EUR brutto."
+    },
+    {
+      "type": "added",
+      "text": "- Gesetzliche Mindestausbildungsvergütung (§ 17 BBiG) 1. Lehrjahr: 649 EUR brutto."
+    }
+  ],
+  "unified_diff": "@@ Initial Verified Archive Snapshot @@\n+ BIBB Tarifliche Ausbildungsvergütungen & MTBG Übersicht - Stand 2024\n+ - Einführung der neuen Ausbildungsberufe MTR und MTL nach MTBG.\n+ - Durchschnittliche tarifliche Ausbildungsvergütung bundesweit: ca. 1.066 EUR brutto.\n+ - Gesetzliche Mindestausbildungsvergütung (§ 17 BBiG) 1. Lehrjahr: 649 EUR brutto."
+}

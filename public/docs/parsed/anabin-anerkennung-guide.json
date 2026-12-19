@@ -1,0 +1,107 @@
+{
+  "id": "anabin-anerkennung-guide",
+  "category": "beruf_anerkennung",
+  "category_label": "职业条例与学历认证",
+  "order": 6,
+  "zh_title": "Anabin 数据库 & 各联邦州学校毕业证等效认证（Schulabschluss-Anerkennung）实操指引",
+  "de_title": "anabin (KMK) & Zeugnisanerkennungsstellen der Länder – Gleichwertigkeit ausländischer Schulabschlüsse",
+  "issuing_authority": "德国各州文教部长联席会议 (KMK / ZAB) & 各联邦州证书认证处",
+  "issuing_authority_de": "Kultusministerkonferenz (KMK) & Zeugnisanerkennungsstellen der Bundesländer",
+  "official_url": "https://anabin.kmk.org",
+  "statutory_url": "https://www.anerkennung-in-deutschland.de",
+  "archived_pdf_path": "docs/files/anabin-schulabschluss-anerkennung.pdf",
+  "archived_txt_path": "docs/files/anabin-schulabschluss-anerkennung.txt",
+  "fetch_mode": "curated_waf_shielded",
+  "fetch_mode_label": "SPA 动态库 · 权威实操规范归档",
+  "version_tag": "海牙认证（Apostille）衔接版",
+  "last_verified_at": "2026-12-19T03:30:00Z",
+  "content_hash": "0032ebbe485a2dd8",
+  "key_metrics": [
+    {
+      "label": "医院学校岗（MTR/MTL/OTA）",
+      "value": "多数州需州级学历等效函",
+      "sub": "提前 6–8 周向目标医院所在州 Zeugnisanerkennungsstelle 申请",
+      "tone": "warn"
+    },
+    {
+      "label": "医械企业岗（IHK 机电/电子）",
+      "value": "通常免州级认证",
+      "sub": "企业自主认可你经公证翻译的高中/本科成绩单即可签约",
+      "tone": "safe"
+    },
+    {
+      "label": "公证 + 海牙认证 + 州规费预算",
+      "value": "≈ 1,500 – 2,800 RMB",
+      "sub": "严控在 6,000–8,000 元行政签证机票专款池内",
+      "tone": "brand"
+    }
+  ],
+  "update_summary": {
+    "updated_at": "2025-06-01",
+    "previous_version_date": "2023-11-07",
+    "current_version_date": "2026-12-19",
+    "risk_level": "medium",
+    "change_count": 2,
+    "zh_headline": "中国加入《海牙公约》后德国各州证书认证处（Zeugnisanerkennungsstelle）全面接受附加证明书（Apostille），并明确医疗技术岗州级管辖分工",
+    "zh_impact_points": [
+      "关键防踩坑：很多 DIY 申请者不知道申请大学医院 MTR/MTL/OTA/ATA 时，虽然免 APS，但医院下属职业学校依法受各州卫生/教育部监管，入学注册前必须提交该联邦州出具的『德国中等学历（Mittlerer Schulabschluss）或高中毕业（Abitur）等效认定书』！",
+      "预算与时间规划：许多州（如巴伐利亚 ZASt Püttlach/Gunzenhausen、北威州 Düsseldorf、巴符州 Stuttgart RP）要求提供该州雇主的面试邀请或意向接收函（Einstellungszusage）才受理非本州居民申请，审批耗时 4–8 周、规费约 25–100 €，务必在第 11–13 个月拿到医院初步意向后第一时间寄送！"
+    ]
+  },
+  "checklist": [
+    {
+      "id": "ana-1",
+      "text": "在 anabin.kmk.org -> Institutionen 查询你本科在读大学是否为『H+』（正规高校背书直接拉满德国高中 Abitur 等效等级）"
+    },
+    {
+      "id": "ana-2",
+      "text": "第 8–10 个月准备好高中毕业证 + 本科前 6/7 学期成绩单的中德/中英公证书，并在省外办办好《海牙附加证明书（Apostille）》"
+    },
+    {
+      "id": "ana-3",
+      "text": "在 anerkennung-in-deutschland.de 输入目标医院城市邮编，查清该联邦州『Zeugnisanerkennungsstelle』具体邮寄/在线受理地址与是否需要法院宣誓翻译（beeidigter Übersetzer）"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sec-ana-difference",
+      "zh_heading": "一、 三分钟厘清：APS vs ZAB vs 州级学校学历等效认证（Zeugnisanerkennungsstelle）",
+      "de_heading": "Abgrenzung: APS vs. ZAB-Zeugnisbewertung vs. Schulabschluss-Anerkennung der Länder",
+      "zh_digest": "中文社群关于学历认证谣言极多，针对生医工本科生申请双元制，三者边界一清二楚：",
+      "zh_bullets": [
+        "1. APS 留德人员审核部：仅针对申请德国本科、硕士或双元制大学（Duales Studium）。申请 §16a 企业/医院双元制职业培训（Ausbildung）100% 免 APS！切勿浪费 2,500 元和半年排队准备 APS。",
+        "2. IHK 医械工业岗（Mechatroniker / Elektroniker EGS）：属于《职业教育法》（BBiG）企业自治招录，法律未设定强制前置学历门槛；向 HR 直接提交公证翻译的高中毕业证与 BME 本科成绩单 + Anabin 母校 H+ 截图即可。",
+        "3. 受监管医疗卫生岗（MTR / MTL / OTA / ATA / Pflege）：《医疗技术法》（MTBG § 12）与《护理法》明确规定入学门槛为『德国十年级中等文凭（Mittlerer Schulabschluss）或十二年级高考文凭（Abitur）或等效外国学历』。因此，医院学校通常会要求你在开学前（或递签前）拿到该医院所在联邦州证书认证处（Zeugnisanerkennungsstelle）核发的等效证明（Gleichwertigkeitsbescheinigung）。"
+      ],
+      "de_verbatim": "Zuständigkeit für die Anerkennung ausländischer Bildungsnachweise bei der Berufsausbildung:\n- Betriebliche Ausbildungen nach BBiG / HwO (z. B. Mechatroniker/in, Elektroniker/in EGS): Keine formale staatliche Schulabschluss-Anerkennung vorgeschrieben; der Ausbildungsbetrieb prüft die Eignung eigenverantwortlich.\n- Bundesrechtlich geregelte Gesundheitsfachberufe (MTR, MTL nach § 12 MTBG; OTA/ATA nach § 11 ATA-OTA-G; Pflege nach § 11 PflBG): Gesetzliche Zugangsvoraussetzung ist mindestens ein mittlerer Schulabschluss oder eine als gleichwertig anerkannte Schulbildung -> Bescheid der zuständigen Zeugnisanerkennungsstelle des jeweiligen Bundeslandes erforderlich."
+    },
+    {
+      "id": "sec-ana-states",
+      "zh_heading": "二、 医疗与医械高频联邦州证书认证处（Zeugnisanerkennungsstellen）速查",
+      "de_heading": "Wichtige Zeugnisanerkennungsstellen für Bewerber aus dem Ausland",
+      "zh_digest": "拥有国内高中毕业证 + H+ 本科大学至少 1–2 年完整修读成绩单的中国学生，在德国各州均可直接被认定为等效于德国最高中学文凭（Hochschulreife / Abitur），远超医疗技术学校要求的 Mittlerer Schulabschluss：",
+      "zh_bullets": [
+        "巴伐利亚州（慕尼黑 LMU/TUM、维尔茨堡、埃尔朗根、纽伦堡/菲尔特）：Bayerisches Landesamt für Schule – Zeugnisanerkennungsstelle（Gunzenhausen），需附巴伐利亚州医院培训意向证明。",
+        "巴登-符腾堡州（海德堡、弗赖堡、蒂宾根、乌尔姆、斯图加特、罗伊特林根）：Regierungspräsidium Stuttgart – Abteilung 7 Schule und Bildung（全州集中受理）。",
+        "北莱茵-威斯特法伦州（科隆、波恩、杜塞尔多夫、埃森、明斯特、亚琛）：Bezirksregierung Düsseldorf（Abitur 等效）或 Bezirksregierung Köln / Münster（中等学历等效）。",
+        "柏林（Charité 夏里特医学院 / Vivantes）：Senatsverwaltung für Bildung, Jugend und Familie Berlin。"
+      ],
+      "de_verbatim": "Bewertungsgrundsatz laut anabin (KMK) für China:\n- Chinesischer Abschluss der Obermittelschule (Senior Middle School Graduation Certificate) + Nachweis über ein erfolgreiches Studium (oder abgeschlossenes Bachelorstudium an einer H+ Hochschule) -> übertrifft den Mittleren Schulabschluss und entspricht der Hochschulzugangsberechtigung.\n- Formale Anforderung der Zeugnisanerkennungsstellen: Amtlich beglaubigte Kopien mit Haager Apostille sowie Übersetzung durch in Deutschland öffentlich bestellte/beeidigte Übersetzer (Gebühr je nach Bundesland ca. 25–100 EUR, Bearbeitungsdauer ca. 4–8 Wochen)."
+    }
+  ],
+  "diff_blocks": [
+    {
+      "section_title": "中国学历公证书跨国认证形式（Haager Apostille 替代双认证）",
+      "change_type": "modified",
+      "impact_tag": "省钱省时 · 行政预算优化",
+      "old_de": "Chinesische Bildungsurkunden bedürfen der Überbeglaubigung und konsularischen Legalisation durch die deutsche Auslandsvertretung.",
+      "new_de": "Seit Beitritt Chinas zum Haager Apostille-Übereinkommen genügt die Apostille des zuständigen chinesischen Außenamtes (FAO) für die Vorlage bei deutschen Zeugnisanerkennungsstellen und Visastellen.",
+      "old_zh": "旧规：需先办省外办认证，再送德国驻华使领馆做领事双认证，单份耗费近千元、周期长达 4–6 周。",
+      "new_zh": "现行：直接在省/市外事办一站式加贴《海牙附加证明书（Apostille）》，5–10 个工作日办结，全德各州证书认证处与使馆通用。"
+    }
+  ],
+  "available_archive_dates": [
+    "2023-11-07",
+    "2026-12-19"
+  ]
+}

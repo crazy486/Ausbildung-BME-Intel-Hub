@@ -1,23 +1,37 @@
 {
-  "description": "网页纯文本快照元数据索引。GitHub Actions 运行 scripts/watch_policies.py 时会将各监控源清洗后的纯文本保存至此目录（*.txt）进行 SHA-256 与 difflib 增量对比。",
-  "initialized_at": "2026-12-16T15:00:00Z",
+  "updated_at": "2026-12-19T03:58:44Z",
   "sources": {
     "diplo-china-16a": {
-      "hash": "ec53dc854e05f7479ddccec91ffb1e9ba7a2734af2f48fa4c7e98c70a53d7148",
-      "updated_at": "2026-12-16T16:09:54Z"
+      "hash": "c7c7b3557b9fc396",
+      "updated_at": "2026-12-19T03:41:03Z"
     },
-    "make-it-in-germany-ausbildung": {
-      "hash": "528cdd40d3e526e59cf74ac40f72069ea4a625b283fcf639f2e69d4650675a45",
-      "updated_at": "2026-12-16T16:09:54Z"
+    "auslandsportal-guide": {
+      "hash": "b53e395ecdf5eb59",
+      "updated_at": "2026-12-19T03:41:03Z"
     },
-    "tvaoed-azubi-salary": {
-      "hash": "3cbd4fcca85886245fdaf944794356b2d923d07a4fa38dd1652034b35918a7fb",
-      "updated_at": "2026-12-16T16:09:54Z"
+    "tvaoed-tval-tarif": {
+      "hash": "c39cc4f18ae7d045",
+      "updated_at": "2026-12-19T03:41:03Z"
     },
-    "bibb-tarif-verguetung": {
-      "hash": "340ef498d55f225766bd0ce421dc70adbc7c2ce5f8a3ff86fef589f4a11a6209",
-      "updated_at": "2026-12-16T16:09:54Z"
+    "bibb-ausbildung-ordnungen": {
+      "hash": "f1a50fc00e9ecf25",
+      "updated_at": "2026-12-19T03:41:03Z"
+    },
+    "make-it-in-germany-16a": {
+      "hash": "29cb637cc9c7e4ac",
+      "updated_at": "2026-12-19T03:41:03Z"
+    },
+    "anabin-anerkennung-guide": {
+      "hash": "5e5ee02e82cf1b1d",
+      "updated_at": "2026-12-19T03:41:03Z"
+    },
+    "stag-10-einbuergerung": {
+      "hash": "8826c37b2845a130",
+      "updated_at": "2026-12-19T03:41:03Z"
+    },
+    "aufenthg-18a-familiennachzug": {
+      "hash": "0c45cf87b87fb17b",
+      "updated_at": "2026-12-19T03:41:03Z"
     }
-  },
-  "updated_at": "2026-12-16T16:09:54Z"
+  }
 }

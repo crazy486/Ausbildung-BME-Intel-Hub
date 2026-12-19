@@ -1,0 +1,54 @@
+{
+  "source_id": "make-it-in-germany-16a",
+  "source_name": "Make it in Germany 联邦政府门户：职业培训签证与德国雇主招录科普指南",
+  "source_de_name": "Make it in Germany – Visum zur Berufsausbildung & Leitfaden für Arbeitgeber",
+  "official_url": "https://www.make-it-in-germany.com/de/visum-aufenthalt/arten/berufsausbildung",
+  "statutory_url": "https://www.make-it-in-germany.com/de/unternehmen/einreise/berufsausbildung",
+  "date": "2026-12-19",
+  "version_label": "2026.12 纯净去噪归档版",
+  "risk_level": "low",
+  "content_hash": "49c17cffb42f92b1",
+  "previous_date": "2024-06-01",
+  "summary_zh": "清除 Radware 反爬验证页污染数据，完整归档国际学徒五大要件与雇主三步零成本配合清单。",
+  "bme_impact_zh": "实战妙用：当德国中小型医械企业或地方医院 HR 首次遇到中国 DIY 申请者、担心跨国招录手续繁琐时，可在求职邮件末尾附上本指南的『Unternehmen（雇主专区）』官方链接，一键消除对方顾虑。",
+  "raw_text": "Make it in Germany – Berufsausbildung & Arbeitgeberleitfaden - Verifizierter Stand 12/2026\n- Voraussetzung: Konkreter Ausbildungsplatz (IHK/HWK oder staatlich anerkannte Pflegeschule/MTA-Schule), Deutsch B1 (Gesundheit empfohlen B2), Lebensunterhaltssicherung über Ausbildungsvergütung.\n- Nebenbeschäftigung: Bis zu 20 Stunden pro Woche unabhängig von der Ausbildung.\n- Arbeitgeber-Schritte: 1) Ausbildungsvertrag + Kammereintragung, 2) Erklärung zum Beschäftigungsverhältnis, 3) Online-Vorabzustimmung der BA (§ 36 BeschV), Übermittlung als PDF für das Auslandsportal.\n- Nach Abschluss: Direkter Wechsel in § 18a AufenthG oder bis zu 18 Monate Arbeitsplatzsuche (§ 20 AufenthG).",
+  "diff_from_previous": [
+    {
+      "type": "removed",
+      "text": "Make it in Germany – Berufsausbildung (§ 16a AufenthG) - Stand 06/2024"
+    },
+    {
+      "type": "removed",
+      "text": "- Voraussetzung: Konkreter Ausbildungsplatz, Deutsch B1, gesicherter Lebensunterhalt."
+    },
+    {
+      "type": "removed",
+      "text": "- Nebenbeschäftigung: Bis zu 20 Stunden pro Woche."
+    },
+    {
+      "type": "removed",
+      "text": "- Arbeitgeber-Service: Kostenfreie Vorabzustimmung der Bundesagentur für Arbeit nach § 36 BeschV."
+    },
+    {
+      "type": "added",
+      "text": "Make it in Germany – Berufsausbildung & Arbeitgeberleitfaden - Verifizierter Stand 12/2026"
+    },
+    {
+      "type": "added",
+      "text": "- Voraussetzung: Konkreter Ausbildungsplatz (IHK/HWK oder staatlich anerkannte Pflegeschule/MTA-Schule), Deutsch B1 (Gesundheit empfohlen B2), Lebensunterhaltssicherung über Ausbildungsvergütung."
+    },
+    {
+      "type": "added",
+      "text": "- Nebenbeschäftigung: Bis zu 20 Stunden pro Woche unabhängig von der Ausbildung."
+    },
+    {
+      "type": "added",
+      "text": "- Arbeitgeber-Schritte: 1) Ausbildungsvertrag + Kammereintragung, 2) Erklärung zum Beschäftigungsverhältnis, 3) Online-Vorabzustimmung der BA (§ 36 BeschV), Übermittlung als PDF für das Auslandsportal."
+    },
+    {
+      "type": "added",
+      "text": "- Nach Abschluss: Direkter Wechsel in § 18a AufenthG oder bis zu 18 Monate Arbeitsplatzsuche (§ 20 AufenthG)."
+    }
+  ],
+  "unified_diff": "--- archivierter_altstand\n+++ aktueller_stand\n@@ -1,4 +1,5 @@\n-Make it in Germany – Berufsausbildung (§ 16a AufenthG) - Stand 06/2024\n-- Voraussetzung: Konkreter Ausbildungsplatz, Deutsch B1, gesicherter Lebensunterhalt.\n-- Nebenbeschäftigung: Bis zu 20 Stunden pro Woche.\n-- Arbeitgeber-Service: Kostenfreie Vorabzustimmung der Bundesagentur für Arbeit nach § 36 BeschV.\n+Make it in Germany – Berufsausbildung & Arbeitgeberleitfaden - Verifizierter Stand 12/2026\n+- Voraussetzung: Konkreter Ausbildungsplatz (IHK/HWK oder staatlich anerkannte Pflegeschule/MTA-Schule), Deutsch B1 (Gesundheit empfohlen B2), Lebensunterhaltssicherung über Ausbildungsvergütung.\n+- Nebenbeschäftigung: Bis zu 20 Stunden pro Woche unabhängig von der Ausbildung.\n+- Arbeitgeber-Schritte: 1) Ausbildungsvertrag + Kammereintragung, 2) Erklärung zum Beschäftigungsverhältnis, 3) Online-Vorabzustimmung der BA (§ 36 BeschV), Übermittlung als PDF für das Auslandsportal.\n+- Nach Abschluss: Direkter Wechsel in § 18a AufenthG oder bis zu 18 Monate Arbeitsplatzsuche (§ 20 AufenthG)."
+}

@@ -53,6 +53,14 @@ jobs:
           echo "Building with VITE_BASE_PATH=${VITE_BASE_PATH}"
           npm run build
 
+      - name: Verify v2.0 static intelligence artifacts in dist
+        run: |
+          test -f dist/index.html
+          test -f dist/docs/index.json
+          test -f dist/archive/policies/index.json
+          test -f dist/data/jobs.json
+          test -f dist/data/jobs_details/shard_0.json
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:

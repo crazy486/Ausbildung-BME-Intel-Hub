@@ -1,0 +1,50 @@
+{
+  "source_id": "stag-10-einbuergerung",
+  "source_name": "【中长期跟踪】德国《国籍法》StAG §10 五年入籍与《居留法》§18c 两年永居法定条款",
+  "source_de_name": "§ 10 Staatsangehörigkeitsgesetz (StAG) & § 18c AufenthG – Niederlassungserlaubnis & Einbürgerung",
+  "official_url": "https://www.gesetze-im-internet.de/stag/__10.html",
+  "statutory_url": "https://www.gesetze-im-internet.de/aufenthg_2004/__18c.html",
+  "date": "2025-10-30",
+  "version_label": "2025.10 废除 3 年极速入籍修法版",
+  "risk_level": "high",
+  "content_hash": "53181e69c06538a9",
+  "previous_date": "2024-06-27",
+  "summary_zh": "正式废除 3 年极速入籍例外条款，统一执行 5 年合法居留常规入籍（3 年 §16a + 2 年 §18a 恰好满 5 年）。",
+  "bme_impact_zh": "精准纠偏中文自媒体过时信息：不再存在 3 年拿德国护照路径，现行法定最短常规路径统一为合法常住满 5 年（StAG § 10 Abs. 1）。",
+  "raw_text": "Staatsangehörigkeitsgesetz (StAG) § 10 & § 18c AufenthG - Reformstand 30.10.2025\n- Aufhebung der 3-Jahres-Sonderregelung (Turbo-Einbürgerung).\n- § 10 Abs. 1 StAG: Einheitliche 5-Jahres-Frist bleibt unverändert bestehen (Ausbildungszeiten nach § 16a AufenthG zählen voll an, Antragstellung nach Wechsel in § 18a / § 18c).\n- § 18c Abs. 1 Satz 2 AufenthG: Niederlassungserlaubnis nach inländischer Berufsausbildung weiterhin bereits nach 2 Jahren § 18a-Beschäftigung und 24 Monaten Rentenversicherung.",
+  "diff_from_previous": [
+    {
+      "type": "removed",
+      "text": "Staatsangehörigkeitsgesetz (StAG) § 10 - Fassung vom 27.06.2024"
+    },
+    {
+      "type": "removed",
+      "text": "- § 10 Abs. 1 StAG: Anspruchseinbürgerung nach 5 Jahren rechtmäßigem gewöhnlichem Aufenthalt."
+    },
+    {
+      "type": "removed",
+      "text": "- § 10 Abs. 3 StAG (damals): Verkürzung auf bis zu 3 Jahre bei besonderen Integrationsleistungen und Deutsch C1."
+    },
+    {
+      "type": "removed",
+      "text": "- Wegfall des Grundsatzes der Vermeidung von Mehrstaatigkeit im deutschen Recht."
+    },
+    {
+      "type": "added",
+      "text": "Staatsangehörigkeitsgesetz (StAG) § 10 & § 18c AufenthG - Reformstand 30.10.2025"
+    },
+    {
+      "type": "added",
+      "text": "- Aufhebung der 3-Jahres-Sonderregelung (Turbo-Einbürgerung)."
+    },
+    {
+      "type": "added",
+      "text": "- § 10 Abs. 1 StAG: Einheitliche 5-Jahres-Frist bleibt unverändert bestehen (Ausbildungszeiten nach § 16a AufenthG zählen voll an, Antragstellung nach Wechsel in § 18a / § 18c)."
+    },
+    {
+      "type": "added",
+      "text": "- § 18c Abs. 1 Satz 2 AufenthG: Niederlassungserlaubnis nach inländischer Berufsausbildung weiterhin bereits nach 2 Jahren § 18a-Beschäftigung und 24 Monaten Rentenversicherung."
+    }
+  ],
+  "unified_diff": "--- archivierter_altstand\n+++ aktueller_stand\n@@ -1,4 +1,4 @@\n-Staatsangehörigkeitsgesetz (StAG) § 10 - Fassung vom 27.06.2024\n-- § 10 Abs. 1 StAG: Anspruchseinbürgerung nach 5 Jahren rechtmäßigem gewöhnlichem Aufenthalt.\n-- § 10 Abs. 3 StAG (damals): Verkürzung auf bis zu 3 Jahre bei besonderen Integrationsleistungen und Deutsch C1.\n-- Wegfall des Grundsatzes der Vermeidung von Mehrstaatigkeit im deutschen Recht.\n+Staatsangehörigkeitsgesetz (StAG) § 10 & § 18c AufenthG - Reformstand 30.10.2025\n+- Aufhebung der 3-Jahres-Sonderregelung (Turbo-Einbürgerung).\n+- § 10 Abs. 1 StAG: Einheitliche 5-Jahres-Frist bleibt unverändert bestehen (Ausbildungszeiten nach § 16a AufenthG zählen voll an, Antragstellung nach Wechsel in § 18a / § 18c).\n+- § 18c Abs. 1 Satz 2 AufenthG: Niederlassungserlaubnis nach inländischer Berufsausbildung weiterhin bereits nach 2 Jahren § 18a-Beschäftigung und 24 Monaten Rentenversicherung."
+}

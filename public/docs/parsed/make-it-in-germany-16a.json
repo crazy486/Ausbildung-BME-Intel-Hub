@@ -1,0 +1,104 @@
+{
+  "id": "make-it-in-germany-16a",
+  "category": "visa_16a",
+  "category_label": "签证与递签合规",
+  "order": 5,
+  "zh_title": "Make it in Germany 联邦政府门户：职业培训签证与德国雇主招录科普指南",
+  "de_title": "Make it in Germany – Visum zur Berufsausbildung & Leitfaden für Arbeitgeber",
+  "issuing_authority": "德国联邦经济和气候保护部 (BMWK) 联邦政府门户",
+  "issuing_authority_de": "Portal der Bundesregierung für Fachkräfte aus dem Ausland (BMWK)",
+  "official_url": "https://www.make-it-in-germany.com/de/visum-aufenthalt/arten/berufsausbildung",
+  "statutory_url": "https://www.make-it-in-germany.com/de/unternehmen/einreise/berufsausbildung",
+  "archived_pdf_path": "docs/files/make-it-in-germany-16a-leitfaden.pdf",
+  "archived_txt_path": "docs/files/make-it-in-germany-16a-leitfaden.txt",
+  "fetch_mode": "curated_waf_shielded",
+  "fetch_mode_label": "Radware 防火墙保护 · 已启用反爬脏页熔断与纯净权威归档",
+  "version_tag": "2026 国际学徒直招与雇主背书版",
+  "last_verified_at": "2026-12-19T03:30:00Z",
+  "content_hash": "810622a97141eed6",
+  "key_metrics": [
+    {
+      "label": "非欧盟直接网申合法性",
+      "value": "100% 官方鼓励直招",
+      "sub": "无需任何第三方中介，企业可直接跨国网签合同",
+      "tone": "safe"
+    },
+    {
+      "label": "独立副业兼职上限",
+      "value": "20 小时 / 周",
+      "sub": "较旧法翻倍，与本土大学生同权",
+      "tone": "brand"
+    },
+    {
+      "label": "毕业后留德找工作缓冲签",
+      "value": "最长 18 个月",
+      "sub": "在德完成双元制毕业后享有充裕转正/择业保障期",
+      "tone": "safe"
+    }
+  ],
+  "update_summary": {
+    "updated_at": "2026-12-19",
+    "previous_version_date": "2024-06-01",
+    "current_version_date": "2026-12-19",
+    "risk_level": "low",
+    "change_count": 2,
+    "zh_headline": "已清除 v1.0 中被 Radware 验证页污染的假变动日志，恢复联邦政府门户针对国际学徒直招与雇主配合预批的权威章节",
+    "zh_impact_points": [
+      "实战妙用：当德国中小型医械企业或地方医院 HR 首次遇到中国 DIY 申请者、担心跨国招录手续繁琐时，可在求职邮件末尾附上本指南的『Unternehmen（雇主专区）』官方链接，一键消除对方顾虑。",
+      "后台防污染加固：监控脚本现已内置 Radware / Cloudflare 反爬页指纹熔断器，绝不再把验证页 Incident ID 误报为政策变动。"
+    ]
+  },
+  "checklist": [
+    {
+      "id": "miig-1",
+      "text": "在发给德国非 Uniklinik 雇主的询问邮件（Kurzanfrage）中引用联邦门户雇主指南链接，说明自己熟悉 §36 BeschV 预批与电子递签"
+    },
+    {
+      "id": "miig-2",
+      "text": "确认目标岗位属于至少 2 年制国家认可合格职业培训（qualifizierte Berufsausbildung），确保享受每周 20h 兼职权与毕业直转 §18a 资格"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sec-miig-applicant",
+      "zh_heading": "一、 国际申请者获签五大法定要件（Make it in Germany 官方提炼）",
+      "de_heading": "Voraussetzungen für das Visum zur Berufsausbildung",
+      "zh_digest": "联邦政府门户将 §16a 获签条件浓缩为清晰透明的五条标准，完全无需中介包装：",
+      "zh_bullets": [
+        "1. 具体培训席位证明：已签署经主管商会（IHK / HWK）备案的企业培训合同，或公立认证医疗职业学校培训合同。",
+        "2. 联邦就业局（BA）批准：自 2024 年改革起，双元制学徒审批已简化并取消冗长的优先权审查（Vorrangprüfung 已改革为就业条件合规性审查），只要薪资与工作条件不低于德国本土学徒即可获批。",
+        "3. 语言能力：合格职业培训需 B1 德语水平（或培训医院/企业出具书面语言测试通过证明；但医疗实操岗强烈建议 B2）。",
+        "4. 生活费保障：通过培训津贴（≥ 1,048 € 税前参考线）全额覆盖生活费。",
+        "5. 毕业无缝留德：成功结业后可直接换发 §18a 专业技术人才工签；若未留在原培训单位，可申请最长 18 个月（§ 20 Abs. 1 Nr. 3 AufenthG）德国本土找工作居留！"
+      ],
+      "de_verbatim": "Make it in Germany – Visum zur Absolvierung einer Berufsausbildung (§ 16a AufenthG):\n- Konkreter Ausbildungsplatz: Vorlage eines Ausbildungsvertrags (bei betrieblicher Ausbildung mit Eintragungsvermerk der IHK/HWK).\n- Zustimmung der Bundesagentur für Arbeit (Prüfung der gleichwertigen Ausbildungsbedingungen, Vorabzustimmung nach § 36 BeschV empfohlen).\n- Deutschkenntnisse: Mindestens Niveau B1 GER bei qualifizierter Berufsausbildung.\n- Gesicherter Lebensunterhalt durch die Ausbildungsvergütung.\n- Perspektive nach Abschluss: Aufenthaltserlaubnis zur Arbeitsplatzsuche für bis zu 18 Monate (§ 20 AufenthG) oder direkter Wechsel in § 18a AufenthG."
+    },
+    {
+      "id": "sec-miig-employer",
+      "zh_heading": "二、 发给德国雇主 HR 的『跨国招录零门槛定心丸』话术依据",
+      "de_heading": "Informationen für Unternehmen: Auszubildende aus Drittstaaten rekrutieren",
+      "zh_digest": "许多优质德国医械企业（如巴符州图特林根医械集群企业）非常缺理工底子好的学徒，只是 HR 不清楚招非欧盟学生需要做哪几步。根据官方雇主手册，企业只需做 3 件事（全部零官方费用）：",
+      "zh_bullets": [
+        "① 通过 Teams / Zoom 远程面试发 Offer，出具标准《Ausbildungsvertrag》并提交当地 IHK 登记；",
+        "② 填写 2 页标准表格《Erklärung zum Beschäftigungsverhältnis》与简要培训计划；",
+        "③ 在 BA 官网在线上传上述两份文件申请免费《Vorabzustimmung》发给候选人，其余公证、认证与递签均由申请者本人 DIY 完成！"
+      ],
+      "de_verbatim": "Schritte für den Ausbildungsbetrieb in Deutschland (kostenfrei):\n1. Ausbildungsvertrag abschließen und Eintragung ins Verzeichnis der Berufsausbildungsverhältnisse bei der zuständigen Kammer (IHK/HWK) beantragen.\n2. Formular 'Erklärung zum Beschäftigungsverhältnis' inkl. Zusatzblatt A ausfüllen.\n3. Online-Antrag auf Vorabzustimmung (§ 36 Abs. 3 BeschV) beim Arbeitgeberservice der Bundesagentur für Arbeit stellen und PDF an Bewerber/in senden."
+    }
+  ],
+  "diff_blocks": [
+    {
+      "section_title": "兼职时长与寻找培训席位签证年龄/门槛改革",
+      "change_type": "modified",
+      "impact_tag": "技术移民法二期红利",
+      "old_de": "Nebenbeschäftigung bis zu 10 Stunden pro Woche; engere Alters- und Vorrangprüfungsregeln.",
+      "new_de": "Nebenbeschäftigung bis zu 20 Stunden pro Woche bei qualifizierter Ausbildung; vereinfachte BA-Zustimmung und bis zu 18 Monate Aufenthalt zur Arbeitsplatzsuche nach erfolgreichem Ausbildungsabschluss.",
+      "old_zh": "旧版指南：兼职限每周 10 小时，BA 审批环节较慢。",
+      "new_zh": "现行指南：独立兼职增至每周 20 小时，雇主在线申请 BA 预批准流程标准化，毕业后享最长 18 个月留德择业期。"
+    }
+  ],
+  "available_archive_dates": [
+    "2024-06-01",
+    "2026-12-19"
+  ]
+}

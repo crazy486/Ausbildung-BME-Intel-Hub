@@ -1,0 +1,145 @@
+{
+  "id": "aufenthg-18a-familiennachzug",
+  "category": "long_term_horizon",
+  "category_label": "中长期永居与跨国规划",
+  "order": 8,
+  "zh_title": "【中长期跟踪】居留法 §18a 技术工签、§30 配偶团聚规范与新西兰绿名单跨国备选档案",
+  "de_title": "§§ 18a, 30 AufenthG (Fachkräfte & Ehegattennachzug) & Cross-Border Option Neuseeland (WHV / Green List)",
+  "issuing_authority": "德国联邦司法部 (AufenthG) & 新西兰移民局 (Immigration New Zealand)",
+  "issuing_authority_de": "BMJ (AufenthG §§ 18a, 30) & Immigration New Zealand (Green List Tier 1 / WHV)",
+  "official_url": "https://www.gesetze-im-internet.de/aufenthg_2004/__18a.html",
+  "statutory_url": "https://www.gesetze-im-internet.de/aufenthg_2004/__30.html",
+  "archived_pdf_path": "docs/files/aufenthg-18a-familiennachzug.pdf",
+  "archived_txt_path": "docs/files/aufenthg-18a-familiennachzug.txt",
+  "fetch_mode": "auto_live",
+  "fetch_mode_label": "§18a / §30 法典直连 + 跨国移民档案归档",
+  "version_tag": "2026 配偶团聚豁免对照 & NZ Green List 版",
+  "last_verified_at": "2026-12-19T03:32:00Z",
+  "content_hash": "87c40e480a96fba2",
+  "key_metrics": [
+    {
+      "label": "§16a 学徒期配偶团聚难度",
+      "value": "极难（需 ~1,700–2,800€ 净收）",
+      "sub": "学徒期更务实方案：伴侣走独立双元制/免学费英授硕/机会卡",
+      "tone": "warn"
+    },
+    {
+      "label": "毕业转 §18a 后配偶团聚红利",
+      "value": "免 A1 · 免等待期 · 免费家庭医保",
+      "sub": "领证结婚即可办理，配偶落地享无限制工作权 (§27 Abs.5)",
+      "tone": "safe"
+    },
+    {
+      "label": "德国护照衔接新西兰 WHV",
+      "value": "全年开放 · 零配额上限",
+      "sub": "18–30 岁可低成本赴新试住最长 12 个月（对比中国护照抢名额）",
+      "tone": "brand"
+    },
+    {
+      "label": "MTR/MTL/ATA/护理在新西兰定位",
+      "value": "Green List Tier 1 直通居留",
+      "sub": "需留意 MRTB/MLSB/NCNZ 严格临床注册与雅思 7.0 / OET 要求",
+      "tone": "brand"
+    }
+  ],
+  "update_summary": {
+    "updated_at": "2026-12-19",
+    "previous_version_date": "2024-03-01",
+    "current_version_date": "2026-12-19",
+    "risk_level": "low",
+    "change_count": 2,
+    "zh_headline": "§18a 技术工签已全面取消『仅限从事本专业岗位』限制（允许转任任意合格专业技术岗），并保留配偶免德语 A1 团聚特权",
+    "zh_impact_points": [
+      "伴侣协同规划清清楚楚：德国无未婚伴侣签，结婚领证为法定前提；前 3 年学徒期津贴不足以养活两人，伴侣应走同城独立签证；3 年毕业转正拿到医院 TVöD E9a/E9b 或医械厂 IG Metall 全职薪资（税前 ~3,600–4,300 €/月）换发 §18a 后，配偶免德语 A1 即可团聚并免费挂靠你的公立家庭医保（每月立省 200+ € 医保费）。",
+      "新西兰跨国二阶段提醒：赴德 5 年期间务必保持英语阅读与听说不退化（日常看英文影像/医械文献），为 27–28 岁后可能的新西兰 WHV 试住或 Tier 1 绿名单注册预留王牌。"
+    ]
+  },
+  "checklist": [
+    {
+      "id": "lt-1",
+      "text": "学徒前三年（§16a 阶段）若伴侣计划同步赴德，优先规划伴侣申请同城英授免学费硕士、双元制或机会卡（Chancenkarte）独立签证"
+    },
+    {
+      "id": "lt-2",
+      "text": "双元制结业当月即凭毕业证与医院/医械厂正式劳动合同向当地外管局换发 § 18a AufenthG 技术人才居留卡"
+    },
+    {
+      "id": "lt-3",
+      "text": "留德期间每周维持 2–3 小时英语医疗/工程专业输入（保持 IELTS 6.5–7.0 / OET 潜力），保留未来德国/欧盟与新西兰双向选择权"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sec-18a-spouse",
+      "zh_heading": "一、 配偶家庭团聚（§ 30 AufenthG）：学徒期（§16a）vs 全职期（§18a）硬指标对比",
+      "de_heading": "Ehegattennachzug nach § 30 AufenthG: Während § 16a vs. nach Wechsel in § 18a AufenthG",
+      "zh_digest": "德国移民法未设立未婚伴侣（Partner）团聚通道，合法婚姻登记是家庭团聚的硬前提。但主申请人持 §16a 与持 §18a 时，配偶团聚的法定豁免待遇有天壤之别：",
+      "zh_bullets": [
+        "1. §16a 学徒期的现实瓶颈：① 须满足 §30 Abs. 1 Nr. 3d/e 等待期或居留期限要求；② 配偶必须先考出德语 A1 证书；③ 最致命的是家庭净收入与住房面积审查——外管局要求扣除房租暖气后剩余净收入能覆盖夫妻双人法定生活费基准（连同房租通常需每月 1,700–2,800 € 净收入）且住房人均至少 12㎡，单凭学徒 ~1,100 € 净薪极难获批。因此学徒期伴侣走独立签证最稳妥。",
+        "2. 毕业换 §18a 技术工签后的顶级优待：① 无 2 年持签等待期限制（§ 30 Abs. 1 Satz 1 Nr. 3g）；② **法定豁免配偶德语 A1 要求**（§ 30 Abs. 1 Satz 3 Nr. 5 AufenthG 明文规定主申请人为 §18a/18b 专业人才时，配偶免除入境前德语证明！）；③ 医院 MTR/MTL/护理转正起薪（TVöD E9a/P8 约 3,550–4,100 € 税前）轻松覆盖双人生活费；④ 配偶落地即享无限制工作权（§ 27 Abs. 5），且在未就业或仅做 Minijob 期间可**免费纳入你的德国公立家庭医疗保险（Familienversicherung nach § 10 SGB V）**！"
+      ],
+      "table_data": {
+        "headers": [
+          "审查维度",
+          "§16a 双元制学徒期（前 3 年）",
+          "§18a 全职技术工签期（毕业第 4 年起）"
+        ],
+        "rows": [
+          [
+            "婚姻关系前提",
+            "必须领证结婚（无未婚伴侣签）",
+            "必须领证结婚（无未婚伴侣签）"
+          ],
+          [
+            "主申持签等待期",
+            "受居留期限与第 30 条第 1 款限制",
+            "零等待期（换 §18a 当天即可协同递交）"
+          ],
+          [
+            "配偶入境前德语 A1",
+            "强制要求德语 A1 证书",
+            "法定豁免德语 A1（§ 30 Abs. 1 S. 3 Nr. 5）"
+          ],
+          [
+            "家庭净收入与住房",
+            "单人学徒薪资极难满足双人基准（除非高额自保金）",
+            "转正全职薪资（~3,600–4,200€ 税前）轻松达标"
+          ],
+          [
+            "配偶工作权与医保",
+            "受限且经济压力大",
+            "落地无限制工作许可 + 未工作期免费挂靠公立家庭医保"
+          ]
+        ]
+      },
+      "de_verbatim": "§ 18a AufenthG – Fachkräfte mit Berufsausbildung:\nEiner Fachkraft mit Berufsausbildung kann eine Aufenthaltserlaubnis zur Ausübung JEDER qualifizierten Beschäftigung erteilt werden, wenn die Bundesagentur für Arbeit nach § 39 zugestimmt hat.\n\n§ 30 AufenthG – Ehegattennachzug (Privilegierung für § 18a-Fachkräfte):\n- § 30 Abs. 1 Satz 1 Nr. 3 Buchstabe g: Sofortiger Nachzug ohne zweijährige Voraufenthaltszeit für Inhaber einer Aufenthaltserlaubnis nach § 18a oder § 18b.\n- § 30 Abs. 1 Satz 3 Nr. 5: Befreiung des nachziehenden Ehegatten vom Nachweis einfacher deutscher Sprachkenntnisse (A1), wenn der Ausländer im Besitz eines Aufenthaltstitels nach § 18a oder § 18b ist.\n- § 27 Abs. 5 AufenthG: Der Aufenthaltstitel zum Familiennachzug berechtigt zur Ausübung einer Erwerbstätigkeit (unbeschränkter Arbeitsmarktzugang)."
+    },
+    {
+      "id": "sec-nz-crossborder",
+      "zh_heading": "二、 跨国备选视野：德国护照 + 医疗/医械资历衔接新西兰（WHV & Green List Tier 1）",
+      "de_heading": "Internationale Perspektive Neuseeland: Working Holiday Scheme (DE) & Green List Tier 1",
+      "zh_digest": "若你在 22–23 岁本科毕业赴德，按『3 年双元制 + 2 年全职工作』在 27–28 岁前后取得德国护照（并拥有德国三甲大学医院或知名医械跨国企业的硬核临床/工程履历），将直接打开通往新西兰的两条高性价比通道：",
+      "zh_bullets": [
+        "1. 零风险试住跳板——德国公民专属新西兰 WHV：中国护照新西兰 WHV 每年仅 1,000 个名额且需秒杀抢号；而**德国护照申请新西兰 Working Holiday Visa 全年开放、无任何名额上限（Unlimited Quota）**，18–30 周岁（含 30 岁生日当天前递交）均可线上秒批最长 12 个月赴新旅居与合法工作许可，可极低成本实地考察奥克兰/基督城医院与生活环境。",
+        "2. 医疗技术路线直通居留（Green List Tier 1 – Straight to Residence）：新西兰移民局《绿名单 Tier 1》长期收录 `Medical Radiation Technologist (MIT / 对应德国 MTR)`、`Medical Laboratory Scientist / Technician (对应德国 MTL + BME 理学学士学位组合极占优势！)`、`Anaesthetic Technician (对应德国 ATA)` 与 `Registered Nurse (对应护理)`。核心前置关卡是新西兰对口临床执业委员会注册（MRTB / MLSB / MSCNZ / NCNZ）及英语硬门槛（通常需 IELTS Academic 7.0 单科不低于 7.0 或 OET B 级）。",
+        "3. 医械工程路线（AEWV / 跨国企业内部调动）：若在德国进入 Siemens Healthineers、Dräger、Carl Zeiss、Fisher & Paykel Healthcare 欧洲分部或 Roche Diagnostics 等跨国医械集团担任资深现场服务工程师（Field Service Engineer / MedTech Specialist），可通过认证雇主工签（AEWV）接技术移民积分制（SMC 6 分制）或澳新子公司内部调动。"
+      ],
+      "de_verbatim": "Cross-Border Reference – Immigration New Zealand (INZ):\n1. Germany Working Holiday Visa (INZ): Age 18–30 inclusive, unlimited annual quota for German passport holders, valid up to 12 months.\n2. INZ Green List Tier 1 (Straight to Residence pathway upon registration & accredited job offer):\n   - Medical Imaging Technologist / Radiation Therapist (Registration: NZ MRTB; English: IELTS 7.0 / OET B)\n   - Medical Laboratory Scientist / Medical Laboratory Technician (Registration: NZ MLSB; BME B.Sc. + German MTL state license provides strong academic + clinical portfolio)\n   - Anaesthetic Technician (Registration: NZ MSCNZ)\n   - Registered Nurse (Registration: Nursing Council of NZ)\n3. Medical Device Engineering Route: Accredited Employer Work Visa (AEWV) -> Skilled Migrant Category (6-point system) or multinational MedTech transfer."
+    }
+  ],
+  "diff_blocks": [
+    {
+      "section_title": "§ 18a AufenthG 职业技术人才岗位绑定放宽（技术移民法改革）",
+      "change_type": "modified",
+      "impact_tag": "转正择业自由度提升",
+      "old_de": "Früherer § 18a AufenthG: Aufenthaltserlaubnis nur zur Ausübung einer qualifizierten Beschäftigung, zu der die erworbene Berufsausbildung befähigt (enge Fachbindung).",
+      "new_de": "Aktueller § 18a AufenthG: Aufenthaltserlaubnis zur Ausübung JEDER qualifizierten Beschäftigung für Fachkräfte mit Berufsausbildung (ausgenommen reglementierte Berufe ohne entsprechende Berufserlaubnis).",
+      "old_zh": "旧法限制：双元制毕业后持 §18a 只能从事与所学职业严格对应的单一工种。",
+      "new_zh": "现行新法：只要持有德国认可职业培训文凭，持 §18a 可受雇于任意非受限合格专业技术岗位（例如 MTR/医械技师跨界转任医械企业应用工程师 Application Specialist 或产品技术支持！）。"
+    }
+  ],
+  "available_archive_dates": [
+    "2024-03-01",
+    "2026-12-19"
+  ]
+}

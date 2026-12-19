@@ -1,0 +1,18 @@
+Ablauf des digitalen Visumverfahrens im Auslandsportal
+
+Auslandsportal (digital.diplo.de) – Verfahrensschritte für § 16a AufenthG:
+1. Online-Antragsformular (VIDEX-integriert) ausfüllen und Kategorie 'Berufsausbildung' wählen.
+2. Pflichtdokumente als PDF hochladen: Reisepass, Ausbildungsvertrag inkl. Vergütungsangabe, Erklärung zum Beschäftigungsverhältnis, Vorabzustimmung der Bundesagentur für Arbeit (falls vorhanden), Sprachzertifikat (Goethe/telc/ÖSD), Schul-/Hochschulzeugnisse mit Haager Apostille, Krankenversicherungsnachweis.
+3. Digitale Vorprüfung durch die zuständige Auslandsvertretung / das Bundesamt für Auswärtige Angelegenheiten (BfAA): etwaige Nachforderungen erfolgen direkt im Portal.
+4. Nach Freigabe: Buchung des Vor-Ort-Termins zur Identitätsprüfung, Vorlage der Originalurkunden, Abgabe der Fingerabdrücke und Zahlung der Visumgebühr (75 EUR).
+
+Beschleunigung durch Vorabzustimmung der Bundesagentur für Arbeit (§ 36 BeschV)
+
+Vorabzustimmung nach § 36 Abs. 3 BeschV:
+Der zukünftige Ausbildungsbetrieb in Deutschland kann bereits vor der Visumbeantragung bei der Bundesagentur für Arbeit kostenfrei eine Vorabzustimmung beantragen. Liegt die Vorabzustimmung im Auslandsportal vor, entfällt die zeitintensive interne Beteiligung der Bundesagentur für Arbeit im Visumverfahren.
+
+[Latest Verified Snapshot Summary]
+Auslandsportal (digital.diplo.de) - Regelbetrieb 01/2026
+- Verbindliche digitale Vorprüfung für § 16a Berufsausbildungsvisa in allen chinesischen Konsularbezirken.
+- Akzeptanz digital übermittelter Arbeitgeberformulare (Erklärung zum Beschäftigungsverhältnis, Vorabzustimmung nach § 36 BeschV).
+- Vor-Ort-Termin bei VFS / Konsulat dient nur noch der Biometrie (Fingerabdrücke), Passvorlage und Originalabgleich der Urkunden mit Haager Apostille.

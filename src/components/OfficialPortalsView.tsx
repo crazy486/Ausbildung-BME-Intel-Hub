@@ -1,27 +1,22 @@
 import React, { useMemo, useState } from 'react';
-import { CheckCircle2, ExternalLink, Lightbulb, Search, Tag } from 'lucide-react';
+import { BookOpenCheck, ExternalLink, Lightbulb, Search } from 'lucide-react';
 import { ResourcesPayload } from '../types/intel';
 
 interface OfficialPortalsViewProps {
   resourcesData: ResourcesPayload | null;
+  onOpenRelatedDoc: (docId: string) => void;
 }
 
-export const OfficialPortalsView: React.FC<OfficialPortalsViewProps> = ({ resourcesData }) => {
+const REDUNDANT_TAGS = new Set(['官方', '免费', '官方/权威', '免费直用']);
+
+export const OfficialPortalsView: React.FC<OfficialPortalsViewProps> = ({
+  resourcesData,
+  onOpenRelatedDoc,
+}) => {
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
-  const [selectedTag, setSelectedTag] = useState<string>('all');
 
   const categories = resourcesData?.categories ?? [];
-
-  const allTags = useMemo(() => {
-    const tagSet = new Set<string>();
-    categories.forEach((cat) => {
-      cat.items.forEach((item) => {
-        item.tags.forEach((t) => tagSet.add(t));
-      });
-    });
-    return Array.from(tagSet);
-  }, [categories]);
 
   const filteredCategories = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
@@ -29,8 +24,6 @@ export const OfficialPortalsView: React.FC<OfficialPortalsViewProps> = ({ resour
       .filter((cat) => selectedCategory === 'all' || cat.id === selectedCategory)
       .map((cat) => {
         const matchedItems = cat.items.filter((item) => {
-          const tagOk = selectedTag === 'all' || item.tags.includes(selectedTag);
-          if (!tagOk) return false;
           if (!q) return true;
           const haystack = `${item.zh_name} ${item.de_name} ${item.usage} ${item.bme_tip ?? ''} ${item.tags.join(' ')} ${item.url}`.toLowerCase();
           return haystack.includes(q);
@@ -38,195 +31,164 @@ export const OfficialPortalsView: React.FC<OfficialPortalsViewProps> = ({ resour
         return { ...cat, items: matchedItems };
       })
       .filter((cat) => cat.items.length > 0);
-  }, [categories, searchQuery, selectedCategory, selectedTag]);
+  }, [categories, searchQuery, selectedCategory]);
 
-  const totalMatchedCount = filteredCategories.reduce((sum, c) => sum + c.items.length, 0);
+  const totalMatched = filteredCategories.reduce((sum, c) => sum + c.items.length, 0);
 
   return (
-    <div className="space-y-5">
-      {/* 顶部检索与分类筛选栏 */}
-      <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
-        <div className="flex flex-col justify-between gap-3 md:flex-row md:items-center">
-          <div>
-            <h2 className="text-base font-bold text-slate-900">
-              六大官方一手 DIY 渠道分类门户（共 {resourcesData?.meta.total_resources ?? 29} 个权威直达入口）
-            </h2>
-            <p className="text-xs text-slate-500">
-              保留原始德语机构名与中文实操指南，绕开一切付费信息差，当前匹配 {totalMatchedCount} 个入口
-            </p>
-          </div>
-
-          <div className="relative w-full md:w-80">
-            <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
-            <input
-              type="search"
-              value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="搜中/德关键词：TVAöD / VUD / B2 / 签证..."
-              className="w-full rounded-xl border border-slate-300 bg-slate-50 py-2 pl-9 pr-3 text-xs text-slate-900 placeholder:text-slate-400 focus:border-slate-900 focus:bg-white focus:outline-none"
-            />
-          </div>
+    <div className="space-y-6">
+      {/* 顶部标题与检索框 */}
+      <div className="flex flex-col justify-between gap-4 rounded-2xl border border-[#E4E1D8] bg-white px-6 py-5 sm:flex-row sm:items-center dark:border-slate-800 dark:bg-[#151B23]">
+        <div>
+          <h1 className="text-xl font-bold text-stone-900 dark:text-white">
+            六大官方一手 DIY 渠道门户目录（共 {resourcesData?.meta.total_resources ?? 29} 个权威入口）
+          </h1>
+          <p className="mt-0.5 text-[14.5px] text-stone-600 dark:text-slate-300">
+            与「官方文件库」双向联动：核心签证与薪资门户可直接点击进入站内精读元文件与红绿 Diff，无需逐站盲翻
+          </p>
         </div>
 
-        {/* 6 大分类切换 Pills */}
-        <div className="mt-3.5 flex flex-wrap gap-1.5">
-          <button
-            type="button"
-            onClick={() => setSelectedCategory('all')}
-            className={`rounded-lg px-3 py-1.5 text-xs font-medium transition ${
-              selectedCategory === 'all'
-                ? 'bg-slate-900 text-white'
-                : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
-            }`}
-          >
-            全部六大类 ({resourcesData?.meta.total_resources ?? 29})
-          </button>
-          {categories.map((cat) => (
-            <button
-              key={cat.id}
-              type="button"
-              onClick={() => setSelectedCategory(cat.id)}
-              className={`rounded-lg px-3 py-1.5 text-xs font-medium transition ${
-                selectedCategory === cat.id
-                  ? 'bg-slate-900 text-white'
-                  : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
-              }`}
-            >
-              {cat.zh_title} ({cat.items.length})
-            </button>
-          ))}
-        </div>
-
-        {/* 标签快捷过滤 */}
-        <div className="mt-3 flex items-center gap-1.5 overflow-x-auto border-t border-slate-100 pt-2.5 pb-0.5">
-          <Tag className="h-3.5 w-3.5 shrink-0 text-slate-400" />
-          <button
-            type="button"
-            onClick={() => setSelectedTag('all')}
-            className={`shrink-0 rounded-full px-2.5 py-0.5 text-[11px] font-medium ${
-              selectedTag === 'all'
-                ? 'bg-sky-100 text-sky-800'
-                : 'bg-slate-50 text-slate-600 hover:bg-slate-100'
-            }`}
-          >
-            全部标签
-          </button>
-          {allTags.map((tag) => (
-            <button
-              key={tag}
-              type="button"
-              onClick={() => setSelectedTag(selectedTag === tag ? 'all' : tag)}
-              className={`shrink-0 rounded-full px-2.5 py-0.5 text-[11px] font-medium transition ${
-                selectedTag === tag
-                  ? 'bg-sky-700 text-white'
-                  : 'bg-slate-50 text-slate-600 hover:bg-slate-100'
-              }`}
-            >
-              {tag}
-            </button>
-          ))}
+        <div className="relative w-full sm:w-80 shrink-0">
+          <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-stone-400" />
+          <input
+            type="search"
+            value={searchQuery}
+            onChange={(e) => setSearchQuery(e.target.value)}
+            placeholder="搜机构或关键词：VUD / BVMed / 签证..."
+            className="w-full rounded-xl border border-[#D8D4C8] bg-[#FAF9F6] py-2 pl-10 pr-3.5 text-[14.5px] text-stone-900 placeholder:text-stone-400 focus:border-brand-700 focus:bg-white focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+          />
         </div>
       </div>
 
-      {/* 分类门户列表 */}
-      {filteredCategories.length === 0 ? (
-        <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-10 text-center text-xs text-slate-500">
-          未找到匹配的官方入口，请尝试清空搜索词或切换分类标签。
-        </div>
-      ) : (
-        filteredCategories.map((cat) => (
-          <section key={cat.id} className="space-y-3">
-            <div className="flex flex-col justify-between gap-1 px-1 sm:flex-row sm:items-baseline">
-              <div>
-                <h3 className="text-sm font-bold text-slate-900">{cat.zh_title}</h3>
-                <p className="font-mono text-[11px] text-slate-500">{cat.de_title}</p>
+      {/* 主体：左侧清爽树状目录 + 右侧宽敞双列门户卡片（绝不塞 3 列，移除重复标签噪音） */}
+      <div className="grid grid-cols-1 gap-7 lg:grid-cols-12 items-start">
+        <aside className="lg:col-span-3 space-y-1.5 lg:sticky lg:top-20">
+          <button
+            type="button"
+            onClick={() => setSelectedCategory('all')}
+            className={`flex w-full items-center justify-between rounded-xl px-4 py-3 text-left text-[14.5px] font-semibold transition ${
+              selectedCategory === 'all'
+                ? 'bg-brand-700 text-white shadow-sm dark:bg-sky-600'
+                : 'bg-white text-stone-700 border border-[#E6E3DA] hover:bg-stone-50 dark:border-slate-800 dark:bg-[#151B23] dark:text-slate-300'
+            }`}
+          >
+            <span>全部六大模块</span>
+            <span className="font-mono text-[13px] tabular-nums opacity-85">{totalMatched}</span>
+          </button>
+
+          {categories.map((cat) => {
+            const active = selectedCategory === cat.id;
+            return (
+              <button
+                key={cat.id}
+                type="button"
+                onClick={() => setSelectedCategory(cat.id)}
+                className={`flex w-full items-center justify-between rounded-xl px-4 py-3 text-left text-[14.5px] font-medium transition ${
+                  active
+                    ? 'bg-brand-700 text-white shadow-sm dark:bg-sky-600'
+                    : 'bg-white text-stone-700 border border-[#E6E3DA] hover:bg-stone-50 dark:border-slate-800 dark:bg-[#151B23] dark:text-slate-300'
+                }`}
+              >
+                <span className="truncate pr-2">{cat.zh_title}</span>
+                <span className="font-mono text-[13px] tabular-nums opacity-80 shrink-0">
+                  {cat.items.length}
+                </span>
+              </button>
+            );
+          })}
+        </aside>
+
+        <div className="lg:col-span-9 space-y-8">
+          {filteredCategories.map((cat) => (
+            <section key={cat.id} className="space-y-4">
+              <div className="border-b border-[#E4E1D8] pb-3 dark:border-slate-800">
+                <div className="flex flex-wrap items-baseline justify-between gap-2">
+                  <h2 className="text-lg font-bold text-stone-900 dark:text-white">{cat.zh_title}</h2>
+                  <span className="font-mono text-[13.5px] text-stone-500 dark:text-slate-400">
+                    {cat.de_title}
+                  </span>
+                </div>
+                <p className="mt-1 text-[14.5px] text-stone-600 dark:text-slate-300">{cat.description}</p>
               </div>
-              <p className="text-xs text-slate-500">{cat.description}</p>
-            </div>
 
-            <div className="grid grid-cols-1 gap-3.5 md:grid-cols-2 xl:grid-cols-3">
-              {cat.items.map((item) => (
-                <article
-                  key={item.id}
-                  className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-4 transition hover:border-slate-300 hover:shadow-sm"
-                >
-                  <div>
-                    <div className="flex items-start justify-between gap-2">
-                      <div className="flex flex-wrap items-center gap-1">
-                        {item.is_official && (
-                          <span className="inline-flex items-center gap-0.5 rounded bg-slate-900 px-1.5 py-0.5 text-[10px] font-semibold text-white">
-                            <CheckCircle2 className="h-2.5 w-2.5 text-sky-400" />
-                            官方/权威
-                          </span>
-                        )}
-                        {item.is_free && (
-                          <span className="rounded bg-emerald-50 px-1.5 py-0.5 text-[10px] font-semibold text-emerald-700">
-                            免费直用
-                          </span>
-                        )}
-                        {item.tags
-                          .filter((t) => t !== '官方' && t !== '免费' && t !== '完全免费')
-                          .slice(0, 2)
-                          .map((t) => (
-                            <span
-                              key={t}
-                              className="rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-medium text-slate-600"
-                            >
-                              {t}
+              {/* 严格最多 2 列宽敞栅格，padding >= 24px */}
+              <div className="grid grid-cols-1 gap-6 xl:grid-cols-2">
+                {cat.items.map((item) => {
+                  const meaningfulTags = item.tags.filter((t) => !REDUNDANT_TAGS.has(t)).slice(0, 2);
+                  return (
+                    <article
+                      key={item.id}
+                      className="flex flex-col justify-between rounded-2xl border border-[#E4E1D8] bg-white p-6 transition hover:border-stone-300 hover:shadow-sm dark:border-slate-800 dark:bg-[#151B23]"
+                    >
+                      <div className="space-y-3">
+                        <div>
+                          {meaningfulTags.length > 0 && (
+                            <div className="mb-2 flex flex-wrap items-center gap-1.5">
+                              {meaningfulTags.map((tag) => (
+                                <span
+                                  key={tag}
+                                  className="rounded-md bg-stone-100 px-2.5 py-0.5 text-[12.5px] font-medium text-stone-700 whitespace-nowrap dark:bg-slate-800 dark:text-slate-300"
+                                >
+                                  {tag}
+                                </span>
+                              ))}
+                            </div>
+                          )}
+                          <h3 className="text-[17px] font-bold leading-snug text-stone-900 dark:text-white">
+                            {item.zh_name}
+                          </h3>
+                          <div className="mt-0.5 font-mono text-[13.5px] text-stone-500 dark:text-slate-400">
+                            {item.de_name}
+                          </div>
+                        </div>
+
+                        <p className="text-[15px] leading-relaxed text-stone-700 dark:text-slate-200">
+                          {item.usage}
+                        </p>
+
+                        {item.bme_tip && (
+                          <div className="rounded-xl border border-[#ECE9E0] bg-[#FAF9F6] p-3.5 text-[14px] leading-relaxed text-stone-700 dark:border-slate-800 dark:bg-[#10151C] dark:text-slate-300">
+                            <span className="mr-1.5 inline-flex items-center gap-1 font-semibold text-brand-800 dark:text-sky-300">
+                              <Lightbulb className="h-3.5 w-3.5" />
+                              BME 实操提示：
                             </span>
-                          ))}
+                            {item.bme_tip}
+                          </div>
+                        )}
                       </div>
-                    </div>
 
-                    <h4 className="mt-2.5 text-sm font-bold text-slate-900">{item.zh_name}</h4>
-                    <div className="mt-0.5 text-[11px] font-medium text-slate-500">{item.de_name}</div>
+                      <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-[#EFECE4] pt-4 text-[14px] dark:border-slate-800">
+                        {item.related_doc_id ? (
+                          <button
+                            type="button"
+                            onClick={() => onOpenRelatedDoc(item.related_doc_id!)}
+                            className="inline-flex items-center gap-1.5 rounded-xl bg-brand-50 px-3.5 py-1.5 font-semibold text-brand-800 transition hover:bg-brand-100 whitespace-nowrap dark:bg-sky-950/60 dark:text-sky-300 dark:hover:bg-sky-900/60"
+                          >
+                            <BookOpenCheck className="h-4 w-4" />
+                            <span>站内阅读元文件 & Diff</span>
+                          </button>
+                        ) : (
+                          <span className="text-[13px] text-stone-400">一手权威直申门户</span>
+                        )}
 
-                    <p className="mt-2.5 text-xs leading-relaxed text-slate-700">{item.usage}</p>
-
-                    {item.bme_tip && (
-                      <div className="mt-2.5 rounded-xl border border-sky-100 bg-sky-50/60 p-2.5 text-[11px] leading-relaxed text-sky-950">
-                        <span className="inline-flex items-center gap-1 font-semibold text-sky-800">
-                          <Lightbulb className="h-3 w-3" />
-                          BME 实战锦囊：
-                        </span>
-                        <span>{item.bme_tip}</span>
-                      </div>
-                    )}
-                  </div>
-
-                  <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 pt-3">
-                    <span className="max-w-[180px] truncate font-mono text-[10px] text-slate-400" title={item.url}>
-                      {item.url.replace(/^https?:\/\//, '')}
-                    </span>
-                    <div className="flex items-center gap-1.5">
-                      {item.secondary_url && (
                         <a
-                          href={item.secondary_url}
+                          href={item.url}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-slate-50 px-2 py-1 text-[11px] font-medium text-slate-700 hover:bg-slate-100"
+                          className="inline-flex items-center gap-1 font-semibold text-brand-700 hover:underline whitespace-nowrap dark:text-sky-400"
                         >
-                          <span>主站</span>
-                          <ExternalLink className="h-3 w-3" />
+                          <span>访问德语官网</span>
+                          <ExternalLink className="h-3.5 w-3.5" />
                         </a>
-                      )}
-                      <a
-                        href={item.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 rounded-lg bg-slate-900 px-2.5 py-1 text-[11px] font-semibold text-white hover:bg-slate-800"
-                      >
-                        <span>一键直达</span>
-                        <ExternalLink className="h-3 w-3" />
-                      </a>
-                    </div>
-                  </div>
-                </article>
-              ))}
-            </div>
-          </section>
-        ))
-      )}
+                      </div>
+                    </article>
+                  );
+                })}
+              </div>
+            </section>
+          ))}
+        </div>
+      </div>
     </div>
   );
 };

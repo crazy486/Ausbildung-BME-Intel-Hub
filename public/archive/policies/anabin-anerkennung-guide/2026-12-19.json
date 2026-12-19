@@ -1,0 +1,42 @@
+{
+  "source_id": "anabin-anerkennung-guide",
+  "source_name": "Anabin 数据库 & 各联邦州学校毕业证等效认证（Schulabschluss-Anerkennung）实操指引",
+  "source_de_name": "anabin (KMK) & Zeugnisanerkennungsstellen der Länder – Gleichwertigkeit ausländischer Schulabschlüsse",
+  "official_url": "https://anabin.kmk.org",
+  "statutory_url": "https://www.anerkennung-in-deutschland.de",
+  "date": "2026-12-19",
+  "version_label": "2026 医疗技术岗州级认证实操核验版",
+  "risk_level": "low",
+  "content_hash": "620dd8b93005cfc4",
+  "previous_date": "2023-11-07",
+  "summary_zh": "梳理 MTBG / ATA-OTA-G 医院学校岗必办的各州 Zeugnisanerkennungsstelle 管辖分工、费用（25–100 €）与无 APS 豁免边界。",
+  "bme_impact_zh": "关键防踩坑：很多 DIY 申请者不知道申请大学医院 MTR/MTL/OTA/ATA 时，虽然免 APS，但医院下属职业学校依法受各州卫生/教育部监管，入学注册前必须提交该联邦州出具的『德国中等学历（Mittlerer Schulabschluss）或高中毕业（Abitur）等效认定书』！",
+  "raw_text": "KMK / anabin & Zeugnisanerkennungsstellen - Verifizierter Stand 12/2026\n- Keine APS-Pflicht für betriebliche und schulische Berufsausbildungen (§ 16a AufenthG).\n- Für MTR/MTL (§ 12 MTBG), OTA/ATA (§ 11 ATA-OTA-G) und Pflege (§ 11 PflBG): Gleichwertigkeitsbescheid der Zeugnisanerkennungsstelle des Bundeslandes (z. B. RP Stuttgart, LAS Gunzenhausen, BR Düsseldorf) auf Basis von Obermittelschulzeugnis / Hochschulnachweisen (H+) mit Haager Apostille.",
+  "diff_from_previous": [
+    {
+      "type": "removed",
+      "text": "KMK / anabin & Zeugnisanerkennungsstellen - Stand 11/2023"
+    },
+    {
+      "type": "removed",
+      "text": "- Inkrafttreten des Haager Apostille-Übereinkommens im Verhältnis China–Deutschland."
+    },
+    {
+      "type": "removed",
+      "text": "- Wegfall der konsularischen Legalisation für chinesische Schul- und Hochschulurkunden."
+    },
+    {
+      "type": "added",
+      "text": "KMK / anabin & Zeugnisanerkennungsstellen - Verifizierter Stand 12/2026"
+    },
+    {
+      "type": "added",
+      "text": "- Keine APS-Pflicht für betriebliche und schulische Berufsausbildungen (§ 16a AufenthG)."
+    },
+    {
+      "type": "added",
+      "text": "- Für MTR/MTL (§ 12 MTBG), OTA/ATA (§ 11 ATA-OTA-G) und Pflege (§ 11 PflBG): Gleichwertigkeitsbescheid der Zeugnisanerkennungsstelle des Bundeslandes (z. B. RP Stuttgart, LAS Gunzenhausen, BR Düsseldorf) auf Basis von Obermittelschulzeugnis / Hochschulnachweisen (H+) mit Haager Apostille."
+    }
+  ],
+  "unified_diff": "--- archivierter_altstand\n+++ aktueller_stand\n@@ -1,3 +1,3 @@\n-KMK / anabin & Zeugnisanerkennungsstellen - Stand 11/2023\n-- Inkrafttreten des Haager Apostille-Übereinkommens im Verhältnis China–Deutschland.\n-- Wegfall der konsularischen Legalisation für chinesische Schul- und Hochschulurkunden.\n+KMK / anabin & Zeugnisanerkennungsstellen - Verifizierter Stand 12/2026\n+- Keine APS-Pflicht für betriebliche und schulische Berufsausbildungen (§ 16a AufenthG).\n+- Für MTR/MTL (§ 12 MTBG), OTA/ATA (§ 11 ATA-OTA-G) und Pflege (§ 11 PflBG): Gleichwertigkeitsbescheid der Zeugnisanerkennungsstelle des Bundeslandes (z. B. RP Stuttgart, LAS Gunzenhausen, BR Düsseldorf) auf Basis von Obermittelschulzeugnis / Hochschulnachweisen (H+) mit Haager Apostille."
+}

@@ -1,0 +1,70 @@
+{
+  "source_id": "tvaoed-tval-tarif",
+  "source_name": "TVAöD & TVA-L 公立与大学附属医院学徒集体薪资表（2026–2028 实盘对照）",
+  "source_de_name": "Tarifverträge für Auszubildende: TVAöD (Bund/VKA) & TVA-L (BBiG / Gesundheit / Pflege) 2026–2028",
+  "official_url": "https://oeffentlicher-dienst.info/tvoed/bund/azubi.html",
+  "statutory_url": "https://oeffentlicher-dienst.info/tv-l/allg/azubi.html",
+  "date": "2025-04-01",
+  "version_label": "2025.04 第一阶段调薪归档",
+  "risk_level": "medium",
+  "content_hash": "cd5f7a99b977ae3e",
+  "previous_date": null,
+  "summary_zh": "TVAöD 2025 首轮调薪落地（BBiG 首年 1,293.26 €，Pflege 首年 1,415.69 €）；TVA-L 执行上一轮表（Gesundheit 首年 1,280.74 €）。",
+  "bme_impact_zh": "市立医院（Klinikum / Vivantes 等执行 TVAöD）：自 2026-05-01 起 BBiG 首年达 1,368.26 €，Pflege 首年达 1,490.69 €。",
+  "raw_text": "TVAöD & TVA-L Ausbildungsvergütung - Archivstand 01.04.2025\nTVAöD - BT - BBiG (ab 01.04.2025):\n1. Ausbildungsjahr: 1.293,26 €\n2. Ausbildungsjahr: 1.343,20 €\n3. Ausbildungsjahr: 1.389,02 €\nTVAöD - BT - Pflege (ab 01.04.2025):\n1. Ausbildungsjahr: 1.415,69 €\n2. Ausbildungsjahr: 1.477,07 €\n3. Ausbildungsjahr: 1.578,38 €\nTVA-L Gesundheit (Stand 2025):\n1. Ausbildungsjahr: 1.280,74 €\n2. Ausbildungsjahr: 1.340,80 €\n3. Ausbildungsjahr: 1.437,53 €",
+  "diff_from_previous": [
+    {
+      "type": "added",
+      "text": "TVAöD & TVA-L Ausbildungsvergütung - Archivstand 01.04.2025"
+    },
+    {
+      "type": "added",
+      "text": "TVAöD - BT - BBiG (ab 01.04.2025):"
+    },
+    {
+      "type": "added",
+      "text": "1. Ausbildungsjahr: 1.293,26 €"
+    },
+    {
+      "type": "added",
+      "text": "2. Ausbildungsjahr: 1.343,20 €"
+    },
+    {
+      "type": "added",
+      "text": "3. Ausbildungsjahr: 1.389,02 €"
+    },
+    {
+      "type": "added",
+      "text": "TVAöD - BT - Pflege (ab 01.04.2025):"
+    },
+    {
+      "type": "added",
+      "text": "1. Ausbildungsjahr: 1.415,69 €"
+    },
+    {
+      "type": "added",
+      "text": "2. Ausbildungsjahr: 1.477,07 €"
+    },
+    {
+      "type": "added",
+      "text": "3. Ausbildungsjahr: 1.578,38 €"
+    },
+    {
+      "type": "added",
+      "text": "TVA-L Gesundheit (Stand 2025):"
+    },
+    {
+      "type": "added",
+      "text": "1. Ausbildungsjahr: 1.280,74 €"
+    },
+    {
+      "type": "added",
+      "text": "2. Ausbildungsjahr: 1.340,80 €"
+    },
+    {
+      "type": "added",
+      "text": "3. Ausbildungsjahr: 1.437,53 €"
+    }
+  ],
+  "unified_diff": "@@ Initial Verified Archive Snapshot @@\n+ TVAöD & TVA-L Ausbildungsvergütung - Archivstand 01.04.2025\n+ TVAöD - BT - BBiG (ab 01.04.2025):\n+ 1. Ausbildungsjahr: 1.293,26 €\n+ 2. Ausbildungsjahr: 1.343,20 €\n+ 3. Ausbildungsjahr: 1.389,02 €\n+ TVAöD - BT - Pflege (ab 01.04.2025):\n+ 1. Ausbildungsjahr: 1.415,69 €\n+ 2. Ausbildungsjahr: 1.477,07 €\n+ 3. Ausbildungsjahr: 1.578,38 €\n+ TVA-L Gesundheit (Stand 2025):\n+ 1. Ausbildungsjahr: 1.280,74 €\n+ 2. Ausbildungsjahr: 1.340,80 €\n+ 3. Ausbildungsjahr: 1.437,53 €"
+}

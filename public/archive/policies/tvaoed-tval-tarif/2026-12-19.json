@@ -1,0 +1,90 @@
+{
+  "source_id": "tvaoed-tval-tarif",
+  "source_name": "TVAöD & TVA-L 公立与大学附属医院学徒集体薪资表（2026–2028 实盘对照）",
+  "source_de_name": "Tarifverträge für Auszubildende: TVAöD (Bund/VKA) & TVA-L (BBiG / Gesundheit / Pflege) 2026–2028",
+  "official_url": "https://oeffentlicher-dienst.info/tvoed/bund/azubi.html",
+  "statutory_url": "https://oeffentlicher-dienst.info/tv-l/allg/azubi.html",
+  "date": "2026-12-19",
+  "version_label": "2026.12 实时巡检核验版（编码修复）",
+  "risk_level": "low",
+  "content_hash": "c88c92d12a152771",
+  "previous_date": "2026-05-01",
+  "summary_zh": "线上核验确认 TVAöD 与 TVA-L 2026–2028 表格数据完全稳定，并修复旧版采集器德语变音符编码噪声。",
+  "bme_impact_zh": "市立医院（Klinikum / Vivantes 等执行 TVAöD）：自 2026-05-01 起 BBiG 首年达 1,368.26 €，Pflege 首年达 1,490.69 €。",
+  "raw_text": "TVAöD & TVA-L Ausbildungsvergütung - Verifizierter Stand 19.12.2026\nTVAöD - BT - BBiG (ab 01.05.2026):\n1. Ausbildungsjahr: 1.368,26 €\n2. Ausbildungsjahr: 1.418,20 €\n3. Ausbildungsjahr: 1.464,02 €\nTVAöD - BT - Pflege (ab 01.05.2026):\n1. Ausbildungsjahr: 1.490,69 €\n2. Ausbildungsjahr: 1.552,07 €\n3. Ausbildungsjahr: 1.653,38 €\nTVA-L Gesundheit (ab 01.04.2026 / ab 01.03.2027 / ab 01.01.2028):\n1. Ausbildungsjahr: 1.340,74 € / 1.400,74 € / 1.430,74 €\n2. Ausbildungsjahr: 1.400,80 € / 1.460,80 € / 1.490,80 €\n3. Ausbildungsjahr: 1.497,53 € / 1.557,53 € / 1.587,53 €\nTVA-L Pflege (ab 01.04.2026 / ab 01.03.2027 / ab 01.01.2028):\n1. Ausbildungsjahr: 1.440,70 € / 1.500,70 € / 1.530,70 €\nTVA-L BBiG (ab 01.04.2026 / ab 01.03.2027):\n1. Ausbildungsjahr: 1.296,82 € / 1.356,82 €",
+  "diff_from_previous": [
+    {
+      "type": "removed",
+      "text": "TVAöD & TVA-L Ausbildungsvergütung - Archivstand 01.05.2026"
+    },
+    {
+      "type": "added",
+      "text": "TVAöD & TVA-L Ausbildungsvergütung - Verifizierter Stand 19.12.2026"
+    },
+    {
+      "type": "unchanged",
+      "text": "TVAöD - BT - BBiG (ab 01.05.2026):"
+    },
+    {
+      "type": "unchanged",
+      "text": "1. Ausbildungsjahr: 1.368,26 €"
+    },
+    {
+      "type": "unchanged",
+      "text": "2. Ausbildungsjahr: 1.418,20 €"
+    },
+    {
+      "type": "unchanged",
+      "text": "3. Ausbildungsjahr: 1.464,02 €"
+    },
+    {
+      "type": "unchanged",
+      "text": "TVAöD - BT - Pflege (ab 01.05.2026):"
+    },
+    {
+      "type": "unchanged",
+      "text": "1. Ausbildungsjahr: 1.490,69 €"
+    },
+    {
+      "type": "unchanged",
+      "text": "2. Ausbildungsjahr: 1.552,07 €"
+    },
+    {
+      "type": "unchanged",
+      "text": "3. Ausbildungsjahr: 1.653,38 €"
+    },
+    {
+      "type": "unchanged",
+      "text": "TVA-L Gesundheit (ab 01.04.2026 / ab 01.03.2027 / ab 01.01.2028):"
+    },
+    {
+      "type": "unchanged",
+      "text": "1. Ausbildungsjahr: 1.340,74 € / 1.400,74 € / 1.430,74 €"
+    },
+    {
+      "type": "unchanged",
+      "text": "2. Ausbildungsjahr: 1.400,80 € / 1.460,80 € / 1.490,80 €"
+    },
+    {
+      "type": "unchanged",
+      "text": "3. Ausbildungsjahr: 1.497,53 € / 1.557,53 € / 1.587,53 €"
+    },
+    {
+      "type": "unchanged",
+      "text": "TVA-L Pflege (ab 01.04.2026 / ab 01.03.2027 / ab 01.01.2028):"
+    },
+    {
+      "type": "unchanged",
+      "text": "1. Ausbildungsjahr: 1.440,70 € / 1.500,70 € / 1.530,70 €"
+    },
+    {
+      "type": "unchanged",
+      "text": "TVA-L BBiG (ab 01.04.2026 / ab 01.03.2027):"
+    },
+    {
+      "type": "unchanged",
+      "text": "1. Ausbildungsjahr: 1.296,82 € / 1.356,82 €"
+    }
+  ],
+  "unified_diff": "--- archivierter_altstand\n+++ aktueller_stand\n@@ -1,3 +1,3 @@\n-TVAöD & TVA-L Ausbildungsvergütung - Archivstand 01.05.2026\n+TVAöD & TVA-L Ausbildungsvergütung - Verifizierter Stand 19.12.2026\n TVAöD - BT - BBiG (ab 01.05.2026):\n 1. Ausbildungsjahr: 1.368,26 €"
+}

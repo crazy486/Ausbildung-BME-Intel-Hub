@@ -1,0 +1,30 @@
+{
+  "source_id": "anabin-anerkennung-guide",
+  "source_name": "Anabin 数据库 & 各联邦州学校毕业证等效认证（Schulabschluss-Anerkennung）实操指引",
+  "source_de_name": "anabin (KMK) & Zeugnisanerkennungsstellen der Länder – Gleichwertigkeit ausländischer Schulabschlüsse",
+  "official_url": "https://anabin.kmk.org",
+  "statutory_url": "https://www.anerkennung-in-deutschland.de",
+  "date": "2023-11-07",
+  "version_label": "2023.11 海牙公约对华生效切换版",
+  "risk_level": "medium",
+  "content_hash": "d2a2de3ad65e633a",
+  "previous_date": null,
+  "summary_zh": "德国正式对华执行海牙附加证明书（Apostille），废止传统领事双认证流程。",
+  "bme_impact_zh": "关键防踩坑：很多 DIY 申请者不知道申请大学医院 MTR/MTL/OTA/ATA 时，虽然免 APS，但医院下属职业学校依法受各州卫生/教育部监管，入学注册前必须提交该联邦州出具的『德国中等学历（Mittlerer Schulabschluss）或高中毕业（Abitur）等效认定书』！",
+  "raw_text": "KMK / anabin & Zeugnisanerkennungsstellen - Stand 11/2023\n- Inkrafttreten des Haager Apostille-Übereinkommens im Verhältnis China–Deutschland.\n- Wegfall der konsularischen Legalisation für chinesische Schul- und Hochschulurkunden.",
+  "diff_from_previous": [
+    {
+      "type": "added",
+      "text": "KMK / anabin & Zeugnisanerkennungsstellen - Stand 11/2023"
+    },
+    {
+      "type": "added",
+      "text": "- Inkrafttreten des Haager Apostille-Übereinkommens im Verhältnis China–Deutschland."
+    },
+    {
+      "type": "added",
+      "text": "- Wegfall der konsularischen Legalisation für chinesische Schul- und Hochschulurkunden."
+    }
+  ],
+  "unified_diff": "@@ Initial Verified Archive Snapshot @@\n+ KMK / anabin & Zeugnisanerkennungsstellen - Stand 11/2023\n+ - Inkrafttreten des Haager Apostille-Übereinkommens im Verhältnis China–Deutschland.\n+ - Wegfall der konsularischen Legalisation für chinesische Schul- und Hochschulurkunden."
+}

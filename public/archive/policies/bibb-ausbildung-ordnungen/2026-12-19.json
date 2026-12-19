@@ -1,0 +1,54 @@
+{
+  "source_id": "bibb-ausbildung-ordnungen",
+  "source_name": "BIBB 联邦学徒津贴统计与五大对口职业（MTBG / ATA-OTA-G / BBiG）法定培训大纲",
+  "source_de_name": "BIBB Tarifliche Ausbildungsvergütungen & Ausbildungsordnungen (MTBG / ATA-OTA-G / BBiG)",
+  "official_url": "https://www.bibb.de",
+  "statutory_url": "https://www.gesetze-im-internet.de/mtbg/__1.html",
+  "date": "2026-12-19",
+  "version_label": "2026 医疗与医械双赛道最新基准版",
+  "risk_level": "low",
+  "content_hash": "fef42f39c75d219e",
+  "previous_date": "2024-01-01",
+  "summary_zh": "MTR/MTL/OTA/ATA 全面纳入高薪公立协议体系，金属电气医械首年协议均薪稳站 1,160 €+（同时剔除旧版 BIBB 编码实体伪变动）。",
+  "bme_impact_zh": "写德语动机信（Anschreiben）与搜索岗位时必须使用法定新职称『Medizinische/r Technologe/-in für Radiologie (MTR) / Laboratoriumsanalytik (MTL)』，展现对德国最新立法的专业认知。",
+  "raw_text": "BIBB Tarifliche Ausbildungsvergütungen & MTBG / BBiG Übersicht - Verifizierter Stand 12/2026\n- Gesetzlich geschützte Berufe nach § 1 MTBG: MTR (Radiologie) und MTL (Laboratoriumsanalytik), 3 Jahre Vollzeit, § 37 MTBG Vergütungsanspruch.\n- Chirurgisch-anästhesiologische Assistenz nach ATA-OTA-G: OTA und ATA, 3 Jahre Vollzeit.\n- Industrielle Medizintechnik nach BBiG (3,5 Jahre, verkürzbar): Elektroniker/in für Geräte und Systeme (EGS), Mechatroniker/in, Feinwerkmechaniker/in.\n- Tarifniveau Öffentlicher Dienst / Metall-Elektro 1. Lehrjahr: ca. 1.160 bis 1.490 EUR brutto (sicher über § 16a-Grenze 1.048 EUR).",
+  "diff_from_previous": [
+    {
+      "type": "removed",
+      "text": "BIBB Tarifliche Ausbildungsvergütungen & MTBG Übersicht - Stand 2024"
+    },
+    {
+      "type": "removed",
+      "text": "- Einführung der neuen Ausbildungsberufe MTR und MTL nach MTBG."
+    },
+    {
+      "type": "removed",
+      "text": "- Durchschnittliche tarifliche Ausbildungsvergütung bundesweit: ca. 1.066 EUR brutto."
+    },
+    {
+      "type": "removed",
+      "text": "- Gesetzliche Mindestausbildungsvergütung (§ 17 BBiG) 1. Lehrjahr: 649 EUR brutto."
+    },
+    {
+      "type": "added",
+      "text": "BIBB Tarifliche Ausbildungsvergütungen & MTBG / BBiG Übersicht - Verifizierter Stand 12/2026"
+    },
+    {
+      "type": "added",
+      "text": "- Gesetzlich geschützte Berufe nach § 1 MTBG: MTR (Radiologie) und MTL (Laboratoriumsanalytik), 3 Jahre Vollzeit, § 37 MTBG Vergütungsanspruch."
+    },
+    {
+      "type": "added",
+      "text": "- Chirurgisch-anästhesiologische Assistenz nach ATA-OTA-G: OTA und ATA, 3 Jahre Vollzeit."
+    },
+    {
+      "type": "added",
+      "text": "- Industrielle Medizintechnik nach BBiG (3,5 Jahre, verkürzbar): Elektroniker/in für Geräte und Systeme (EGS), Mechatroniker/in, Feinwerkmechaniker/in."
+    },
+    {
+      "type": "added",
+      "text": "- Tarifniveau Öffentlicher Dienst / Metall-Elektro 1. Lehrjahr: ca. 1.160 bis 1.490 EUR brutto (sicher über § 16a-Grenze 1.048 EUR)."
+    }
+  ],
+  "unified_diff": "--- archivierter_altstand\n+++ aktueller_stand\n@@ -1,4 +1,5 @@\n-BIBB Tarifliche Ausbildungsvergütungen & MTBG Übersicht - Stand 2024\n-- Einführung der neuen Ausbildungsberufe MTR und MTL nach MTBG.\n-- Durchschnittliche tarifliche Ausbildungsvergütung bundesweit: ca. 1.066 EUR brutto.\n-- Gesetzliche Mindestausbildungsvergütung (§ 17 BBiG) 1. Lehrjahr: 649 EUR brutto.\n+BIBB Tarifliche Ausbildungsvergütungen & MTBG / BBiG Übersicht - Verifizierter Stand 12/2026\n+- Gesetzlich geschützte Berufe nach § 1 MTBG: MTR (Radiologie) und MTL (Laboratoriumsanalytik), 3 Jahre Vollzeit, § 37 MTBG Vergütungsanspruch.\n+- Chirurgisch-anästhesiologische Assistenz nach ATA-OTA-G: OTA und ATA, 3 Jahre Vollzeit.\n+- Industrielle Medizintechnik nach BBiG (3,5 Jahre, verkürzbar): Elektroniker/in für Geräte und Systeme (EGS), Mechatroniker/in, Feinwerkmechaniker/in.\n+- Tarifniveau Öffentlicher Dienst / Metall-Elektro 1. Lehrjahr: ca. 1.160 bis 1.490 EUR brutto (sicher über § 16a-Grenze 1.048 EUR)."
+}

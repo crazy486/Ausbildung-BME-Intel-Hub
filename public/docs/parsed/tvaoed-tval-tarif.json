@@ -1,0 +1,185 @@
+{
+  "id": "tvaoed-tval-tarif",
+  "category": "salary_tarif",
+  "category_label": "集体薪资与免自保金",
+  "order": 3,
+  "zh_title": "TVAöD & TVA-L 公立与大学附属医院学徒集体薪资表（2026–2028 实盘对照）",
+  "de_title": "Tarifverträge für Auszubildende: TVAöD (Bund/VKA) & TVA-L (BBiG / Gesundheit / Pflege) 2026–2028",
+  "issuing_authority": "德国联邦内政部 / 市政雇主联合会 (VKA) / 各州劳资共同体 (TdL)",
+  "issuing_authority_de": "BMI / VKA & Tarifgemeinschaft deutscher Länder (TdL) – Quelle: Öffentlicher-Dienst.Info",
+  "official_url": "https://oeffentlicher-dienst.info/tvoed/bund/azubi.html",
+  "statutory_url": "https://oeffentlicher-dienst.info/tv-l/allg/azubi.html",
+  "archived_pdf_path": "docs/files/tvaoed-tval-azubi-2026.pdf",
+  "archived_txt_path": "docs/files/tvaoed-tval-azubi-2026.txt",
+  "fetch_mode": "auto_live",
+  "fetch_mode_label": "公开薪资库实时自动巡检（ISO-8859-1 无损解码）",
+  "version_tag": "TVAöD 2026.05 & TVA-L 2026–2028 最新生效表",
+  "last_verified_at": "2026-12-19T03:32:00Z",
+  "content_hash": "94a50af7e7e68600",
+  "key_metrics": [
+    {
+      "label": "市立公立医院首年（TVAöD）",
+      "value": "1,368.26 € 税前",
+      "sub": "护理/特定医疗岗 TVAöD-Pflege 首年高达 1,490.69 €",
+      "tone": "safe"
+    },
+    {
+      "label": "州立大学医院首年（TVA-L 医疗）",
+      "value": "1,340.74 € → 1,400.74 €",
+      "sub": "2027年3月1日起首年自动涨至 1,400.74 €（护理涨至 1,500.70 €）",
+      "tone": "brand"
+    },
+    {
+      "label": "单身 I 类税卡预估首年税后",
+      "value": "≈ 1,055 – 1,175 € / 月",
+      "sub": "扣除约 21% 养老/医保/护理/失业社保后，免交个人所得税",
+      "tone": "safe"
+    },
+    {
+      "label": "距 §16a 免自保金红线安全垫",
+      "value": "+293 € 至 +443 € / 月",
+      "sub": "100% 稳跨 1,048 € 税前红线，零自保金冻结风险",
+      "tone": "safe"
+    }
+  ],
+  "update_summary": {
+    "updated_at": "2026-05-01",
+    "previous_version_date": "2025-04-01",
+    "current_version_date": "2026-12-19",
+    "risk_level": "medium",
+    "change_count": 4,
+    "zh_headline": "2026 年 4–5 月德国两大公立医院体系全面调薪：TVAöD 全学年再涨 +75 €/月，TVA-L 确立 2026/2027/2028 三连涨阶梯",
+    "zh_impact_points": [
+      "市立医院（Klinikum / Vivantes 等执行 TVAöD）：自 2026-05-01 起 BBiG 首年达 1,368.26 €，Pflege 首年达 1,490.69 €。",
+      "州立大学附属医院（Uniklinik 执行 TVA-L，除黑森州 TV-H 与柏林 Charité 专属协议外）：MTR/MTL/OTA/ATA 适用的 TVA-L Gesundheit 在 2027 年 3 月（正好覆盖你毕业秋招入学季！）首年高达 1,400.74 €，第三年达 1,557.53 €。",
+      "现金流极大改善：单身学徒首年实到手净额约 1,060–1,180 €，若能排上医院员工宿舍（月租 280–420 €），每月可结余 200–350 €，完全无需动用父母后续补贴。"
+    ]
+  },
+  "checklist": [
+    {
+      "id": "tv-1",
+      "text": "收到医院 Offer 时核对雇主属性：市立/县立医院查 TVAöD (VKA)，联邦州属大学医院查 TVA-L，黑森州查 TVA-H，教会医院查 AVR"
+    },
+    {
+      "id": "tv-2",
+      "text": "确认 MTR / MTL / OTA / ATA 合同归入 TVA-L Gesundheit 或 TVAöD-Pflege / BBiG 条款，首年税前均 > 1,295 €"
+    },
+    {
+      "id": "tv-3",
+      "text": "留意合同中的年终特别津贴（Jahressonderzahlung，通常为 11 月发放约 90% 月津贴）与结业一次性奖金（Abschlussprämie 400 €）"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sec-tv-tvaoed",
+      "zh_heading": "一、 市政公立与联邦体系：TVAöD-BBiG 与 TVAöD-Pflege（2026.05 最新执行标准）",
+      "de_heading": "TVAöD – Auszubildende bei Bund und Kommunen (VKA) ab 01.05.2026",
+      "zh_digest": "全德绝大多数市立医院（Städtisches Klinikum）、县立医院（Kreiskliniken）及联邦机构执行 TVAöD。自 2026 年 5 月 1 日起执行二阶段上调（每学年在 2025 年基础上再加 75 欧元）。",
+      "zh_bullets": [
+        "TVAöD-BBiG（常规受职业教育法监管技术岗及部分行政/医技岗）：第 1 年 1,368.26 €（税后约 1,080 €）| 第 2 年 1,418.20 € | 第 3 年 1,464.02 €。",
+        "TVAöD-Pflege（临床护理 Pflegefachmann/-frau 及纳入护理附表的医院医疗技术助理岗）：第 1 年 1,490.69 €（税后约 1,175 €）| 第 2 年 1,552.07 € | 第 3 年 1,653.38 €。",
+        "注：德国学徒首年月薪在 ~1,300–1,500 € 区间处于德国个人所得税起征免税额（Grundfreibetrag）之内，单身无子女（Steuerklasse I）无需缴纳工资税（Lohnsteuer = 0 €），仅代扣约 20.5%–21.5% 的法定四大社会保险。"
+      ],
+      "table_data": {
+        "headers": [
+          "协议细类",
+          "第 1 学年 (税前 / 估净)",
+          "第 2 学年 (税前)",
+          "第 3 学年 (税前)",
+          "较 §16a 红线 (1,048€)"
+        ],
+        "rows": [
+          [
+            "TVAöD - BT - BBiG (2026.05起)",
+            "1,368.26 € (~1,080 € 净)",
+            "1,418.20 €",
+            "1,464.02 €",
+            "+320.26 € (高薪安全)"
+          ],
+          [
+            "TVAöD - BT - Pflege (2026.05起)",
+            "1,490.69 € (~1,175 € 净)",
+            "1,552.07 €",
+            "1,653.38 €",
+            "+442.69 € (高薪安全)"
+          ]
+        ]
+      },
+      "de_verbatim": "TVAöD - Auszubildende bei Bund und Kommunen (VKA) – Monatsgehälter brutto:\n1) TVAöD - BT - BBiG (gültig ab 01.05.2026, gegenüber 01.04.2025 +75,00 EUR):\n   - 1. Ausbildungsjahr: 1.368,26 EUR (vorher ab 01.04.2025: 1.293,26 EUR)\n   - 2. Ausbildungsjahr: 1.418,20 EUR (vorher ab 01.04.2025: 1.343,20 EUR)\n   - 3. Ausbildungsjahr: 1.464,02 EUR (vorher ab 01.04.2025: 1.389,02 EUR)\n   - 4. Ausbildungsjahr: 1.527,59 EUR\n2) TVAöD - BT - Pflege nach § 1 Abs. 1 Buchstabe b (gültig ab 01.05.2026):\n   - 1. Ausbildungsjahr: 1.490,69 EUR (vorher ab 01.04.2025: 1.415,69 EUR)\n   - 2. Ausbildungsjahr: 1.552,07 EUR (vorher ab 01.04.2025: 1.477,07 EUR)\n   - 3. Ausbildungsjahr: 1.653,38 EUR (vorher ab 01.04.2025: 1.578,38 EUR)"
+    },
+    {
+      "id": "sec-tv-tval",
+      "zh_heading": "二、 联邦州立大学附属医院体系：TVA-L Gesundheit / Pflege / BBiG（2026–2028 三连涨）",
+      "de_heading": "TVA-L – Tarifvertrag für Auszubildende der Länder (Tabellen 2026 / 2027 / 2028)",
+      "zh_digest": "你重点瞄准的德国各大州立大学附属医院（如慕尼黑大学医院 LMU、维尔茨堡大学医院 UKW、海德堡、弗赖堡、蒂宾根、波恩、科隆、德累斯顿等 Uniklinik）执行各州集体协议 TVA-L。最新劳资协议已直接锁死直至 2028 年的三轮阶梯涨薪！",
+      "zh_bullets": [
+        "MTR / MTL / OTA / ATA 对口适用《TVA-L Gesundheit》：2026.04 起首年 1,340.74 €；到 2027.03（恰好是你毕业赴德入学年份！）首年自动升至 1,400.74 €，2028.01 升至 1,430.74 €！",
+        "大学医院临床护理适用《TVA-L Pflege》：2026.04 起首年 1,440.70 €；2027.03 起首年升至 1,500.70 €，第三年高达 1,673.00 €（2028 年达 1,703.00 €）！",
+        "大学工程车间机电/电子技师适用《TVA-L BBiG》：2026.04 起首年 1,296.82 €；2027.03 起首年升至 1,356.82 €。"
+      ],
+      "table_data": {
+        "headers": [
+          "TVA-L 大学医院协议类别",
+          "2026.04–2027.02 (1./2./3.年)",
+          "2027.03–2027.12 (你入学期)",
+          "2028.01 起 (1./2./3.年)"
+        ],
+        "rows": [
+          [
+            "TVA-L Gesundheit (MTR/MTL/OTA/ATA)",
+            "1,340.74 / 1,400.80 / 1,497.53 €",
+            "1,400.74 / 1,460.80 / 1,557.53 €",
+            "1,430.74 / 1,490.80 / 1,587.53 €"
+          ],
+          [
+            "TVA-L Pflege (大学医院护理)",
+            "1,440.70 / 1,506.70 / 1,613.00 €",
+            "1,500.70 / 1,566.70 / 1,673.00 €",
+            "1,530.70 / 1,596.70 / 1,703.00 €"
+          ],
+          [
+            "TVA-L BBiG (高校机电/电子车间)",
+            "1,296.82 / 1,350.96 / 1,400.61 €",
+            "1,356.82 / 1,410.96 / 1,460.61 €",
+            "1,386.82 / 1,440.96 / 1,490.61 €"
+          ]
+        ]
+      },
+      "de_verbatim": "Tarifvertrag für Auszubildende der Länder (TVA-L) – Monatsgehälter brutto:\nA) TVA-L Gesundheit (u. a. MTR, MTL, OTA, ATA an Universitätskliniken der Länder):\n   - 01.04.2026 bis 28.02.2027: 1. Jahr 1.340,74 EUR | 2. Jahr 1.400,80 EUR | 3. Jahr 1.497,53 EUR\n   - 01.03.2027 bis 31.12.2027: 1. Jahr 1.400,74 EUR | 2. Jahr 1.460,80 EUR | 3. Jahr 1.557,53 EUR\n   - ab 01.01.2028:             1. Jahr 1.430,74 EUR | 2. Jahr 1.490,80 EUR | 3. Jahr 1.587,53 EUR\nB) TVA-L Pflege:\n   - 01.04.2026 bis 28.02.2027: 1. Jahr 1.440,70 EUR | 2. Jahr 1.506,70 EUR | 3. Jahr 1.613,00 EUR\n   - 01.03.2027 bis 31.12.2027: 1. Jahr 1.500,70 EUR | 2. Jahr 1.566,70 EUR | 3. Jahr 1.673,00 EUR\n   - ab 01.01.2028:             1. Jahr 1.530,70 EUR | 2. Jahr 1.596,70 EUR | 3. Jahr 1.703,00 EUR\nC) TVA-L BBiG:\n   - 01.04.2026 bis 28.02.2027: 1. Jahr 1.296,82 EUR | 2. Jahr 1.350,96 EUR | 3. Jahr 1.400,61 EUR\n   - 01.03.2027 bis 31.12.2027: 1. Jahr 1.356,82 EUR | 2. Jahr 1.410,96 EUR | 1.460,61 EUR"
+    }
+  ],
+  "diff_blocks": [
+    {
+      "section_title": "TVAöD - BT - BBiG 市政与联邦学徒月薪（2026.05 二阶段生效）",
+      "change_type": "modified",
+      "impact_tag": "涨薪 +75 € / 月",
+      "old_de": "ab 01.04.2025: 1. Ausbildungsjahr 1.293,26 € | 2. Ausbildungsjahr 1.343,20 € | 3. Ausbildungsjahr 1.389,02 €",
+      "new_de": "ab 01.05.2026: 1. Ausbildungsjahr 1.368,26 € | 2. Ausbildungsjahr 1.418,20 € | 3. Ausbildungsjahr 1.464,02 €",
+      "old_zh": "2025.04–2026.04 标准：首年 1,293.26 € / 次年 1,343.20 € / 第三年 1,389.02 €。",
+      "new_zh": "2026.05 现行标准：全学年上调 75 欧元，首年达 1,368.26 € / 次年 1,418.20 € / 第三年 1,464.02 €（高出免自保金红线 +320.26 €）。"
+    },
+    {
+      "section_title": "TVAöD - BT - Pflege 市政公立医院护理与医疗岗（2026.05 二阶段生效）",
+      "change_type": "modified",
+      "impact_tag": "涨薪 +75 € / 月",
+      "old_de": "ab 01.04.2025: 1. Ausbildungsjahr 1.415,69 € | 2. Ausbildungsjahr 1.477,07 € | 3. Ausbildungsjahr 1.578,38 €",
+      "new_de": "ab 01.05.2026: 1. Ausbildungsjahr 1.490,69 € | 2. Ausbildungsjahr 1.552,07 € | 3. Ausbildungsjahr 1.653,38 €",
+      "old_zh": "2025.04–2026.04 标准：首年 1,415.69 € / 次年 1,477.07 € / 第三年 1,578.38 €。",
+      "new_zh": "2026.05 现行标准：首年涨至 1,490.69 € / 次年 1,552.07 € / 第三年 1,653.38 €（高出免自保金红线 +442.69 €）。"
+    },
+    {
+      "section_title": "TVA-L Gesundheit 州立大学附属医院 MTR/MTL/OTA/ATA 调薪阶梯",
+      "change_type": "added",
+      "impact_tag": "2026–2028 新劳资协议",
+      "old_de": "Frühere TVA-L Gesundheit Tabelle (bis 03/2026): 1. Jahr 1.280,74 € | 2. Jahr 1.340,80 € | 3. Jahr 1.437,53 €",
+      "new_de": "Neue TVA-L Gesundheit Stufen: ab 04/2026: 1.340,74 € -> ab 03/2027: 1.400,74 € -> ab 01/2028: 1.430,74 € im 1. Ausbildungsjahr.",
+      "old_zh": "2026 年 3 月前旧表：大学医院医疗技术学徒首年 1,280.74 €。",
+      "new_zh": "最新三连涨协议：2026.04 起首年 1,340.74 €；2027.03 起（毕业当年秋招！）首年达 1,400.74 €；2028.01 起达 1,430.74 €。"
+    }
+  ],
+  "available_archive_dates": [
+    "2025-04-01",
+    "2026-05-01",
+    "2026-12-19"
+  ]
+}

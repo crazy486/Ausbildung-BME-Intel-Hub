@@ -1,0 +1,159 @@
+{
+  "id": "diplo-china-16a",
+  "category": "visa_16a",
+  "category_label": "签证与递签合规",
+  "order": 1,
+  "zh_title": "德国驻华使领馆《职业培训签证申请须知（§ 16a AufenthG）》及法定原文",
+  "de_title": "Merkblatt zum nationalen Visum für eine Berufsausbildung (§ 16a AufenthG)",
+  "issuing_authority": "德国驻华大使馆 / 领事馆 & 联邦司法部 (BMJ)",
+  "issuing_authority_de": "Deutsche Vertretungen in China & Bundesministerium der Justiz",
+  "official_url": "https://china.diplo.de/cn-zh/service/visa-einreise",
+  "statutory_url": "https://www.gesetze-im-internet.de/aufenthg_2004/__16a.html",
+  "archived_pdf_path": "docs/files/diplo-china-16a-merkblatt.pdf",
+  "archived_txt_path": "docs/files/diplo-china-16a-merkblatt.txt",
+  "fetch_mode": "auto_live",
+  "fetch_mode_label": "法定原文实时直连 + 领馆须知权威归档",
+  "version_tag": "Stand 2026.12（现行 BAföG 联动版）",
+  "last_verified_at": "2026-12-19T03:30:00Z",
+  "content_hash": "9fe5037abefa95e2",
+  "key_metrics": [
+    {
+      "label": "企业培训免自保金红线（税前）",
+      "value": "≥ 1,048 € / 月",
+      "sub": "首年合同月津贴达标即免冻结 Sperrkonto",
+      "tone": "brand"
+    },
+    {
+      "label": "参考税后净收入核定线",
+      "value": "≥ 822 – 992 € / 月",
+      "sub": "视是否包住宿与医保代扣情况由使馆最终核定",
+      "tone": "safe"
+    },
+    {
+      "label": "企业双元制 APS 要求",
+      "value": "100% 豁免 APS",
+      "sub": "严格区别于双元制大学 Duales Studium",
+      "tone": "safe"
+    },
+    {
+      "label": "合格职业培训语言门槛",
+      "value": "通常需德语 B1",
+      "sub": "医疗护理岗建议 B2（或雇主书面确认语言充足）",
+      "tone": "warn"
+    }
+  ],
+  "update_summary": {
+    "updated_at": "2025-09-01",
+    "previous_version_date": "2024-09-01",
+    "current_version_date": "2026-12-19",
+    "risk_level": "high",
+    "change_count": 3,
+    "zh_headline": "随联邦 BAföG 基准上调，§16a 免自保金税前参考线由 992 € 上调至 1,048 €/月，并全面接入 Auslandsportal 线上递签",
+    "zh_impact_points": [
+      "生活费自给红线上调：首年合同税前月津贴若低于 1,048 €，差额部分须按『月差额 × 12 个月』存入冻结自保金账户（Sperrkonto），直接威胁 3–4 万 RMB 总预算底线。",
+      "对 BME 首选赛道影响：公立/大学医院（TVAöD 1,368 € / TVA-L 1,341–1,401 €）与知名医械厂（IG Metall ~1,160 €+）依然稳跨新红线 110–350 €/月，零自保金冻结压力。",
+      "递签通道升级：全面推行德国外交部 Auslandsportal（digital.diplo.de）在线上传预审，减少线下退件重约风险。"
+    ]
+  },
+  "checklist": [
+    {
+      "id": "c16a-1",
+      "text": "经德国 IHK / HWK 备案或公立医院学校签署的正式《职业培训合同》（Ausbildungsvertrag），明确载明首年税前月薪 ≥ 1,048 €"
+    },
+    {
+      "id": "c16a-2",
+      "text": "由雇主配合签署的《培训计划》（Ausbildungsplan）及《雇佣关系声明表》（Erklärung zum Beschäftigungsverhältnis）"
+    },
+    {
+      "id": "c16a-3",
+      "text": "德国联邦就业局（BA）出具的《预批准函》（Vorabzustimmung nach § 36 BeschV，强烈建议由雇主提前申请以加速出签）"
+    },
+    {
+      "id": "c16a-4",
+      "text": "歌德学院（Goethe）、telc 或 ÖSD 出具的德语 B1 / B2 正式等级证书（医疗与临床接触岗务必冲刺 B2）"
+    },
+    {
+      "id": "c16a-5",
+      "text": "国内高中毕业证 / BME 本科在读或毕业证明公证件 + 省级外办《海牙附加证明书》（Apostille）"
+    },
+    {
+      "id": "c16a-6",
+      "text": "医疗技术岗（MTR/MTL/OTA/ATA）专属：目标医院所在联邦州《中等学校毕业证等效认定函》（Schulabschluss-Anerkennung）"
+    },
+    {
+      "id": "c16a-7",
+      "text": "覆盖入境后至培训合同正式生效首日之间的旅行医疗保险（Incoming-Krankenversicherung）及有效护照、生物识别证件照"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sec-16a-statute",
+      "zh_heading": "一、 法律依据：德国《居留法》第 16a 条（§ 16a AufenthG）",
+      "de_heading": "§ 16a AufenthG – Berufsausbildung; berufliche Weiterbildung",
+      "zh_digest": "§ 16a AufenthG 是非欧盟公民赴德接受企业双元制（betriebliche Berufsausbildung）及医院学校制职业培训（schulische Berufsausbildung）的唯一法定居留条款。2024 年《技术移民法》修订后，该条款确立了『应当签发（soll erteilt werden）』原则（即满足法定条件时签证官原则上无自由裁量拒签权），并将独立兼职上限放宽至每周 20 小时。",
+      "zh_bullets": [
+        "绝对区分双元制职业培训（Ausbildung，适用 §16a，免 APS 审核）与双元制大学（Duales Studium，属高等教育适用 §16b，强制要求 APS 审核与高考/本科审核证书）。",
+        "第 1 款与第 2 款：只要获得联邦就业局（BA）依据 § 39 批准，即可获批培训居留许可。",
+        "第 3 款：只要从事『合格职业培训（qualifizierte Berufsausbildung，学制至少 2 年）』，学徒合法享有每周最多 20 小时的独立副业打工许可；合格职业培训原则上要求具备德语 B1 水平（若培训机构已测试确认或预备语言班衔接除外）。"
+      ],
+      "de_verbatim": "§ 16a AufenthG Berufsausbildung; berufliche Weiterbildung\n(1) Eine Aufenthaltserlaubnis zum Zweck der betrieblichen Aus- und Weiterbildung soll erteilt werden, wenn die Bundesagentur für Arbeit nach § 39 zugestimmt hat oder durch die Beschäftigungsverordnung oder zwischenstaatliche Vereinbarung bestimmt ist, dass die Aus- und Weiterbildung ohne Zustimmung der Bundesagentur für Arbeit zulässig ist.\n(2) Eine Aufenthaltserlaubnis zum Zweck der schulischen Berufsausbildung soll erteilt werden, wenn sie nach bundes- oder landesrechtlichen Regelungen zu einem staatlich anerkannten Berufsabschluss führt und sich der Bildungsgang nicht überwiegend an Staatsangehörige eines Staates richtet.\n(3) Die Aufenthaltserlaubnis nach Absatz 1 oder Absatz 2 berechtigt nur bei einer qualifizierten Berufsausbildung zur Ausübung einer vom Zweck nach Absatz 1 oder Absatz 2 unabhängigen Beschäftigung von bis zu 20 Stunden je Woche. Bei einer qualifizierten Berufsausbildung wird eine Aufenthaltserlaubnis zum Zweck der Berufsausbildung nur erteilt, wenn der Ausländer über ausreichende deutsche Sprachkenntnisse verfügt (Niveau B1 GER), sofern die für die konkrete Berufsausbildung erforderlichen Sprachkenntnisse nicht durch die Bildungseinrichtung geprüft wurden."
+    },
+    {
+      "id": "sec-16a-livelihood",
+      "zh_heading": "二、 生活费保障与免自保金（Sperrkonto）核算红线",
+      "de_heading": "Lebensunterhaltssicherung (§ 5 Abs. 1 Nr. 1 AufenthG i.V.m. BAföG-Bedarfssatz)",
+      "zh_digest": "德国驻华使领馆在审核 §16a 签证时，以联邦《教育促进法》（BAföG）规定的最高生活需求基准加医疗保险核定每月最低生活费要求。对于带薪双元制培训，培训合同载明的首年固定月津贴可直接冲抵生活费要求。",
+      "zh_bullets": [
+        "免冻结自保金基准：当前驻华使领馆执行参考线为首年税前月津贴 ≥ 1,048 欧元（对应扣除法定社保后的净额约 ≥ 822–992 欧元，具体取决于雇主是否提供低价员工宿舍及具体税保测算，务必以递签当季使馆最新 PDF 为准）。",
+        "差额补足机制：若不幸签约首年税前仅 850 € 的小微企业，使馆会要求将每月净差额（约 150–200 € × 12 个月 ≈ 1,800–2,400 €，折合 1.5–2 万人民币）冻结进德国 Sperrkonto，这将直接击穿 3–4 万人民币极限启动预算！因此选岗时必须锁死首年 ≥ 1,100 € 的公立医院与医械制造企业。",
+        "签证规费：D 类长期国家签证官方规费固定为 75 欧元（按使馆当日汇率折算人民币收取），无任何官方『加急费』或『内推通道费』。"
+      ],
+      "de_verbatim": "Nachweis der Lebensunterhaltssicherung bei betrieblicher / vergüteter Berufsausbildung:\n- Richtwert gemäß aktuellem BAföG-Höchstsatz zuzüglich Krankenversicherungsschutz: mindestens 1.048,- EUR brutto pro Monat im 1. Ausbildungsjahr (bzw. ca. 822,- bis 992,- EUR netto je nach Unterkunfts- und Sozialversicherungsnachweis).\n- Wird dieser Betrag durch die vertraglich vereinbarte Ausbildungsvergütung (Ausbildungsvertrag) vollständig gedeckt, ist KEIN Sperrkonto erforderlich.\n- Liegt die Ausbildungsvergütung unter dem Richtwert, muss lediglich der monatliche Differenzbetrag für die ersten 12 Monate auf einem deutschen Sperrkonto nachgewiesen werden.\n- Visumgebühr (Nationales Visum Kategorie D): 75,00 EUR."
+    },
+    {
+      "id": "sec-16a-bme-plausibility",
+      "zh_heading": "三、 本科生申请双元制的动机合理性（Plausibilität）审查要点",
+      "de_heading": "Prüfung der Plausibilität bei Bewerbern mit Hochschulhintergrund",
+      "zh_digest": "国内本科毕业生申请德国中等职业培训（Ausbildung），在签证审核与雇主面试中最核心的审查点是『动机合理性（Plausibilität）』——即证明并非借培训之名行非法滞留之实，也不是盲目降级。",
+      "zh_bullets": [
+        "BME 跨界降维打击逻辑：国内生物医学工程偏重理论通识与实验室电路/算法，缺乏德国法定临床医疗技术（MTBG 执业许可）或精密医械车间 GMP 一线资质；通过三年双元制考取德国国家认可的 MTR/MTL/OTA 或医械电子技师资格并长期留任，职业进阶链条极其严密自洽。",
+        "语言硬实力背书：递签时直接持有歌德/telc B2 证书（而非仅靠雇主勾选『免语言证明』），能将使馆电调抽查与怀疑概率降至最低。"
+      ],
+      "de_verbatim": "Hinweise zur Plausibilitätsprüfung im Visumverfahren:\nBewerberinnen und Bewerber mit bereits begonnenem oder abgeschlossenem Hochschulstudium legen im Motivationsschreiben schlüssig dar, inwiefern die praxisorientierte deutsche Berufsausbildung (z. B. nach MTBG oder BBiG in der Medizintechnik) an die bisherigen Fachkenntnisse anknüpft und welche konkreten beruflichen Perspektiven im Ausbildungsbetrieb angestrebt werden. Ein anerkanntes Sprachzertifikat (Goethe / telc / ÖSD Niveau B1/B2) belegt die Ausbildungsfähigkeit."
+    }
+  ],
+  "diff_blocks": [
+    {
+      "section_title": "生活费证明与免自保金月薪基准（Lebensunterhaltssicherung）",
+      "change_type": "modified",
+      "impact_tag": "高影响 · 选岗薪资底线",
+      "old_de": "Richtwert für betriebliche Berufsausbildung: mindestens 992,- EUR brutto/Monat (bzw. ca. 770,- EUR netto) gemäß früherem BAföG-Satz.",
+      "new_de": "Richtwert für betriebliche Berufsausbildung: mindestens 1.048,- EUR brutto/Monat (bzw. ca. 822,- bis 992,- EUR netto) gemäß angepasstem BAföG-Bedarfssatz.",
+      "old_zh": "旧版基准：首年培训合同税前月薪达到 992 欧元（净收入约 770 欧元）即可免开冻结自保金账户。",
+      "new_zh": "现行基准：随联邦 BAföG 标准上调，首年培训合同税前月薪须 ≥ 1,048 欧元（净收入参考约 822–992 欧元）方可全额免除自保金冻结（Sperrkonto）。"
+    },
+    {
+      "section_title": "法定独立兼职许可时长（§ 16a Abs. 3 AufenthG）",
+      "change_type": "modified",
+      "impact_tag": "利好 · 留德现金流安全垫",
+      "old_de": "Die Aufenthaltserlaubnis berechtigt zur Ausübung einer von der Berufsausbildung unabhängigen Beschäftigung von bis zu zehn Stunden je Woche.",
+      "new_de": "Die Aufenthaltserlaubnis nach Absatz 1 oder Absatz 2 berechtigt nur bei einer qualifizierten Berufsausbildung zur Ausübung einer vom Zweck unabhängigen Beschäftigung von bis zu 20 Stunden je Woche.",
+      "old_zh": "旧版居留法：培训期间仅允许每周最多 10 小时的独立兼职副业。",
+      "new_zh": "现行居留法：合格职业培训学徒每周最多可合法兼职 20 小时（建议仅在适应德语与主业后适度补充，不作为签证基础资金）。"
+    },
+    {
+      "section_title": "递签受理门户与公证认证形式（Auslandsportal & Apostille）",
+      "change_type": "modified",
+      "impact_tag": "流程简化 · 节省认证预算",
+      "old_de": "Antragstellung ausschließlich in Papierform nach Terminbuchung; chinesische Urkunden bedürfen der konsularischen Legalisation.",
+      "new_de": "Digitale Vorprüfung über das Auslandsportal (digital.diplo.de) vor dem Vor-Ort-Termin (Fingerabdrücke); chinesische öffentliche Urkunden mit Haager Apostille.",
+      "old_zh": "旧流程：线下预约递交双份纸质材料；国内毕业证公证书需办理外交部+德国使领馆双认证（耗时久、费用高）。",
+      "new_zh": "现行流程：通过外交部 Auslandsportal 线上上传预审后再预约录指纹；中国公证书仅需省级外办签发单次《海牙附加证明书（Apostille）》。"
+    }
+  ],
+  "available_archive_dates": [
+    "2024-09-01",
+    "2025-09-01",
+    "2026-12-19"
+  ]
+}

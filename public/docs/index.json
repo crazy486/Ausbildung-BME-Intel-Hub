@@ -1,0 +1,384 @@
+{
+  "meta": {
+    "version": "2.0.0",
+    "updated_at": "2026-12-19T03:41:03Z",
+    "total_documents": 8,
+    "redline_brutto_eur": 1048,
+    "redline_netto_eur": 822,
+    "redline_netto_upper_eur": 992,
+    "budget_rmb_range": "30,000 – 40,000 RMB"
+  },
+  "documents": [
+    {
+      "id": "diplo-china-16a",
+      "category": "visa_16a",
+      "category_label": "签证与递签合规",
+      "order": 1,
+      "zh_title": "德国驻华使领馆《职业培训签证申请须知（§ 16a AufenthG）》及法定原文",
+      "de_title": "Merkblatt zum nationalen Visum für eine Berufsausbildung (§ 16a AufenthG)",
+      "issuing_authority": "德国驻华大使馆 / 领事馆 & 联邦司法部 (BMJ)",
+      "official_url": "https://china.diplo.de/cn-zh/service/visa-einreise",
+      "statutory_url": "https://www.gesetze-im-internet.de/aufenthg_2004/__16a.html",
+      "archived_pdf_path": "docs/files/diplo-china-16a-merkblatt.pdf",
+      "archived_txt_path": "docs/files/diplo-china-16a-merkblatt.txt",
+      "fetch_mode": "auto_live",
+      "fetch_mode_label": "法定原文实时直连 + 领馆须知权威归档",
+      "version_tag": "Stand 2026.12（现行 BAföG 联动版）",
+      "last_verified_at": "2026-12-19T03:30:00Z",
+      "content_hash": "9fe5037abefa95e2",
+      "key_metrics": [
+        {
+          "label": "企业培训免自保金红线（税前）",
+          "value": "≥ 1,048 € / 月",
+          "sub": "首年合同月津贴达标即免冻结 Sperrkonto",
+          "tone": "brand"
+        },
+        {
+          "label": "参考税后净收入核定线",
+          "value": "≥ 822 – 992 € / 月",
+          "sub": "视是否包住宿与医保代扣情况由使馆最终核定",
+          "tone": "safe"
+        }
+      ],
+      "update_summary": {
+        "updated_at": "2025-09-01",
+        "previous_version_date": "2024-09-01",
+        "current_version_date": "2026-12-19",
+        "risk_level": "high",
+        "change_count": 3,
+        "zh_headline": "随联邦 BAföG 基准上调，§16a 免自保金税前参考线由 992 € 上调至 1,048 €/月，并全面接入 Auslandsportal 线上递签",
+        "zh_impact_points": [
+          "生活费自给红线上调：首年合同税前月津贴若低于 1,048 €，差额部分须按『月差额 × 12 个月』存入冻结自保金账户（Sperrkonto），直接威胁 3–4 万 RMB 总预算底线。",
+          "对 BME 首选赛道影响：公立/大学医院（TVAöD 1,368 € / TVA-L 1,341–1,401 €）与知名医械厂（IG Metall ~1,160 €+）依然稳跨新红线 110–350 €/月，零自保金冻结压力。",
+          "递签通道升级：全面推行德国外交部 Auslandsportal（digital.diplo.de）在线上传预审，减少线下退件重约风险。"
+        ]
+      },
+      "section_count": 3,
+      "diff_count": 3
+    },
+    {
+      "id": "auslandsportal-guide",
+      "category": "visa_16a",
+      "category_label": "签证与递签合规",
+      "order": 2,
+      "zh_title": "德国外交部 Auslandsportal 线上电子递签材料清单与预审流程规范",
+      "de_title": "Auslandsportal des Auswärtigen Amts (digital.diplo.de) – Leitfaden Online-Visumverfahren § 16a",
+      "issuing_authority": "德国联邦外交部领事司 (Auswärtiges Amt)",
+      "official_url": "https://digital.diplo.de",
+      "statutory_url": "https://china.diplo.de/cn-zh/service/visa-einreise",
+      "archived_pdf_path": "docs/files/auslandsportal-16a-checklist.pdf",
+      "archived_txt_path": "docs/files/auslandsportal-16a-checklist.txt",
+      "fetch_mode": "curated_waf_shielded",
+      "fetch_mode_label": "门户登录墙保护 · 权威清单归档（支持本地一键更新）",
+      "version_tag": "2026 全球电子化递签正式版",
+      "last_verified_at": "2026-12-19T03:30:00Z",
+      "content_hash": "a84de6f8bdf787a4",
+      "key_metrics": [
+        {
+          "label": "线上预审典型周期",
+          "value": "1 – 3 周",
+          "sub": "材料缺漏在线直接退回补传，免跑现场白跑一趟",
+          "tone": "safe"
+        },
+        {
+          "label": "BA 预批准加速后总耗时",
+          "value": "约 2 – 5 周下签",
+          "sub": "持 §36 BeschV Vorabzustimmung 可免驻德外管局漫长协查",
+          "tone": "brand"
+        }
+      ],
+      "update_summary": {
+        "updated_at": "2026-01-15",
+        "previous_version_date": "2024-11-01",
+        "current_version_date": "2026-12-19",
+        "risk_level": "medium",
+        "change_count": 2,
+        "zh_headline": "德国驻华各辖区 §16a 职业培训签证全面接入 digital.diplo.de 在线预审，支持 PDF 原件直传与在线补件",
+        "zh_impact_points": [
+          "第 15–18 个月冲刺期可边准备本科毕设答辩、边在线提交合同扫描件预审，只需在预审通过后赴辖区 VFS/领馆录一次指纹。",
+          "对雇主端更加友好：德国医院或医械厂 HR 出具的电子签章版《Erklärung zum Beschäftigungsverhältnis》与 BA 预批函 PDF 可直接上传。"
+        ]
+      },
+      "section_count": 2,
+      "diff_count": 2
+    },
+    {
+      "id": "tvaoed-tval-tarif",
+      "category": "salary_tarif",
+      "category_label": "集体薪资与免自保金",
+      "order": 3,
+      "zh_title": "TVAöD & TVA-L 公立与大学附属医院学徒集体薪资表（2026–2028 实盘对照）",
+      "de_title": "Tarifverträge für Auszubildende: TVAöD (Bund/VKA) & TVA-L (BBiG / Gesundheit / Pflege) 2026–2028",
+      "issuing_authority": "德国联邦内政部 / 市政雇主联合会 (VKA) / 各州劳资共同体 (TdL)",
+      "official_url": "https://oeffentlicher-dienst.info/tvoed/bund/azubi.html",
+      "statutory_url": "https://oeffentlicher-dienst.info/tv-l/allg/azubi.html",
+      "archived_pdf_path": "docs/files/tvaoed-tval-azubi-2026.pdf",
+      "archived_txt_path": "docs/files/tvaoed-tval-azubi-2026.txt",
+      "fetch_mode": "auto_live",
+      "fetch_mode_label": "公开薪资库实时自动巡检（ISO-8859-1 无损解码）",
+      "version_tag": "TVAöD 2026.05 & TVA-L 2026–2028 最新生效表",
+      "last_verified_at": "2026-12-19T03:32:00Z",
+      "content_hash": "94a50af7e7e68600",
+      "key_metrics": [
+        {
+          "label": "市立公立医院首年（TVAöD）",
+          "value": "1,368.26 € 税前",
+          "sub": "护理/特定医疗岗 TVAöD-Pflege 首年高达 1,490.69 €",
+          "tone": "safe"
+        },
+        {
+          "label": "州立大学医院首年（TVA-L 医疗）",
+          "value": "1,340.74 € → 1,400.74 €",
+          "sub": "2027年3月1日起首年自动涨至 1,400.74 €（护理涨至 1,500.70 €）",
+          "tone": "brand"
+        }
+      ],
+      "update_summary": {
+        "updated_at": "2026-05-01",
+        "previous_version_date": "2025-04-01",
+        "current_version_date": "2026-12-19",
+        "risk_level": "medium",
+        "change_count": 4,
+        "zh_headline": "2026 年 4–5 月德国两大公立医院体系全面调薪：TVAöD 全学年再涨 +75 €/月，TVA-L 确立 2026/2027/2028 三连涨阶梯",
+        "zh_impact_points": [
+          "市立医院（Klinikum / Vivantes 等执行 TVAöD）：自 2026-05-01 起 BBiG 首年达 1,368.26 €，Pflege 首年达 1,490.69 €。",
+          "州立大学附属医院（Uniklinik 执行 TVA-L，除黑森州 TV-H 与柏林 Charité 专属协议外）：MTR/MTL/OTA/ATA 适用的 TVA-L Gesundheit 在 2027 年 3 月（正好覆盖你毕业秋招入学季！）首年高达 1,400.74 €，第三年达 1,557.53 €。",
+          "现金流极大改善：单身学徒首年实到手净额约 1,060–1,180 €，若能排上医院员工宿舍（月租 280–420 €），每月可结余 200–350 €，完全无需动用父母后续补贴。"
+        ]
+      },
+      "section_count": 2,
+      "diff_count": 3
+    },
+    {
+      "id": "bibb-ausbildung-ordnungen",
+      "category": "beruf_anerkennung",
+      "category_label": "职业条例与学历认证",
+      "order": 4,
+      "zh_title": "BIBB 联邦学徒津贴统计与五大对口职业（MTBG / ATA-OTA-G / BBiG）法定培训大纲",
+      "de_title": "BIBB Tarifliche Ausbildungsvergütungen & Ausbildungsordnungen (MTBG / ATA-OTA-G / BBiG)",
+      "issuing_authority": "德国联邦职业教育研究所 (BIBB) & 联邦卫生部 / 经济部",
+      "official_url": "https://www.bibb.de",
+      "statutory_url": "https://www.gesetze-im-internet.de/mtbg/__1.html",
+      "archived_pdf_path": "docs/files/bibb-mtbg-bbig-ausbildungsordnung.pdf",
+      "archived_txt_path": "docs/files/bibb-mtbg-bbig-ausbildungsordnung.txt",
+      "fetch_mode": "auto_live",
+      "fetch_mode_label": "MTBG 法条直连 + BIBB 行业统计归档",
+      "version_tag": "MTBG 2023+ 现代医疗技术法 & BIBB 2026 统计版",
+      "last_verified_at": "2026-12-19T03:32:00Z",
+      "content_hash": "0f634159baafafc3",
+      "key_metrics": [
+        {
+          "label": "医疗技术法法定学时（MTR/MTL）",
+          "value": "2,600h 理论 + 2,000h 临床",
+          "sub": "三年全日制，全面废除私立学校学费并强制发放合理津贴",
+          "tone": "brand"
+        },
+        {
+          "label": "医械金属电气行业首年均薪",
+          "value": "1,120 – 1,250 € / 月",
+          "sub": "IG Metall 集体协议企业首年稳超 1,048 € 红线",
+          "tone": "safe"
+        }
+      ],
+      "update_summary": {
+        "updated_at": "2026-01-01",
+        "previous_version_date": "2024-01-01",
+        "current_version_date": "2026-12-19",
+        "risk_level": "low",
+        "change_count": 2,
+        "zh_headline": "MTBG 新法全面落地使 MTR/MTL 正式告别旧称 MTRA/MTLA 并确立高标准临床带教；BBiG §17 法定底薪虽微调至 682–724 € 但仍远低于签证免自保金线",
+        "zh_impact_points": [
+          "写德语动机信（Anschreiben）与搜索岗位时必须使用法定新职称『Medizinische/r Technologe/-in für Radiologie (MTR) / Laboratoriumsanalytik (MTL)』，展现对德国最新立法的专业认知。",
+          "识别低薪陷阱：德国 BBiG 法定最低学徒底薪（Mindestausbildungsvergütung）仅约 682–724 €/月，无集体协议约束的非医械小厂常按此发薪，必须通过岗位雷达的薪资安全器筛除。"
+        ]
+      },
+      "section_count": 2,
+      "diff_count": 2
+    },
+    {
+      "id": "make-it-in-germany-16a",
+      "category": "visa_16a",
+      "category_label": "签证与递签合规",
+      "order": 5,
+      "zh_title": "Make it in Germany 联邦政府门户：职业培训签证与德国雇主招录科普指南",
+      "de_title": "Make it in Germany – Visum zur Berufsausbildung & Leitfaden für Arbeitgeber",
+      "issuing_authority": "德国联邦经济和气候保护部 (BMWK) 联邦政府门户",
+      "official_url": "https://www.make-it-in-germany.com/de/visum-aufenthalt/arten/berufsausbildung",
+      "statutory_url": "https://www.make-it-in-germany.com/de/unternehmen/einreise/berufsausbildung",
+      "archived_pdf_path": "docs/files/make-it-in-germany-16a-leitfaden.pdf",
+      "archived_txt_path": "docs/files/make-it-in-germany-16a-leitfaden.txt",
+      "fetch_mode": "curated_waf_shielded",
+      "fetch_mode_label": "Radware 防火墙保护 · 已启用反爬脏页熔断与纯净权威归档",
+      "version_tag": "2026 国际学徒直招与雇主背书版",
+      "last_verified_at": "2026-12-19T03:30:00Z",
+      "content_hash": "810622a97141eed6",
+      "key_metrics": [
+        {
+          "label": "非欧盟直接网申合法性",
+          "value": "100% 官方鼓励直招",
+          "sub": "无需任何第三方中介，企业可直接跨国网签合同",
+          "tone": "safe"
+        },
+        {
+          "label": "独立副业兼职上限",
+          "value": "20 小时 / 周",
+          "sub": "较旧法翻倍，与本土大学生同权",
+          "tone": "brand"
+        }
+      ],
+      "update_summary": {
+        "updated_at": "2026-12-19",
+        "previous_version_date": "2024-06-01",
+        "current_version_date": "2026-12-19",
+        "risk_level": "low",
+        "change_count": 2,
+        "zh_headline": "已清除 v1.0 中被 Radware 验证页污染的假变动日志，恢复联邦政府门户针对国际学徒直招与雇主配合预批的权威章节",
+        "zh_impact_points": [
+          "实战妙用：当德国中小型医械企业或地方医院 HR 首次遇到中国 DIY 申请者、担心跨国招录手续繁琐时，可在求职邮件末尾附上本指南的『Unternehmen（雇主专区）』官方链接，一键消除对方顾虑。",
+          "后台防污染加固：监控脚本现已内置 Radware / Cloudflare 反爬页指纹熔断器，绝不再把验证页 Incident ID 误报为政策变动。"
+        ]
+      },
+      "section_count": 2,
+      "diff_count": 1
+    },
+    {
+      "id": "anabin-anerkennung-guide",
+      "category": "beruf_anerkennung",
+      "category_label": "职业条例与学历认证",
+      "order": 6,
+      "zh_title": "Anabin 数据库 & 各联邦州学校毕业证等效认证（Schulabschluss-Anerkennung）实操指引",
+      "de_title": "anabin (KMK) & Zeugnisanerkennungsstellen der Länder – Gleichwertigkeit ausländischer Schulabschlüsse",
+      "issuing_authority": "德国各州文教部长联席会议 (KMK / ZAB) & 各联邦州证书认证处",
+      "official_url": "https://anabin.kmk.org",
+      "statutory_url": "https://www.anerkennung-in-deutschland.de",
+      "archived_pdf_path": "docs/files/anabin-schulabschluss-anerkennung.pdf",
+      "archived_txt_path": "docs/files/anabin-schulabschluss-anerkennung.txt",
+      "fetch_mode": "curated_waf_shielded",
+      "fetch_mode_label": "SPA 动态库 · 权威实操规范归档",
+      "version_tag": "海牙认证（Apostille）衔接版",
+      "last_verified_at": "2026-12-19T03:30:00Z",
+      "content_hash": "0032ebbe485a2dd8",
+      "key_metrics": [
+        {
+          "label": "医院学校岗（MTR/MTL/OTA）",
+          "value": "多数州需州级学历等效函",
+          "sub": "提前 6–8 周向目标医院所在州 Zeugnisanerkennungsstelle 申请",
+          "tone": "warn"
+        },
+        {
+          "label": "医械企业岗（IHK 机电/电子）",
+          "value": "通常免州级认证",
+          "sub": "企业自主认可你经公证翻译的高中/本科成绩单即可签约",
+          "tone": "safe"
+        }
+      ],
+      "update_summary": {
+        "updated_at": "2025-06-01",
+        "previous_version_date": "2023-11-07",
+        "current_version_date": "2026-12-19",
+        "risk_level": "medium",
+        "change_count": 2,
+        "zh_headline": "中国加入《海牙公约》后德国各州证书认证处（Zeugnisanerkennungsstelle）全面接受附加证明书（Apostille），并明确医疗技术岗州级管辖分工",
+        "zh_impact_points": [
+          "关键防踩坑：很多 DIY 申请者不知道申请大学医院 MTR/MTL/OTA/ATA 时，虽然免 APS，但医院下属职业学校依法受各州卫生/教育部监管，入学注册前必须提交该联邦州出具的『德国中等学历（Mittlerer Schulabschluss）或高中毕业（Abitur）等效认定书』！",
+          "预算与时间规划：许多州（如巴伐利亚 ZASt Püttlach/Gunzenhausen、北威州 Düsseldorf、巴符州 Stuttgart RP）要求提供该州雇主的面试邀请或意向接收函（Einstellungszusage）才受理非本州居民申请，审批耗时 4–8 周、规费约 25–100 €，务必在第 11–13 个月拿到医院初步意向后第一时间寄送！"
+        ]
+      },
+      "section_count": 2,
+      "diff_count": 1
+    },
+    {
+      "id": "stag-10-einbuergerung",
+      "category": "long_term_horizon",
+      "category_label": "中长期永居与跨国规划",
+      "order": 7,
+      "zh_title": "【中长期跟踪】德国《国籍法》StAG §10 五年入籍与《居留法》§18c 两年永居法定条款",
+      "de_title": "§ 10 Staatsangehörigkeitsgesetz (StAG) & § 18c AufenthG – Niederlassungserlaubnis & Einbürgerung",
+      "issuing_authority": "德国联邦司法部 (BMJ) & 联邦内政部 (BMI)",
+      "official_url": "https://www.gesetze-im-internet.de/stag/__10.html",
+      "statutory_url": "https://www.gesetze-im-internet.de/aufenthg_2004/__18c.html",
+      "archived_pdf_path": "docs/files/stag-10-einbuergerung-2025.pdf",
+      "archived_txt_path": "docs/files/stag-10-einbuergerung-2025.txt",
+      "fetch_mode": "auto_live",
+      "fetch_mode_label": "联邦法典库实时直连巡检（ISO-8859-1 无损解码）",
+      "version_tag": "2025.10 修法后现行统一 5 年入籍版",
+      "last_verified_at": "2026-12-19T03:32:00Z",
+      "content_hash": "ee47632b12d65442",
+      "key_metrics": [
+        {
+          "label": "现行德国常规入籍年限",
+          "value": "满 5 年合法居留",
+          "sub": "3 年双元制 (§16a) + 2 年全职工作 (§18a) 恰好凑满 5 年",
+          "tone": "brand"
+        },
+        {
+          "label": "3 年极速入籍条款状态",
+          "value": "已于 2025.10 底废除",
+          "sub": "原 C1 + 特殊融合 3 年入籍取消，切勿轻信旧中介宣传",
+          "tone": "warn"
+        }
+      ],
+      "update_summary": {
+        "updated_at": "2025-10-30",
+        "previous_version_date": "2024-06-27",
+        "current_version_date": "2026-12-19",
+        "risk_level": "high",
+        "change_count": 2,
+        "zh_headline": "德国联邦议院于 2025 年 10 月底正式废除『3 年极速入籍（Turbo-Einbürgerung）』，常规 5 年入籍与德国本土双元制毕业 2 年拿永居完全保留",
+        "zh_impact_points": [
+          "精准纠偏中文自媒体过时信息：不再存在 3 年拿德国护照路径，现行法定最短常规路径统一为合法常住满 5 年（StAG § 10 Abs. 1）。",
+          "对你的 5 年双元制时间轴完美契合：你在德国读双元制的 3 年（持 §16a 全额计入合法常住年限！）+ 毕业留院/留企全职工作 2 年（持 §18a 缴满 24 个月养老保险），在毕业第 2 年末同时解锁『§18c 德国永久居留（Niederlassungserlaubnis）』与『StAG §10 满 5 年入籍递交资格』！",
+          "身份策略自由度极高：若希望保留中国身份证与回国便利，可在第 5 年只拿德国永居（§18c）而不入籍；若决定解锁全球免签与新西兰无配额 WHV 跳板，则在约 27–28 岁递交德国入籍申请。"
+        ]
+      },
+      "section_count": 2,
+      "diff_count": 1
+    },
+    {
+      "id": "aufenthg-18a-familiennachzug",
+      "category": "long_term_horizon",
+      "category_label": "中长期永居与跨国规划",
+      "order": 8,
+      "zh_title": "【中长期跟踪】居留法 §18a 技术工签、§30 配偶团聚规范与新西兰绿名单跨国备选档案",
+      "de_title": "§§ 18a, 30 AufenthG (Fachkräfte & Ehegattennachzug) & Cross-Border Option Neuseeland (WHV / Green List)",
+      "issuing_authority": "德国联邦司法部 (AufenthG) & 新西兰移民局 (Immigration New Zealand)",
+      "official_url": "https://www.gesetze-im-internet.de/aufenthg_2004/__18a.html",
+      "statutory_url": "https://www.gesetze-im-internet.de/aufenthg_2004/__30.html",
+      "archived_pdf_path": "docs/files/aufenthg-18a-familiennachzug.pdf",
+      "archived_txt_path": "docs/files/aufenthg-18a-familiennachzug.txt",
+      "fetch_mode": "auto_live",
+      "fetch_mode_label": "§18a / §30 法典直连 + 跨国移民档案归档",
+      "version_tag": "2026 配偶团聚豁免对照 & NZ Green List 版",
+      "last_verified_at": "2026-12-19T03:32:00Z",
+      "content_hash": "87c40e480a96fba2",
+      "key_metrics": [
+        {
+          "label": "§16a 学徒期配偶团聚难度",
+          "value": "极难（需 ~1,700–2,800€ 净收）",
+          "sub": "学徒期更务实方案：伴侣走独立双元制/免学费英授硕/机会卡",
+          "tone": "warn"
+        },
+        {
+          "label": "毕业转 §18a 后配偶团聚红利",
+          "value": "免 A1 · 免等待期 · 免费家庭医保",
+          "sub": "领证结婚即可办理，配偶落地享无限制工作权 (§27 Abs.5)",
+          "tone": "safe"
+        }
+      ],
+      "update_summary": {
+        "updated_at": "2026-12-19",
+        "previous_version_date": "2024-03-01",
+        "current_version_date": "2026-12-19",
+        "risk_level": "low",
+        "change_count": 2,
+        "zh_headline": "§18a 技术工签已全面取消『仅限从事本专业岗位』限制（允许转任任意合格专业技术岗），并保留配偶免德语 A1 团聚特权",
+        "zh_impact_points": [
+          "伴侣协同规划清清楚楚：德国无未婚伴侣签，结婚领证为法定前提；前 3 年学徒期津贴不足以养活两人，伴侣应走同城独立签证；3 年毕业转正拿到医院 TVöD E9a/E9b 或医械厂 IG Metall 全职薪资（税前 ~3,600–4,300 €/月）换发 §18a 后，配偶免德语 A1 即可团聚并免费挂靠你的公立家庭医保（每月立省 200+ € 医保费）。",
+          "新西兰跨国二阶段提醒：赴德 5 年期间务必保持英语阅读与听说不退化（日常看英文影像/医械文献），为 27–28 岁后可能的新西兰 WHV 试住或 Tier 1 绿名单注册预留王牌。"
+        ]
+      },
+      "section_count": 2,
+      "diff_count": 1
+    }
+  ]
+}

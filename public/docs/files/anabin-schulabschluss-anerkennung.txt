@@ -1,0 +1,16 @@
+Abgrenzung: APS vs. ZAB-Zeugnisbewertung vs. Schulabschluss-Anerkennung der Länder
+
+Zuständigkeit für die Anerkennung ausländischer Bildungsnachweise bei der Berufsausbildung:
+- Betriebliche Ausbildungen nach BBiG / HwO (z. B. Mechatroniker/in, Elektroniker/in EGS): Keine formale staatliche Schulabschluss-Anerkennung vorgeschrieben; der Ausbildungsbetrieb prüft die Eignung eigenverantwortlich.
+- Bundesrechtlich geregelte Gesundheitsfachberufe (MTR, MTL nach § 12 MTBG; OTA/ATA nach § 11 ATA-OTA-G; Pflege nach § 11 PflBG): Gesetzliche Zugangsvoraussetzung ist mindestens ein mittlerer Schulabschluss oder eine als gleichwertig anerkannte Schulbildung -> Bescheid der zuständigen Zeugnisanerkennungsstelle des jeweiligen Bundeslandes erforderlich.
+
+Wichtige Zeugnisanerkennungsstellen für Bewerber aus dem Ausland
+
+Bewertungsgrundsatz laut anabin (KMK) für China:
+- Chinesischer Abschluss der Obermittelschule (Senior Middle School Graduation Certificate) + Nachweis über ein erfolgreiches Studium (oder abgeschlossenes Bachelorstudium an einer H+ Hochschule) -> übertrifft den Mittleren Schulabschluss und entspricht der Hochschulzugangsberechtigung.
+- Formale Anforderung der Zeugnisanerkennungsstellen: Amtlich beglaubigte Kopien mit Haager Apostille sowie Übersetzung durch in Deutschland öffentlich bestellte/beeidigte Übersetzer (Gebühr je nach Bundesland ca. 25–100 EUR, Bearbeitungsdauer ca. 4–8 Wochen).
+
+[Latest Verified Snapshot Summary]
+KMK / anabin & Zeugnisanerkennungsstellen - Verifizierter Stand 12/2026
+- Keine APS-Pflicht für betriebliche und schulische Berufsausbildungen (§ 16a AufenthG).
+- Für MTR/MTL (§ 12 MTBG), OTA/ATA (§ 11 ATA-OTA-G) und Pflege (§ 11 PflBG): Gleichwertigkeitsbescheid der Zeugnisanerkennungsstelle des Bundeslandes (z. B. RP Stuttgart, LAS Gunzenhausen, BR Düsseldorf) auf Basis von Obermittelschulzeugnis / Hochschulnachweisen (H+) mit Haager Apostille.

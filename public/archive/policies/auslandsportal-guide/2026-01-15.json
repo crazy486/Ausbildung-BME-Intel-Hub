@@ -1,0 +1,50 @@
+{
+  "source_id": "auslandsportal-guide",
+  "source_name": "德国外交部 Auslandsportal 线上电子递签材料清单与预审流程规范",
+  "source_de_name": "Auslandsportal des Auswärtigen Amts (digital.diplo.de) – Leitfaden Online-Visumverfahren § 16a",
+  "official_url": "https://digital.diplo.de",
+  "statutory_url": "https://china.diplo.de/cn-zh/service/visa-einreise",
+  "date": "2026-01-15",
+  "version_label": "2026 全面电子化正式版",
+  "risk_level": "medium",
+  "content_hash": "c5621acd8c91f433",
+  "previous_date": "2024-11-01",
+  "summary_zh": "全球领事馆全面切换至 Auslandsportal 线上预审制，明确电子版 BA 预批函与海牙认证 PDF 合并上传规范。",
+  "bme_impact_zh": "第 15–18 个月冲刺期可边准备本科毕设答辩、边在线提交合同扫描件预审，只需在预审通过后赴辖区 VFS/领馆录一次指纹。",
+  "raw_text": "Auslandsportal (digital.diplo.de) - Regelbetrieb 01/2026\n- Verbindliche digitale Vorprüfung für § 16a Berufsausbildungsvisa in allen chinesischen Konsularbezirken.\n- Akzeptanz digital übermittelter Arbeitgeberformulare (Erklärung zum Beschäftigungsverhältnis, Vorabzustimmung nach § 36 BeschV).\n- Vor-Ort-Termin bei VFS / Konsulat dient nur noch der Biometrie (Fingerabdrücke), Passvorlage und Originalabgleich der Urkunden mit Haager Apostille.",
+  "diff_from_previous": [
+    {
+      "type": "removed",
+      "text": "Auslandsportal (digital.diplo.de) - Pilotphase 11/2024"
+    },
+    {
+      "type": "removed",
+      "text": "- Schrittweise Einführung der Online-Antragstellung für nationale Visa (§ 16a / § 18a / § 18b AufenthG)."
+    },
+    {
+      "type": "removed",
+      "text": "- Parallele Terminbuchung über klassische Terminwartelisten in einzelnen Konsularbezirken noch aktiv."
+    },
+    {
+      "type": "removed",
+      "text": "- Upload von Reisepass, Ausbildungsvertrag und Sprachnachweis im PDF-Format."
+    },
+    {
+      "type": "added",
+      "text": "Auslandsportal (digital.diplo.de) - Regelbetrieb 01/2026"
+    },
+    {
+      "type": "added",
+      "text": "- Verbindliche digitale Vorprüfung für § 16a Berufsausbildungsvisa in allen chinesischen Konsularbezirken."
+    },
+    {
+      "type": "added",
+      "text": "- Akzeptanz digital übermittelter Arbeitgeberformulare (Erklärung zum Beschäftigungsverhältnis, Vorabzustimmung nach § 36 BeschV)."
+    },
+    {
+      "type": "added",
+      "text": "- Vor-Ort-Termin bei VFS / Konsulat dient nur noch der Biometrie (Fingerabdrücke), Passvorlage und Originalabgleich der Urkunden mit Haager Apostille."
+    }
+  ],
+  "unified_diff": "--- archivierter_altstand\n+++ aktueller_stand\n@@ -1,4 +1,4 @@\n-Auslandsportal (digital.diplo.de) - Pilotphase 11/2024\n-- Schrittweise Einführung der Online-Antragstellung für nationale Visa (§ 16a / § 18a / § 18b AufenthG).\n-- Parallele Terminbuchung über klassische Terminwartelisten in einzelnen Konsularbezirken noch aktiv.\n-- Upload von Reisepass, Ausbildungsvertrag und Sprachnachweis im PDF-Format.\n+Auslandsportal (digital.diplo.de) - Regelbetrieb 01/2026\n+- Verbindliche digitale Vorprüfung für § 16a Berufsausbildungsvisa in allen chinesischen Konsularbezirken.\n+- Akzeptanz digital übermittelter Arbeitgeberformulare (Erklärung zum Beschäftigungsverhältnis, Vorabzustimmung nach § 36 BeschV).\n+- Vor-Ort-Termin bei VFS / Konsulat dient nur noch der Biometrie (Fingerabdrücke), Passvorlage und Originalabgleich der Urkunden mit Haager Apostille."
+}

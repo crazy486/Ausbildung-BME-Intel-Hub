@@ -1,0 +1,127 @@
+{
+  "id": "auslandsportal-guide",
+  "category": "visa_16a",
+  "category_label": "签证与递签合规",
+  "order": 2,
+  "zh_title": "德国外交部 Auslandsportal 线上电子递签材料清单与预审流程规范",
+  "de_title": "Auslandsportal des Auswärtigen Amts (digital.diplo.de) – Leitfaden Online-Visumverfahren § 16a",
+  "issuing_authority": "德国联邦外交部领事司 (Auswärtiges Amt)",
+  "issuing_authority_de": "Auswärtiges Amt – Konsularportal digital.diplo.de",
+  "official_url": "https://digital.diplo.de",
+  "statutory_url": "https://china.diplo.de/cn-zh/service/visa-einreise",
+  "archived_pdf_path": "docs/files/auslandsportal-16a-checklist.pdf",
+  "archived_txt_path": "docs/files/auslandsportal-16a-checklist.txt",
+  "fetch_mode": "curated_waf_shielded",
+  "fetch_mode_label": "门户登录墙保护 · 权威清单归档（支持本地一键更新）",
+  "version_tag": "2026 全球电子化递签正式版",
+  "last_verified_at": "2026-12-19T03:30:00Z",
+  "content_hash": "a84de6f8bdf787a4",
+  "key_metrics": [
+    {
+      "label": "线上预审典型周期",
+      "value": "1 – 3 周",
+      "sub": "材料缺漏在线直接退回补传，免跑现场白跑一趟",
+      "tone": "safe"
+    },
+    {
+      "label": "BA 预批准加速后总耗时",
+      "value": "约 2 – 5 周下签",
+      "sub": "持 §36 BeschV Vorabzustimmung 可免驻德外管局漫长协查",
+      "tone": "brand"
+    },
+    {
+      "label": "签证费 + 服务费预算",
+      "value": "75 € + VFS 服务费",
+      "sub": "合计约 900 RMB，计入 6,000–8,000 元行政机票专款",
+      "tone": "safe"
+    }
+  ],
+  "update_summary": {
+    "updated_at": "2026-01-15",
+    "previous_version_date": "2024-11-01",
+    "current_version_date": "2026-12-19",
+    "risk_level": "medium",
+    "change_count": 2,
+    "zh_headline": "德国驻华各辖区 §16a 职业培训签证全面接入 digital.diplo.de 在线预审，支持 PDF 原件直传与在线补件",
+    "zh_impact_points": [
+      "第 15–18 个月冲刺期可边准备本科毕设答辩、边在线提交合同扫描件预审，只需在预审通过后赴辖区 VFS/领馆录一次指纹。",
+      "对雇主端更加友好：德国医院或医械厂 HR 出具的电子签章版《Erklärung zum Beschäftigungsverhältnis》与 BA 预批函 PDF 可直接上传。"
+    ]
+  },
+  "checklist": [
+    {
+      "id": "ap-1",
+      "text": "在 digital.diplo.de 注册个人账号（开启双因素认证），选择居住地对应中国领事辖区与『Berufsausbildung (§ 16a)』通道"
+    },
+    {
+      "id": "ap-2",
+      "text": "上传双方签字版《Ausbildungsvertrag》及 IHK/HWK 合同登记回执（或公立医院学校录取确认函）高清彩色 PDF"
+    },
+    {
+      "id": "ap-3",
+      "text": "上传德国雇主填写的《Erklärung zum Beschäftigungsverhältnis》与《Zusatzblatt A / Ausbildungsplan》"
+    },
+    {
+      "id": "ap-4",
+      "text": "上传联邦就业局《Vorabzustimmung》（若有，强烈建议在第 15 个月签约时即请 HR 在线向 BA 申请）"
+    },
+    {
+      "id": "ap-5",
+      "text": "上传歌德 / telc B1 或 B2 语言证书扫描件、德语个人简历（Lebenslauf）与定制德语动机信（Motivationsschreiben）"
+    },
+    {
+      "id": "ap-6",
+      "text": "收到门户『Vorprüfung abgeschlossen（预审通过）』邮件后预约就近签证中心核验护照原件、采集指纹并缴纳 75 € 签证费"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sec-ap-workflow",
+      "zh_heading": "一、 Auslandsportal 五步电子递签标准流程（第 15–18 个月执行）",
+      "de_heading": "Ablauf des digitalen Visumverfahrens im Auslandsportal",
+      "zh_digest": "Auslandsportal 将以往『盲约抢号 → 现场发现少一张表被拒收 → 重新排队一个月』的高风险线下流程，改造为透明的『线上交卷 → 签证官在线批注补件 → 预审绿灯 → 线下一次录指纹 → 贴签寄回』。",
+      "zh_bullets": [
+        "Step 1 在线问卷路由：如实选择『betriebliche / schulische Berufsausbildung』，切勿误选为『Studium / Duales Studium』导致系统索要 APS 证书。",
+        "Step 2 材料标准化上传：所有 PDF 建议控制在单文件 5MB 以内、300 DPI 清晰彩色扫描；中文公证件须将公证书译文与《海牙附加证明书（Apostille）》合并为同一 PDF。",
+        "Step 3 线上补件响应：若使馆对首年净收入或医疗保险起止日期有疑问，会在门户站内信发出 Nachforderung，48 小时内补传说明即可无缝继续审核。",
+        "Step 4 线下生物识别与原件核验：携带护照原件、歌德/telc 证书原件、毕业证海牙公证原件及符合 ICAO 标准的白底近照完成指纹录入。"
+      ],
+      "de_verbatim": "Auslandsportal (digital.diplo.de) – Verfahrensschritte für § 16a AufenthG:\n1. Online-Antragsformular (VIDEX-integriert) ausfüllen und Kategorie 'Berufsausbildung' wählen.\n2. Pflichtdokumente als PDF hochladen: Reisepass, Ausbildungsvertrag inkl. Vergütungsangabe, Erklärung zum Beschäftigungsverhältnis, Vorabzustimmung der Bundesagentur für Arbeit (falls vorhanden), Sprachzertifikat (Goethe/telc/ÖSD), Schul-/Hochschulzeugnisse mit Haager Apostille, Krankenversicherungsnachweis.\n3. Digitale Vorprüfung durch die zuständige Auslandsvertretung / das Bundesamt für Auswärtige Angelegenheiten (BfAA): etwaige Nachforderungen erfolgen direkt im Portal.\n4. Nach Freigabe: Buchung des Vor-Ort-Termins zur Identitätsprüfung, Vorlage der Originalurkunden, Abgabe der Fingerabdrücke und Zahlung der Visumgebühr (75 EUR)."
+    },
+    {
+      "id": "sec-ap-vorab",
+      "zh_heading": "二、 联邦就业局预批准（Vorabzustimmung § 36 BeschV）提速秘诀",
+      "de_heading": "Beschleunigung durch Vorabzustimmung der Bundesagentur für Arbeit (§ 36 BeschV)",
+      "zh_digest": "决定你能否赶上 8/9 月德国秋招开学的最大时间变量，不是使馆贴签，而是联邦就业局（BA）的劳工市场审批。只要请德国雇主在德国本土先行在线向 BA 申请免费（或由雇主承担）的《预批准函》，签证周期可直接腰斩。",
+      "zh_bullets": [
+        "未办预批的常规路径：你在国内递签 → 使馆跨国转交德国 BA 审批 → 往返耗时 4–8 周。",
+        "雇主预批加速路径：第 15 个月签合同时，礼貌附上 Make it in Germany 雇主指引链接，请 HR 向当地 BA Arbeitgeberservice 提交培训合同申请 Vorabzustimmung（通常 1–2 周获批 PDF）→ 你在 Auslandsportal 一并上传该函 → 使馆最快 1–3 周直接下签！"
+      ],
+      "de_verbatim": "Vorabzustimmung nach § 36 Abs. 3 BeschV:\nDer zukünftige Ausbildungsbetrieb in Deutschland kann bereits vor der Visumbeantragung bei der Bundesagentur für Arbeit kostenfrei eine Vorabzustimmung beantragen. Liegt die Vorabzustimmung im Auslandsportal vor, entfällt die zeitintensive interne Beteiligung der Bundesagentur für Arbeit im Visumverfahren."
+    }
+  ],
+  "diff_blocks": [
+    {
+      "section_title": "递签预审机制（Vorprüfung der Antragsunterlagen）",
+      "change_type": "modified",
+      "impact_tag": "核心流程升级",
+      "old_de": "Einreichung sämtlicher Antragsunterlagen in zweifacher Papierausfertigung erst beim persönlichen Vorsprachetermin.",
+      "new_de": "Vollständiger PDF-Upload und verbindliche digitale Vorprüfung im Auslandsportal (digital.diplo.de) VOR Vereinbarung des Biometrie-Termins.",
+      "old_zh": "旧版：直到线下赴馆/赴签证中心当天才首次审查纸质材料，任何漏签字都面临当场拒收重约。",
+      "new_zh": "现行版：所有合同与声明表先在 digital.diplo.de 完成线上完整性预审，预审通过才去现场录指纹，DIY 容错率大幅提升。"
+    },
+    {
+      "section_title": "雇主材料签署形态（Elektronische Arbeitgeberdokumente）",
+      "change_type": "added",
+      "impact_tag": "节省跨国快递费",
+      "old_de": "",
+      "new_de": "Digital ausgefüllte und unterzeichnete PDF-Formulare ('Erklärung zum Beschäftigungsverhältnis' sowie digitale BA-Vorabzustimmung) werden im Portal direkt akzeptiert; kein internationaler Kurierversand von Papierformularen nötig.",
+      "old_zh": "",
+      "new_zh": "新增利好：雇主签字扫描的电子版《雇佣关系声明》与电子版 BA 预批函可直接上传系统，无需花费数百元 DHL 跨国邮寄纸质原件。"
+    }
+  ],
+  "available_archive_dates": [
+    "2024-11-01",
+    "2026-01-15"
+  ]
+}

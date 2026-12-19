@@ -1,0 +1,30 @@
+{
+  "source_id": "aufenthg-18a-familiennachzug",
+  "source_name": "【中长期跟踪】居留法 §18a 技术工签、§30 配偶团聚规范与新西兰绿名单跨国备选档案",
+  "source_de_name": "§§ 18a, 30 AufenthG (Fachkräfte & Ehegattennachzug) & Cross-Border Option Neuseeland (WHV / Green List)",
+  "official_url": "https://www.gesetze-im-internet.de/aufenthg_2004/__18a.html",
+  "statutory_url": "https://www.gesetze-im-internet.de/aufenthg_2004/__30.html",
+  "date": "2024-03-01",
+  "version_label": "2024.03 §18a 放宽任意合格岗位绑定改革版",
+  "risk_level": "medium",
+  "content_hash": "fba48f9968716da0",
+  "previous_date": null,
+  "summary_zh": "§ 18a AufenthG 取消狭窄专业对口限制，允许职业培训专业人才跨界受聘于各类合格技术岗位。",
+  "bme_impact_zh": "伴侣协同规划清清楚楚：德国无未婚伴侣签，结婚领证为法定前提；前 3 年学徒期津贴不足以养活两人，伴侣应走同城独立签证；3 年毕业转正拿到医院 TVöD E9a/E9b 或医械厂 IG Metall 全职薪资（税前 ~3,600–4,300 €/月）换发 §18a 后，配偶免德语 A1 即可团聚并免费挂靠你的公立家庭医保（每月立省 200+ € 医保费）。",
+  "raw_text": "§ 18a & § 30 AufenthG - Reformstand 03/2024\n- § 18a AufenthG: Fachkräfte mit Berufsausbildung können eine Aufenthaltserlaubnis zur Ausübung jeder qualifizierten Beschäftigung erhalten.\n- § 30 Abs. 1 S. 3 Nr. 5 AufenthG: Ehegattennachzug zu § 18a-Inhabern ohne Deutsch-A1-Nachweis.",
+  "diff_from_previous": [
+    {
+      "type": "added",
+      "text": "§ 18a & § 30 AufenthG - Reformstand 03/2024"
+    },
+    {
+      "type": "added",
+      "text": "- § 18a AufenthG: Fachkräfte mit Berufsausbildung können eine Aufenthaltserlaubnis zur Ausübung jeder qualifizierten Beschäftigung erhalten."
+    },
+    {
+      "type": "added",
+      "text": "- § 30 Abs. 1 S. 3 Nr. 5 AufenthG: Ehegattennachzug zu § 18a-Inhabern ohne Deutsch-A1-Nachweis."
+    }
+  ],
+  "unified_diff": "@@ Initial Verified Archive Snapshot @@\n+ § 18a & § 30 AufenthG - Reformstand 03/2024\n+ - § 18a AufenthG: Fachkräfte mit Berufsausbildung können eine Aufenthaltserlaubnis zur Ausübung jeder qualifizierten Beschäftigung erhalten.\n+ - § 30 Abs. 1 S. 3 Nr. 5 AufenthG: Ehegattennachzug zu § 18a-Inhabern ohne Deutsch-A1-Nachweis."
+}

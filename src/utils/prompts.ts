@@ -1,4 +1,4 @@
-import { CrmItem, JobItem } from '../types/intel';
+import { CrmItem, JobDetailRecord, JobItem } from '../types/intel';
 import { PrepTimelineMetrics } from './timeline';
 
 export type JobPromptMode = 'full_bundle' | 'anschreiben' | 'interview' | 'hr_inquiry';
@@ -6,23 +6,29 @@ export type JobPromptMode = 'full_bundle' | 'anschreiben' | 'interview' | 'hr_in
 export function buildJobGeminiPrompt(
   job: JobItem,
   timeline: PrepTimelineMetrics,
-  mode: JobPromptMode = 'full_bundle'
+  mode: JobPromptMode = 'full_bundle',
+  detail?: JobDetailRecord | null
 ): string {
   const profileBlock = `【我的申请者背景（真实人设，请勿虚构不存在的经历）】
 - 学历专业：中国全日制本科生物医学工程（Biomedical Engineering, BME）在读，预计 ${timeline.gradTargetDateStr} 前后本科毕业（当前处于 18 个月备战周期的「${timeline.currentPhaseLabel}」，距 B1 节点 ${timeline.daysToB1} 天，距 B2 节点 ${timeline.daysToB2} 天）。
 - 核心专业底子：修读过医学影像物理（CT/MRI/超声原理）、模拟与数字电子技术、生物医学传感器与医疗仪器、临床检验分析仪器基础、人体解剖与生理学、C/Python 数据处理及实验室硬件调试。
-- 申请定位：纯 DIY 申请德国双元制职业培训（betriebliche / schulisch-betriebliche Berufsausbildung，绝非申请硕士或 Duales Studium，不通过任何中介）。
-- 签证与资金风控红线：依据德国驻华使馆 §16a AufenthG 要求，首年培训津贴需 ≥ 1,048 € 税前（或 ≥ 822 € 净收入）即可免开冻结自保金账户（Sperrkonto）。`;
+- 申请定位：纯 DIY 申请德国双元制职业培训（betriebliche / schulisch-betriebliche Berufsausbildung，免 APS 审核，绝非申请硕士或 Duales Studium，不通过任何中介）。
+- 签证与资金风控红线：总预算锁死 3–4 万 RMB；依据德国驻华使馆 §16a AufenthG 要求，首年培训津贴需 ≥ 1,048 € 税前（净收入参考 ≥ 822–992 €）即可免开冻结自保金账户（Sperrkonto）。`;
 
-  const jobBlock = `【目标岗位与雇主情报】
+  const descExcerpt = detail?.full_description_de
+    ? detail.full_description_de.slice(0, 1400)
+    : job.zh_summary;
+
+  const jobBlock = `【目标岗位与雇主一手情报】
 - 德语岗位原名：${job.title_de}
-- 中文岗位释义：${job.title_zh}（分类：${job.category} | BME 匹配度：${job.bme_match_score}/10）
-- 雇主机构：${job.employer}${job.employer_zh ? `（${job.employer_zh}）` : ''}
-- 所在城市/联邦州：${job.city}, ${job.state}
-- 计划开课日期（Ausbildungsbeginn）：${job.start_date}
-- 岗位德语要点摘录：${job.raw_snippet_de || job.title_de}
-- 薪资与 §16a 免自保金评估：${job.stipend_safety_note}
-- 官方链接：${job.url}`;
+- 中文岗位译名：${job.title_zh}（赛道：${job.category} | BME 综合匹配分：${job.bme_match_score}/10）
+- 雇主机构：${job.employer}（${job.employer_zh} · ${job.institution_label}）
+- 所在区位：${job.location_de}（${job.location_zh}）
+- 计划开班日期（Ausbildungsbeginn）：${job.start_date}
+- 薪资与 §16a 免自保金评估（${job.salary_source_label}）：${job.stipend_safety_note}
+- 官方招工原文摘录：
+${descExcerpt}
+- 官方申请链接：${job.url}`;
 
   if (mode === 'anschreiben') {
     return `请你担任资深德国医疗/医械行业 HR 顾问兼母语级德语求职文书专家，根据以下信息为我量身定制一封高命中率的德国双元制申请动机信（Bewerbungsanschreiben）：

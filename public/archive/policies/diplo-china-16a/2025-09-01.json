@@ -1,0 +1,58 @@
+{
+  "source_id": "diplo-china-16a",
+  "source_name": "德国驻华使领馆《职业培训签证申请须知（§ 16a AufenthG）》及法定原文",
+  "source_de_name": "Merkblatt zum nationalen Visum für eine Berufsausbildung (§ 16a AufenthG)",
+  "official_url": "https://china.diplo.de/cn-zh/service/visa-einreise",
+  "statutory_url": "https://www.gesetze-im-internet.de/aufenthg_2004/__16a.html",
+  "date": "2025-09-01",
+  "version_label": "2025/2026 BAföG 联动上调 & 线上递签推广版",
+  "risk_level": "high",
+  "content_hash": "527bfbfd4c101cac",
+  "previous_date": "2024-09-01",
+  "summary_zh": "免自保金税前参考线正式上调至 1,048 €/月（净额 ≥ 822–992 €），并全面转向 Auslandsportal 线上预审。",
+  "bme_impact_zh": "生活费自给红线上调：首年合同税前月津贴若低于 1,048 €，差额部分须按『月差额 × 12 个月』存入冻结自保金账户（Sperrkonto），直接威胁 3–4 万 RMB 总预算底线。",
+  "raw_text": "Merkblatt Nationales Visum zur Berufsausbildung (§ 16a AufenthG) - Stand 09/2025\n1. Rechtsgrundlage: § 16a AufenthG (Soll-Erteilung bei Zustimmung der Bundesagentur für Arbeit nach § 39 AufenthG).\n2. Nebenbeschäftigung: Bis zu 20 Stunden je Woche unabhängig von der qualifizierten Berufsausbildung.\n3. Lebensunterhaltssicherung: Mindestens 1.048,00 EUR brutto pro Monat im 1. Ausbildungsjahr (bzw. ca. 822,00 bis 992,00 EUR netto nach aktuellem BAföG-Bedarfssatz). Bei vollständiger Deckung durch den Ausbildungsvertrag ist kein Sperrkonto erforderlich.\n4. Sprachkenntnisse: Mindestens Niveau B1 GER (für Gesundheits- und Pflegeberufe wird Niveau B2 dringend empfohlen).\n5. Antragstellung: Online-Antrag und Dokumenten-Vorprüfung über das Auslandsportal des Auswärtigen Amts (digital.diplo.de); Vor-Ort-Termin zur Biometrieerfassung; chinesische Urkunden mit Haager Apostille.",
+  "diff_from_previous": [
+    {
+      "type": "removed",
+      "text": "Merkblatt Nationales Visum zur Berufsausbildung (§ 16a AufenthG) - Stand 09/2024"
+    },
+    {
+      "type": "added",
+      "text": "Merkblatt Nationales Visum zur Berufsausbildung (§ 16a AufenthG) - Stand 09/2025"
+    },
+    {
+      "type": "unchanged",
+      "text": "1. Rechtsgrundlage: § 16a AufenthG (Soll-Erteilung bei Zustimmung der Bundesagentur für Arbeit nach § 39 AufenthG)."
+    },
+    {
+      "type": "unchanged",
+      "text": "2. Nebenbeschäftigung: Bis zu 20 Stunden je Woche unabhängig von der qualifizierten Berufsausbildung."
+    },
+    {
+      "type": "removed",
+      "text": "3. Lebensunterhaltssicherung: Mindestens 992,00 EUR brutto pro Monat im 1. Ausbildungsjahr (bzw. ca. 770,00 EUR netto). Bei Unterschreitung ist ein Sperrkonto über den Differenzbetrag erforderlich."
+    },
+    {
+      "type": "removed",
+      "text": "4. Sprachkenntnisse: In der Regel Deutsch Niveau B1 GER bei qualifizierter Berufsausbildung."
+    },
+    {
+      "type": "removed",
+      "text": "5. Antragstellung: Terminbuchung über die Visastelle / VFS Global mit Papierunterlagen; chinesische Urkunden mit Haager Apostille."
+    },
+    {
+      "type": "added",
+      "text": "3. Lebensunterhaltssicherung: Mindestens 1.048,00 EUR brutto pro Monat im 1. Ausbildungsjahr (bzw. ca. 822,00 bis 992,00 EUR netto nach aktuellem BAföG-Bedarfssatz). Bei vollständiger Deckung durch den Ausbildungsvertrag ist kein Sperrkonto erforderlich."
+    },
+    {
+      "type": "added",
+      "text": "4. Sprachkenntnisse: Mindestens Niveau B1 GER (für Gesundheits- und Pflegeberufe wird Niveau B2 dringend empfohlen)."
+    },
+    {
+      "type": "added",
+      "text": "5. Antragstellung: Online-Antrag und Dokumenten-Vorprüfung über das Auslandsportal des Auswärtigen Amts (digital.diplo.de); Vor-Ort-Termin zur Biometrieerfassung; chinesische Urkunden mit Haager Apostille."
+    }
+  ],
+  "unified_diff": "--- archivierter_altstand\n+++ aktueller_stand\n@@ -1,6 +1,6 @@\n-Merkblatt Nationales Visum zur Berufsausbildung (§ 16a AufenthG) - Stand 09/2024\n+Merkblatt Nationales Visum zur Berufsausbildung (§ 16a AufenthG) - Stand 09/2025\n 1. Rechtsgrundlage: § 16a AufenthG (Soll-Erteilung bei Zustimmung der Bundesagentur für Arbeit nach § 39 AufenthG).\n 2. Nebenbeschäftigung: Bis zu 20 Stunden je Woche unabhängig von der qualifizierten Berufsausbildung.\n-3. Lebensunterhaltssicherung: Mindestens 992,00 EUR brutto pro Monat im 1. Ausbildungsjahr (bzw. ca. 770,00 EUR netto). Bei Unterschreitung ist ein Sperrkonto über den Differenzbetrag erforderlich.\n-4. Sprachkenntnisse: In der Regel Deutsch Niveau B1 GER bei qualifizierter Berufsausbildung.\n-5. Antragstellung: Terminbuchung über die Visastelle / VFS Global mit Papierunterlagen; chinesische Urkunden mit Haager Apostille.\n+3. Lebensunterhaltssicherung: Mindestens 1.048,00 EUR brutto pro Monat im 1. Ausbildungsjahr (bzw. ca. 822,00 bis 992,00 EUR netto nach aktuellem BAföG-Bedarfssatz). Bei vollständiger Deckung durch den Ausbildungsvertrag ist kein Sperrkonto erforderlich.\n+4. Sprachkenntnisse: Mindestens Niveau B1 GER (für Gesundheits- und Pflegeberufe wird Niveau B2 dringend empfohlen).\n+5. Antragstellung: Online-Antrag und Dokumenten-Vorprüfung über das Auslandsportal des Auswärtigen Amts (digital.diplo.de); Vor-Ort-Termin zur Biometrieerfassung; chinesische Urkunden mit Haager Apostille."
+}

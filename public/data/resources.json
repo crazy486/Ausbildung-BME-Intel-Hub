@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "2026.12",
-    "updated_at": "2026-12-16T15:00:00Z",
+    "version": "2.0.0",
+    "updated_at": "2026-12-19T03:41:03Z",
     "total_categories": 6,
     "total_resources": 29,
     "principle": "100% 一手官方 / 权威行业协会 / 德国本土零中介费直申平台"
@@ -21,9 +21,15 @@
           "url": "https://china.diplo.de",
           "usage": "权威核查 §16a 职业培训签证最新须知、免自保金（Sperrkonto）月薪红线（≥ 1,048 € 税前 / ≥ 822 € 净收入）、辖区递签要求及公证认证规则。",
           "bme_tip": "重点盯紧《职业培训签证申请须知》PDF 中的每月生活费资金证明额度及德语证书（B1/B2）豁免条件。",
-          "tags": ["官方", "免费", "§16a签证", "核心必读"],
+          "tags": [
+            "官方",
+            "免费",
+            "§16a签证",
+            "核心必读"
+          ],
           "is_official": true,
-          "is_free": true
+          "is_free": true,
+          "related_doc_id": "diplo-china-16a"
         },
         {
           "id": "auslandsportal-diplo",
@@ -32,9 +38,14 @@
           "url": "https://digital.diplo.de",
           "usage": "德国外交部官方线上电子递签门户，支持在线上传双元制培训合同（Ausbildungsvertrag）、培训计划与语言证书进行线上材料预审。",
           "bme_tip": "DIY 递签首选通道，线上预审通过后再按通知前往签证中心录指纹，大幅缩短补件周期。",
-          "tags": ["官方", "免费", "线上递签"],
+          "tags": [
+            "官方",
+            "免费",
+            "线上递签"
+          ],
           "is_official": true,
-          "is_free": true
+          "is_free": true,
+          "related_doc_id": "auslandsportal-guide"
         },
         {
           "id": "make-it-in-germany",
@@ -43,9 +54,15 @@
           "url": "https://www.make-it-in-germany.com",
           "usage": "德国联邦政府面向国际申请者的官方门户，详尽解读双元制职业培训（Berufsausbildung）签证流程、联邦就业局（BA）预批（Vorabzustimmung）及打工权限。",
           "bme_tip": "当德国医院或医械厂 HR 不熟悉招聘非欧盟学徒流程时，可将该网站 Arbeitgeber（雇主指南）页面直接附在申请邮件中打消其顾虑。",
-          "tags": ["官方", "免费", "政策指南", "雇主科普"],
+          "tags": [
+            "官方",
+            "免费",
+            "政策指南",
+            "雇主科普"
+          ],
           "is_official": true,
-          "is_free": true
+          "is_free": true,
+          "related_doc_id": "make-it-in-germany-16a"
         },
         {
           "id": "anabin-kmk",
@@ -54,9 +71,14 @@
           "url": "https://anabin.kmk.org",
           "usage": "德国各州文教部长联席会议（KMK）官方数据库，查询国内本科母校评级（H+）及高中/大学阶段学历在德对应等级。",
           "bme_tip": "申请 MTR / MTL / OTA / ATA 等受联邦医疗职业法监管的医院学校岗位时，部分联邦州（Zeugnisanerkennungsstelle）需参考此库做中等学历等效认定（Mittlerer Schulabschluss / Abitur）。",
-          "tags": ["官方", "免费", "学历核查"],
+          "tags": [
+            "官方",
+            "免费",
+            "学历核查"
+          ],
           "is_official": true,
-          "is_free": true
+          "is_free": true,
+          "related_doc_id": "anabin-anerkennung-guide"
         },
         {
           "id": "anerkennung-in-deutschland",
@@ -65,9 +87,14 @@
           "url": "https://www.anerkennung-in-deutschland.de",
           "usage": "检索各联邦州负责学校毕业证等效认证（Schulabschluss-Anerkennung）的主管机构地址、办理费用与材料清单。",
           "bme_tip": "医疗技术岗（MTR/MTL）签约前建议提前查询目标大学医院所在州的学校学历认证处（如巴伐利亚、北威、柏林），预留 4–8 周认证时间。",
-          "tags": ["官方", "免费", "资格认证"],
+          "tags": [
+            "官方",
+            "免费",
+            "资格认证"
+          ],
           "is_official": true,
-          "is_free": true
+          "is_free": true,
+          "related_doc_id": "anabin-anerkennung-guide"
         }
       ]
     },
@@ -85,9 +112,15 @@
           "url": "https://web.arbeitsagentur.de/berufenet",
           "usage": "德国联邦就业局最权威的职业档案库，查看每个双元制职业的三年培养内容、法律依据（MTBG / BBiG）、入学门槛与第一至第三年薪资区间。",
           "bme_tip": "直接搜索 `Medizinische/r Technologe/-in für Radiologie` 或 `Elektroniker/in für Geräte und Systeme`，下载官方 PDF 职业概况作为准备面试的黄金素材。",
-          "tags": ["官方", "免费", "职业百科", "面试必备"],
+          "tags": [
+            "官方",
+            "免费",
+            "职业百科",
+            "面试必备"
+          ],
           "is_official": true,
-          "is_free": true
+          "is_free": true,
+          "related_doc_id": "bibb-ausbildung-ordnungen"
         },
         {
           "id": "bibb-tarif",
@@ -97,9 +130,15 @@
           "secondary_url": "https://www.bibb.de",
           "usage": "德国联邦职业教育研究所发布的全国各行业集体协议学徒津贴（Tarifliche Ausbildungsvergütungen）年度官方统计及联邦统一培训条例（Ausbildungsordnungen）。",
           "bme_tip": "用来横向对比东德/西德各行业学徒均薪，识别报价明显低于行业均值的小微企业。",
-          "tags": ["官方", "免费", "学徒薪资库", "培训大纲"],
+          "tags": [
+            "官方",
+            "免费",
+            "学徒薪资库",
+            "培训大纲"
+          ],
           "is_official": true,
-          "is_free": true
+          "is_free": true,
+          "related_doc_id": "bibb-ausbildung-ordnungen"
         },
         {
           "id": "oeffentlicher-dienst-tvaoed",
@@ -108,9 +147,15 @@
           "url": "https://oeffentlicher-dienst.info",
           "usage": "德国公立医院、市政医疗集团及州属大学医院最权威的集体薪资速查网（含 TVAöD-Pflege、TVAöD-BBiG、TVA-L），提供内置税后净收入计算器。",
           "bme_tip": "公立大学医院 MTR/MTL/OTA/ATA/Pflege 首年税前普遍在 1,215 €–1,340 € 之间，可用本站 Netto 税后计算器一键确认净收入远超 822 € 免自保金线。",
-          "tags": ["权威工具", "免费", "TVAöD高津贴", "税后计算"],
+          "tags": [
+            "权威工具",
+            "免费",
+            "TVAöD高津贴",
+            "税后计算"
+          ],
           "is_official": false,
-          "is_free": true
+          "is_free": true,
+          "related_doc_id": "tvaoed-tval-tarif"
         },
         {
           "id": "entgeltatlas-ba",
@@ -119,7 +164,12 @@
           "url": "https://web.arbeitsagentur.de/entgeltatlas",
           "usage": "基于德国社保真实缴费数据统计的全国各职业、各州、各年龄段全职转正后中位数月薪地图。",
           "bme_tip": "用于规划 3 年双元制毕业后的留德职业回报（例如 Medizintechnik 领域 Mechatroniker 或大型医院 MTR 转正中位税前月薪普遍在 3,800 €–4,600 €+）。",
-          "tags": ["官方", "免费", "转正薪资", "长期规划"],
+          "tags": [
+            "官方",
+            "免费",
+            "转正薪资",
+            "长期规划"
+          ],
           "is_official": true,
           "is_free": true
         }
@@ -139,7 +189,12 @@
           "url": "https://www.arbeitsagentur.de/jobsuche",
           "usage": "全德覆盖面最广的官方职位库，本平台「BME 岗位雷达」后台自动采集的直连上游数据源。",
           "bme_tip": "筛选器务必勾选 Angebotsart = `Ausbildung`，搜索 `Medizintechnik`、`Radiologie` 或 `Laboratoriumsanalytik`。",
-          "tags": ["官方", "免费", "全德最大", "API源"],
+          "tags": [
+            "官方",
+            "免费",
+            "全德最大",
+            "API源"
+          ],
           "is_official": true,
           "is_free": true
         },
@@ -150,7 +205,12 @@
           "url": "https://www.ihk-lehrstellenboerse.de",
           "usage": "德国各地区工商会（IHK）官方企业双元制岗位汇总平台，聚焦工业、机电、电子与精密制造企业。",
           "bme_tip": "瞄准医械工业岗（`Mechatroniker/in`、`Elektroniker/in für Geräte und Systeme`、`Feinwerkmechaniker/in`）的核心阵地。",
-          "tags": ["官方", "免费", "IHK工业岗", "医械企业"],
+          "tags": [
+            "官方",
+            "免费",
+            "IHK工业岗",
+            "医械企业"
+          ],
           "is_official": true,
           "is_free": true
         },
@@ -161,7 +221,12 @@
           "url": "https://www.lehrstellen-radar.de",
           "usage": "德国手工业商会（HWK）官方学徒匹配平台，涵盖矫形外科技术（Orthopädietechnik-Mechaniker）、助听器声学（Hörakustiker）及精密器械方向。",
           "bme_tip": "生医工康复工程方向同学可重点检索 `Orthopädietechnik-Mechaniker/in`（假肢与矫形器工程，如 Ottobock 生态链）。",
-          "tags": ["官方", "免费", "康复假肢", "HWK"],
+          "tags": [
+            "官方",
+            "免费",
+            "康复假肢",
+            "HWK"
+          ],
           "is_official": true,
           "is_free": true
         },
@@ -172,7 +237,11 @@
           "url": "https://www.ausbildung.de",
           "usage": "德国界面最友好的主流商业双元制招聘门户（对申请者 100% 免费），大型医械集团与医院连锁常在此提前 10–14 个月放出秋招名额。",
           "bme_tip": "许多大厂职位详情页会直接写明第 1–3 年具体税前月薪（1. Lehrjahr €），非常适合快速筛除低于 1,048 € 的岗位。",
-          "tags": ["主流平台", "免费直申", "薪资透明"],
+          "tags": [
+            "主流平台",
+            "免费直申",
+            "薪资透明"
+          ],
           "is_official": false,
           "is_free": true
         },
@@ -183,7 +252,11 @@
           "url": "https://www.azubiyo.de",
           "usage": "德国高人气双元制招聘平台，支持按学科背景、技术偏好及培训津贴筛选学徒空缺。",
           "bme_tip": "适合补充检索巴伐利亚州、巴登-符腾堡州中大型隐形冠军医械企业的机电与测试电子学徒岗。",
-          "tags": ["主流平台", "免费直申", "南德名企"],
+          "tags": [
+            "主流平台",
+            "免费直申",
+            "南德名企"
+          ],
           "is_official": false,
           "is_free": true
         },
@@ -194,7 +267,11 @@
           "url": "https://www.aubi-plus.de",
           "usage": "老牌德国职业培训招聘网站，收录大量公立/教会医院附属医技学校（OTA/ATA/MTR/MTL）的招生简章与截止日期。",
           "bme_tip": "支持按开课月份（8月 / 9月 / 10月 / 4月春招）精确检索医疗技术类席位。",
-          "tags": ["主流平台", "免费直申", "医技学校"],
+          "tags": [
+            "主流平台",
+            "免费直申",
+            "医技学校"
+          ],
           "is_official": false,
           "is_free": true
         },
@@ -205,7 +282,11 @@
           "url": "https://de.indeed.com",
           "usage": "聚合全德企业官网 Career 页面与各大医院招聘系统的元搜索引擎，能抓到未同步至联邦就业局的医院直招岗。",
           "bme_tip": "推荐布尔检索式：`Ausbildung (MTR OR Radiologie OR Medizintechnik) 2027`。",
-          "tags": ["综合聚合", "免费", "全网覆盖"],
+          "tags": [
+            "综合聚合",
+            "免费",
+            "全网覆盖"
+          ],
           "is_official": false,
           "is_free": true
         },
@@ -216,7 +297,11 @@
           "url": "https://www.stepstone.de",
           "usage": "德国中大型企业与跨国医疗科技集团常用的旗舰招聘平台，可检索大厂工业技术类 Ausbildung 岗位。",
           "bme_tip": "大企业大多使用 Workday / SAP SuccessFactors 网申系统，点击直达企业官网投递即可。",
-          "tags": ["名企旗舰", "免费", "大厂直投"],
+          "tags": [
+            "名企旗舰",
+            "免费",
+            "大厂直投"
+          ],
           "is_official": false,
           "is_free": true
         }
@@ -236,7 +321,12 @@
           "url": "https://www.uniklinika.de",
           "usage": "囊括柏林夏里特（Charité）、海德堡、慕尼黑大学（LMU/TUM）、汉堡（UKE）等全德 37 家大学医学中心官方入口。",
           "bme_tip": "大学医院几乎 100% 自设 MTR / MTL / OTA / ATA 培训学院且严格执行 TVAöD / TVA-L / TV-UK 集体高薪协议（首年 >1,200 €），很多还提供员工宿舍，是 BME 学生最高性价比首选！",
-          "tags": ["官方协会", "免费", "BME黄金名录", "TVAöD高薪"],
+          "tags": [
+            "官方协会",
+            "免费",
+            "BME黄金名录",
+            "TVAöD高薪"
+          ],
           "is_official": true,
           "is_free": true
         },
@@ -247,7 +337,12 @@
           "url": "https://www.bvmed.de/verband/mitglieder",
           "usage": "德国核心医疗器械与耗材/有源医械制造商协会会员全名单（含 B. Braun、Dräger、Fresenius、Siemens Healthineers 等数百家中坚医械厂）。",
           "bme_tip": "按字母遍历会员企业官网 `Karriere -> Schüler / Ausbildung`，寻找 `Elektroniker für Geräte und Systeme` 或 `Mechatroniker` 席位，竞争远小于盲目海投。",
-          "tags": ["行业协会", "免费", "医械名企库", "隐形冠军"],
+          "tags": [
+            "行业协会",
+            "免费",
+            "医械名企库",
+            "隐形冠军"
+          ],
           "is_official": true,
           "is_free": true
         },
@@ -258,7 +353,12 @@
           "url": "https://www.spectaris.de/medizintechnik/mitglieder",
           "usage": "汇集德国精密光学医疗、内窥镜、实验室分析仪器与光子学医疗设备企业名录（如 ZEISS、KARL STORZ、Eppendorf 等生态企业）。",
           "bme_tip": "与 BME 光学成像、微创器械及体外诊断（IVD）仪器课程高度契合，许多企业位于图特林根（Tuttlingen）、耶拿（Jena）等医械产业集群，房租适中且执行 IG Metall 高津贴。",
-          "tags": ["行业协会", "免费", "光学与IVD医械", "高匹配"],
+          "tags": [
+            "行业协会",
+            "免费",
+            "光学与IVD医械",
+            "高匹配"
+          ],
           "is_official": true,
           "is_free": true
         }
@@ -278,7 +378,12 @@
           "url": "https://learngerman.dw.com",
           "usage": "德国官方出品的零基础到 B1/B2 完整互动视频课程（含语法精讲、听力跟读、词汇表与阶段测验），全球完全免费无广告。",
           "bme_tip": "前 6 个月跟完 A1 -> A2 -> B1《Nicos Weg》全套互动练习，并重点刷其职场德语专栏《Deutsch im Job - Profis gesucht》。",
-          "tags": ["官方", "完全免费", "A1-B2主线", "职场德语"],
+          "tags": [
+            "官方",
+            "完全免费",
+            "A1-B2主线",
+            "职场德语"
+          ],
           "is_official": true,
           "is_free": true
         },
@@ -289,7 +394,12 @@
           "url": "https://www.vhs-lernportal.de",
           "usage": "由德国联邦教研部（BMBF）资助的官方免费学习平台，提供 A1–B2 标准课程及 **B2 Beruf（职场德语）** 专项训练，甚至配有免费线上真人教师批改作业！",
           "bme_tip": "第 7–14 个月冲击 B1/B2 时强烈推荐注册 `B1/B2 Deutsch im Beruf`，写作练习能获得德国本土辅导员免费纠错，省下数千元培训班费用。",
-          "tags": ["官方资助", "完全免费", "真人免费批改", "B2职场德语"],
+          "tags": [
+            "官方资助",
+            "完全免费",
+            "真人免费批改",
+            "B2职场德语"
+          ],
           "is_official": true,
           "is_free": true
         },
@@ -300,7 +410,11 @@
           "url": "https://www.goethe.de",
           "usage": "德国驻华使馆及全德雇主 100% 认可的 Goethe-Zertifikat B1 / B2 官方考位预约与免费官方模拟样题下载中心。",
           "bme_tip": "支持单科补考（模块化考试），国内考点多（北京/上海/南京/广州/成都/青岛/香港等），务必提前 2 个月盯紧抢考位以卡准第 10 月 B1 与第 14 月 B2 节点。",
-          "tags": ["官方考证", "使馆认可", "免费样题"],
+          "tags": [
+            "官方考证",
+            "使馆认可",
+            "免费样题"
+          ],
           "is_official": true,
           "is_free": false
         },
@@ -311,7 +425,11 @@
           "url": "https://www.telc.net",
           "usage": "与歌德证书同等受驻华使馆 §16a 签证认可的权威德语考试体系（含 telc Deutsch B1 / B2 及 telc Deutsch B1-B2 Pflege 医护专项），提供免费官方样题。",
           "bme_tip": "下载免费 Übungstest 刷真题套路；注意签证仅认可 ALTE 标准官方考点（歌德 / telc / ÖSD / TestDaF）。",
-          "tags": ["官方考证", "使馆认可", "医护德语"],
+          "tags": [
+            "官方考证",
+            "使馆认可",
+            "医护德语"
+          ],
           "is_official": true,
           "is_free": false
         },
@@ -322,7 +440,11 @@
           "url": "https://www.osd.at",
           "usage": "德国驻华使馆官方签证须知明确列出的受认可德语等级证书之一（ÖSD Zertifikat B1 / B2），当歌德考位紧张时可作为高性价比备选考场。",
           "bme_tip": "考试允许携带纸质词典（视具体级别如 B2 规则而定），官网提供完整免费 Modelltest 听力与阅读样卷。",
-          "tags": ["官方考证", "使馆认可", "考位备选"],
+          "tags": [
+            "官方考证",
+            "使馆认可",
+            "考位备选"
+          ],
           "is_official": true,
           "is_free": false
         }
@@ -342,7 +464,11 @@
           "url": "https://www.kununu.com",
           "usage": "德语区最大的雇主匿名点评网站，可专门按 `Azubi`（学徒身份）过滤查看往届学徒对带教质量、加班情况、考试通过率及转正留用率的真实打分。",
           "bme_tip": "拿到面试或合同前必查！若企业总分 < 3.0 或多名 Azubi 吐槽沦为廉价杂工且无带教师傅（Ausbilder），果断避坑。",
-          "tags": ["背调排雷", "免费", "学徒真实评价"],
+          "tags": [
+            "背调排雷",
+            "免费",
+            "学徒真实评价"
+          ],
           "is_official": false,
           "is_free": true
         },
@@ -353,7 +479,12 @@
           "url": "https://www.wg-gesucht.de",
           "usage": "德国青年学徒与大学生最常用的零中介费合租公寓（WG-Zimmer）与单间直租平台。",
           "bme_tip": "守住 3–4 万 RMB 启动预算的关键：优先询问医院是否有 Personalwohnheim（员工宿舍）；若无则提前 1.5 个月在 WG-Gesucht 发德语自我介绍求租，切勿未视频看房/未抵德前向海外陌生账户汇款防诈骗！",
-          "tags": ["租房首选", "免费", "零中介费", "省押金"],
+          "tags": [
+            "租房首选",
+            "免费",
+            "零中介费",
+            "省押金"
+          ],
           "is_official": false,
           "is_free": true
         },
@@ -364,7 +495,11 @@
           "url": "https://www.immobilienscout24.de",
           "usage": "全德房源最全的房产租赁平台，适合核查目标城市真实房租水平（暖租 Warmmiete），反推税后学徒薪资是否充裕。",
           "bme_tip": "若在慕尼黑、汉堡等高房租城市读 MTR/医械岗，务必对比医院住房补贴（如慕尼黑首都津贴 München-Zulage）与周边卫星城通勤房租。",
-          "tags": ["房租核查", "主流平台", "生活成本测算"],
+          "tags": [
+            "房租核查",
+            "主流平台",
+            "生活成本测算"
+          ],
           "is_official": false,
           "is_free": true
         },
@@ -375,7 +510,12 @@
           "url": "https://jugend.dgb.de/ausbildung/beratung/dr-azubi",
           "usage": "德国工会联合会青年部（DGB-Jugend）官方运行的完全免费学徒维权在线咨询平台，24–48 小时内由专业劳动法顾问解答试用期（Probezeit）、超时工作、休假及签证捆绑违约金等纠纷。",
           "bme_tip": "任何要求你签“巨额服务费/天价违约赔偿金”的合同在德国《职业教育法》（BBiG § 12）下均属违法无效！遇到可疑条款直接上 Dr. Azubi 免费核查。",
-          "tags": ["官方工会", "免费维权", "BBiG劳动法", "防坑底牌"],
+          "tags": [
+            "官方工会",
+            "免费维权",
+            "BBiG劳动法",
+            "防坑底牌"
+          ],
           "is_official": true,
           "is_free": true
         }

@@ -1,18 +1,26 @@
-# Ausbildung-BME-Hub (德国双元制生医工个人情报中枢)
+# Ausbildung-BME-Hub v2.0 (德国双元制生医工一手元文件与岗位情报中枢)
 
-> 面向国内生物医学工程（Biomedical Engineering, BME）本科在读生的德国双元制职业培训（Ausbildung）零成本纯 DIY 申请情报导航、§16a 免自保金政策变动监控、联邦就业局对口岗位雷达与外部 AI Agent（Gemini / NotebookLM）协作中枢。
+> 面向国内生物医学工程（Biomedical Engineering, BME）本科在读生的德国双元制职业培训（Ausbildung，免 APS 审核）纯 DIY 一手官方元文件站内阅读与 Diff 系统、多版本政策历史档案馆、全德双语岗位雷达与 AI Agent 联动工作台。
 
-## 核心业务约束与风控基线 (Domain Rules)
+## 核心业务约束与风控红线 (Domain Rules)
 
-- 目标路径：德国企业/公立大学医院双元制职业培训（Ausbildung），非 Duales Studium，零中介费纯 DIY。
-- §16a 免自保金薪资红线：培训首年税前月薪 >= 1048 EUR（或净收入 >= 822 EUR），免冻结 Sperrkonto 自保金。
-- 启动资金底线：总预算控制在 30,000 – 40,000 RMB。
-- 18 个月时间轴：第 10 个月末达标德语 B1（秋招网申），第 14 个月末达标德语 B2（正式合同与签证）。
-- 核心对口方向：公立/大学医院医疗技术岗（MTR / MTL / OTA / ATA，TVAöD 高津贴）、医械工业企业岗（Mechatroniker / Elektroniker für Geräte und Systeme / Industriemechaniker / Feinwerkmechaniker，限定 Medizintechnik 领域）、高津贴保底方向（Pflegefachmann/-frau）。
+- 目标路径：德国公立/大学医院医疗技术岗（MTR / MTL / OTA / ATA）、医械工业制造岗（Mechatroniker / Elektroniker für Geräte und Systeme）、临床护理保底岗（Pflegefachmann/-frau）；拒绝收费中介与低薪作坊。
+- §16a 免自保金薪资红线：首年税前月薪 >= 1048 EUR（参考净收入 >= 822–992 EUR），达标免开冻结自保金账户（Sperrkonto）。
+- 极限启动资金锁死：30,000 – 40,000 RMB（德语考证 8k-11k / 公证签证机票 6k-8k / 落地首月生存底仓 16k-21k RMB）。
+- 18 个月备战节点：M10 考出德语 B1 抢秋招网申 -> M14 考出德语 B2 换正式合同 -> M15-18 办妥 BA 预批与 Auslandsportal 电子递签。
 
 ## Agent 可读静态情报接口 (Static Intelligence Endpoints)
 
-- [最新结构化情报周报 (Markdown)](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/exports/latest_briefing.md): 汇总最新 §16a 签证与 TVAöD 薪资监控结论、本期高匹配 BME 双元制岗位清单及阶段行动建议，适合直接导入 NotebookLM 或喂给 Gemini Gem 做参谋复盘。
-- [BME 双元制岗位雷达数据库 (JSON, 当前 83 条)](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/data/jobs.json): 对接德国联邦就业局 Jobsuche API (angebotsart=4) 并经 Gemini 清洗的结构化岗位列表，包含 `category`、`is_public_or_major`、`bme_match_score` (1-10)、`stipend_safety_note`、`zh_summary` 及 `data_origin` (`sample` / `live`)。
-- [政策与集体薪资变动监控日志 (JSON)](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/data/policy_updates.json): 针对德国驻华使馆 §16a 页面、Make it in Germany、Öffentlicher-Dienst.Info (TVAöD) 及 BIBB 的网页快照哈希状态与中文影响评估时间线。
-- [六大官方一手 DIY 渠道门户库 (JSON, 共 29 个入口)](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/data/resources.json): 权威官方签证/认证门户、薪资条例库、免费职位平台、VUD/BVMed/SPECTARIS 医械直投名录、免费德语课程及工会维权入口。
+- [最新结构化情报周报 (Markdown)](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/exports/latest_briefing.md): 汇总最新红线核查、政策修订要点与 Top 12 高梯度双语岗位，可直接导入 NotebookLM 或喂给 Gemini 订阅。
+- [官方一手元文件库总索引 (JSON, 共 8 份核心文件)](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/docs/index.json):
+  - [德国驻华使领馆《职业培训签证申请须知（§ 16a AufenthG）》及法定原文](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/docs/parsed/diplo-china-16a.json) | [存档原件 PDF](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/docs/files/diplo-china-16a-merkblatt.pdf)
+  - [德国外交部 Auslandsportal 线上电子递签材料清单与预审流程规范](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/docs/parsed/auslandsportal-guide.json) | [存档原件 PDF](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/docs/files/auslandsportal-16a-checklist.pdf)
+  - [TVAöD & TVA-L 公立与大学附属医院学徒集体薪资表（2026–2028 实盘对照）](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/docs/parsed/tvaoed-tval-tarif.json) | [存档原件 PDF](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/docs/files/tvaoed-tval-azubi-2026.pdf)
+  - [BIBB 联邦学徒津贴统计与五大对口职业（MTBG / ATA-OTA-G / BBiG）法定培训大纲](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/docs/parsed/bibb-ausbildung-ordnungen.json) | [存档原件 PDF](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/docs/files/bibb-mtbg-bbig-ausbildungsordnung.pdf)
+  - [Make it in Germany 联邦政府门户：职业培训签证与德国雇主招录科普指南](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/docs/parsed/make-it-in-germany-16a.json) | [存档原件 PDF](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/docs/files/make-it-in-germany-16a-leitfaden.pdf)
+  - [Anabin 数据库 & 各联邦州学校毕业证等效认证（Schulabschluss-Anerkennung）实操指引](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/docs/parsed/anabin-anerkennung-guide.json) | [存档原件 PDF](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/docs/files/anabin-schulabschluss-anerkennung.pdf)
+  - [【中长期跟踪】德国《国籍法》StAG §10 五年入籍与《居留法》§18c 两年永居法定条款](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/docs/parsed/stag-10-einbuergerung.json) | [存档原件 PDF](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/docs/files/stag-10-einbuergerung-2025.pdf)
+  - [【中长期跟踪】居留法 §18a 技术工签、§30 配偶团聚规范与新西兰绿名单跨国备选档案](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/docs/parsed/aufenthg-18a-familiennachzug.json) | [存档原件 PDF](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/docs/files/aufenthg-18a-familiennachzug.pdf)
+- [多版本政策历史档案馆索引 (JSON, 共 19 份历史快照)](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/archive/policies/index.json): 按 `archive/policies/<source_id>/<YYYY-MM-DD>.json` 存储每次政策/薪资变动的完整历史快照与逐行 Diff。
+- [全德 BME 双元制真实岗位索引库 (JSON, 当前有效 869 条, 0 假数据)](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/data/jobs.json): 包含全字段德中双语职位/雇主/城市州邮编、实标薪资 vs 协议参考薪资、§16a 红线安全差额与四维梯度评分；完整岗位职责/要求/福利与德语招工全文按 `detail_shard` 存于 `https://crazy486.github.io/Ausbildung-BME-Intel-Hub/data/jobs_details/shard_0.json` 至 `shard_f.json`。
+- [六大官方一手 DIY 渠道门户目录 (JSON, 共 29 个权威入口)](https://crazy486.github.io/Ausbildung-BME-Intel-Hub/data/resources.json): 与站内官方文件库双向关联。

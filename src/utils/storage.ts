@@ -5,6 +5,8 @@ const STORAGE_KEYS = {
   PREP_START_DATE: 'bme_hub_prep_start_date_v1',
   READ_POLICY_IDS: 'bme_hub_read_policy_ids_v1',
   CRM_ITEMS: 'bme_hub_crm_items_v1',
+  DOC_CHECKLIST_IDS: 'bme_hub_doc_checklist_v2',
+  THEME_MODE: 'bme_hub_theme_mode_v2',
 } as const;
 
 const ALLOWED_JOB_CATEGORIES: JobCategory[] = ['MTR', 'MTL', 'OTA-ATA', '医械工业', '护理', '其他'];
@@ -68,6 +70,43 @@ export function saveCrmItems(items: CrmItem[]): void {
   }
 }
 
+export function loadDocChecklistIds(): string[] {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEYS.DOC_CHECKLIST_IDS);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed.filter((x): x is string => typeof x === 'string') : [];
+  } catch {
+    return [];
+  }
+}
+
+export function saveDocChecklistIds(ids: string[]): void {
+  try {
+    localStorage.setItem(STORAGE_KEYS.DOC_CHECKLIST_IDS, JSON.stringify(Array.from(new Set(ids))));
+  } catch {
+    // ignore
+  }
+}
+
+export function loadThemeMode(): 'light' | 'dark' {
+  try {
+    const saved = localStorage.getItem(STORAGE_KEYS.THEME_MODE);
+    if (saved === 'dark' || saved === 'light') return saved;
+  } catch {
+    // ignore
+  }
+  return 'light';
+}
+
+export function saveThemeMode(mode: 'light' | 'dark'): void {
+  try {
+    localStorage.setItem(STORAGE_KEYS.THEME_MODE, mode);
+  } catch {
+    // ignore
+  }
+}
+
 export function createCrmItemFromJob(job: JobItem): CrmItem {
   const now = new Date().toISOString();
   return {
@@ -75,16 +114,16 @@ export function createCrmItemFromJob(job: JobItem): CrmItem {
     jobId: job.id,
     title_de: job.title_de,
     title_zh: job.title_zh,
-    employer: job.employer,
-    city: job.city,
-    state: job.state,
+    employer: `${job.employer}（${job.employer_zh}）`,
+    city: `${job.city} (${job.city_zh})`,
+    state: `${job.state} (${job.state_zh})`,
     category: job.category,
     url: job.url,
     stage: '待研究',
-    languageNote: job.german_req_hint || '目标 B2（网申 B1+在读证明）',
-    confirmedBruttoEur: job.estimated_brutto_eur,
+    languageNote: job.german_req_hint || 'M10 考出 B1 网申 -> M14 考出 B2 换正式合同',
+    confirmedBruttoEur: job.y1_brutto_eur ?? job.estimated_brutto_eur,
     notes: job.stipend_safety_note,
-    dataOrigin: job.data_origin,
+    dataOrigin: 'live',
     addedAt: now,
     updatedAt: now,
   };
