@@ -1,10 +1,10 @@
 {
   "meta": {
     "version": "2.0.0",
-    "updated_at": "2026-12-19T03:58:44Z",
+    "updated_at": "2026-12-22T07:15:54Z",
     "total_sources": 8,
-    "total_snapshots": 19,
-    "total_change_events": 11
+    "total_snapshots": 20,
+    "total_change_events": 12
   },
   "sources": [
     {
@@ -95,9 +95,9 @@
       "focus_metric": "TVAöD 首年 1,368.26 € (护理 1,490.69 €)；TVA-L 医疗首年 1,340.74 € (2027.03 起 1,400.74 €)",
       "fetch_mode": "auto_live",
       "fetch_mode_label": "公开薪资库实时自动巡检（ISO-8859-1 无损解码）",
-      "latest_date": "2026-12-19",
-      "latest_hash": "c88c92d12a152771",
-      "version_count": 3,
+      "latest_date": "2026-12-22",
+      "latest_hash": "d83f287f93103247",
+      "version_count": 4,
       "versions": [
         {
           "date": "2025-04-01",
@@ -122,6 +122,14 @@
           "content_hash": "c88c92d12a152771",
           "summary_zh": "线上核验确认 TVAöD 与 TVA-L 2026–2028 表格数据完全稳定，并修复旧版采集器德语变音符编码噪声。",
           "snapshot_path": "archive/policies/tvaoed-tval-tarif/2026-12-19.json"
+        },
+        {
+          "date": "2026-12-22",
+          "version_label": "2026-12-22 自动巡检实质变更快照",
+          "risk_level": "low",
+          "content_hash": "d83f287f93103247",
+          "summary_zh": "快照哈希与行级比对器捕获到官方条文或薪资数字发生实质变动，已自动存入多版本历史档案馆。",
+          "snapshot_path": "archive/policies/tvaoed-tval-tarif/2026-12-22.json"
         }
       ]
     },
@@ -305,6 +313,24 @@
     }
   ],
   "events": [
+    {
+      "id": "POL-DIFF-20261222071617-tvaoed-tval-tarif",
+      "source_id": "tvaoed-tval-tarif",
+      "doc_id": "tvaoed-tval-tarif",
+      "source_name": "TVAöD & TVA-L · 公立与大学医院学徒集体薪资表（2026–2028）",
+      "source_url": "https://oeffentlicher-dienst.info/tvoed/bund/azubi.html",
+      "detected_at": "2026-12-22T07:15:54Z",
+      "date": "2026-12-22",
+      "previous_date": "2026-12-19",
+      "risk_level": "low",
+      "data_origin": "live_diff",
+      "ai_status": "rule_fallback:no_api_key",
+      "zh_title": "检测到「TVAöD & TVA-L · 公立与大学医院学徒集体薪资表（2026–2028）」官方源实质内容更新",
+      "zh_change_summary": "快照哈希与行级比对器捕获到官方条文或薪资数字发生实质变动，已自动存入多版本历史档案馆。",
+      "bme_impact_assessment": "请核对红绿 Diff 中是否涉及 §16a 免自保金线（≥ 1048 € 税前）、TVAöD/TVA-L 首年津贴或递签清单调整。",
+      "action_required": "前往「政策历史档案」对比前后快照，或复制 Diff 交由 Gemini 参谋深度解读。",
+      "diff_preview": "--- previous_live_snapshot\n+++ current_live_snapshot\n@@ -1,25 +1,2 @@\n-Öffentlicher-Dienst.Info - TVoeD - Auszubildende\n-TVöD\n-Bund\n-Archiv\n-Tarifverträge\n-Kommunen\n-TVöD-SuE\n-TVöD-P\n-TVöD-S\n-TVöD-E/F/V\n-TV-N\n-TV-V\n-TV-Autobahn\n-Tarifrunden\n-TV-L, TV-H\n-Beamte\n-Ärzte\n-Kirchen, Wohlfahrt\n-Sozialversicherungen\n-weitere Tarifverträge\n-Stellenanzeigen\n-Service\n-Forum\n TVöD\n Bund\n@@ -111,29 +88,7 @@\n 1820,36 €\n 1895,36 €\n--->\n \n ---\n \n-Öffentlicher-Dienst.Info - TVA-L BBiG- Auszubildende\n-TVöD\n-TV-L, TV-H\n-TV-L allgemein\n-Archiv\n-Tarifverträge\n-TV-L KR\n-TV-L S\n-TV-L Ärzte\n-TV-L Fahrer\n-TV-H Hessen\n-AT\n-Tarifrunden\n-Beamte\n-Ärzte\n-Kirchen, Wohlfahrt\n-Sozialversicherungen\n-weitere Tarifverträge\n-Stellenanzeigen\n-Service\n-Forum\n TVöD\n TV-L, TV-H\n@@ -287,3 +242,2 @@\n TVdS-L nach Ausbildung Pflege\n 1810,00 €\n--->"
+    },
     {
       "id": "ARCH-diplo-china-16a-2026-12-19",
       "source_id": "diplo-china-16a",

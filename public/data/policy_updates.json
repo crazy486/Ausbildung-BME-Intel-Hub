@@ -1,8 +1,8 @@
 {
   "meta": {
-    "last_checked_at": "2026-12-19T03:58:44Z",
-    "overall_status": "normal",
-    "overall_status_label": "8 大核心官方信源监控正常 · §16a 免自保金红线 ≥ 1,048 € 税前",
+    "last_checked_at": "2026-12-22T07:15:54Z",
+    "overall_status": "changed",
+    "overall_status_label": "检测到 1 项官方政策/薪资新修订 · 已存入历史档案馆",
     "redline_brutto_eur": 1048,
     "redline_netto_eur": 822,
     "redline_netto_upper_eur": 992,
@@ -20,9 +20,9 @@
       "watch_url": "https://www.gesetze-im-internet.de/aufenthg_2004/__16a.html",
       "focus_metric": "免自保金最低月薪线：≥ 1,048 € 税前 / ≥ 822–992 € 净额；BA 预批与 B1/B2 语言要求",
       "fetch_mode": "auto_live",
-      "last_checked_at": "2026-12-19T03:58:44Z",
-      "last_status": "unchanged",
-      "content_hash": "c7c7b3557b9fc396",
+      "last_checked_at": "2026-12-22T07:15:54Z",
+      "last_status": "unreachable",
+      "content_hash": "971efd2f092ff60c",
       "version_count": 3
     },
     {
@@ -35,7 +35,7 @@
       "watch_url": "https://digital.diplo.de",
       "focus_metric": "线上材料预审清单、IHK/HWK 备案合同上传要求与签证中心录指纹衔接",
       "fetch_mode": "curated_waf_shielded",
-      "last_checked_at": "2026-12-19T03:58:44Z",
+      "last_checked_at": "2026-12-22T07:15:54Z",
       "last_status": "curated_waf_shielded",
       "content_hash": "c5621acd8c91f433",
       "version_count": 2
@@ -50,10 +50,10 @@
       "watch_url": "https://oeffentlicher-dienst.info/tvoed/bund/azubi.html",
       "focus_metric": "TVAöD 首年 1,368.26 € (护理 1,490.69 €)；TVA-L 医疗首年 1,340.74 € (2027.03 起 1,400.74 €)",
       "fetch_mode": "auto_live",
-      "last_checked_at": "2026-12-19T03:58:44Z",
-      "last_status": "unchanged",
-      "content_hash": "c39cc4f18ae7d045",
-      "version_count": 3
+      "last_checked_at": "2026-12-22T07:15:54Z",
+      "last_status": "changed",
+      "content_hash": "d83f287f93103247",
+      "version_count": 4
     },
     {
       "id": "bibb-ausbildung-ordnungen",
@@ -65,9 +65,9 @@
       "watch_url": "https://www.gesetze-im-internet.de/mtbg/__1.html",
       "focus_metric": "MTR/MTL 医疗技术法许可条款、全国集体协议均薪与机电/电子三年大纲",
       "fetch_mode": "auto_live",
-      "last_checked_at": "2026-12-19T03:58:44Z",
-      "last_status": "unchanged",
-      "content_hash": "f1a50fc00e9ecf25",
+      "last_checked_at": "2026-12-22T07:15:54Z",
+      "last_status": "unreachable",
+      "content_hash": "fef42f39c75d219e",
       "version_count": 2
     },
     {
@@ -80,7 +80,7 @@
       "watch_url": "https://www.make-it-in-germany.com/de/visum-aufenthalt/arten/berufsausbildung",
       "focus_metric": "每周 20 小时独立兼职权、BA Vorabzustimmung 加急预批流程与非欧盟雇主科普",
       "fetch_mode": "curated_waf_shielded",
-      "last_checked_at": "2026-12-19T03:58:44Z",
+      "last_checked_at": "2026-12-22T07:15:54Z",
       "last_status": "curated_waf_shielded",
       "content_hash": "49c17cffb42f92b1",
       "version_count": 2
@@ -95,7 +95,7 @@
       "watch_url": "https://anabin.kmk.org",
       "focus_metric": "MTR/MTL/OTA 医院学校必备的州级中等学历等效认定周期（4–8 周）与海牙认证",
       "fetch_mode": "curated_waf_shielded",
-      "last_checked_at": "2026-12-19T03:58:44Z",
+      "last_checked_at": "2026-12-22T07:15:54Z",
       "last_status": "curated_waf_shielded",
       "content_hash": "620dd8b93005cfc4",
       "version_count": 2
@@ -110,9 +110,9 @@
       "watch_url": "https://www.gesetze-im-internet.de/stag/__10.html",
       "focus_metric": "2025.10 废除 3 年极速入籍后现行 5 年常规入籍（3年§16a + 2年§18a）与本土毕业 2 年永居",
       "fetch_mode": "auto_live",
-      "last_checked_at": "2026-12-19T03:58:44Z",
-      "last_status": "unchanged",
-      "content_hash": "8826c37b2845a130",
+      "last_checked_at": "2026-12-22T07:15:54Z",
+      "last_status": "unreachable",
+      "content_hash": "00988eafbf6e5d05",
       "version_count": 3
     },
     {
@@ -125,13 +125,31 @@
       "watch_url": "https://www.gesetze-im-internet.de/aufenthg_2004/__18a.html",
       "focus_metric": "§16a 与 §18a 配偶团聚收入/住房/A1豁免对比，及德国护照衔接新西兰 WHV / Tier 1 绿名单",
       "fetch_mode": "auto_live",
-      "last_checked_at": "2026-12-19T03:58:44Z",
-      "last_status": "unchanged",
-      "content_hash": "0c45cf87b87fb17b",
+      "last_checked_at": "2026-12-22T07:15:54Z",
+      "last_status": "unreachable",
+      "content_hash": "efb1afa6be46d1ea",
       "version_count": 2
     }
   ],
   "updates": [
+    {
+      "id": "POL-DIFF-20261222071617-tvaoed-tval-tarif",
+      "source_id": "tvaoed-tval-tarif",
+      "doc_id": "tvaoed-tval-tarif",
+      "source_name": "TVAöD & TVA-L · 公立与大学医院学徒集体薪资表（2026–2028）",
+      "source_url": "https://oeffentlicher-dienst.info/tvoed/bund/azubi.html",
+      "detected_at": "2026-12-22T07:15:54Z",
+      "date": "2026-12-22",
+      "previous_date": "2026-12-19",
+      "risk_level": "low",
+      "data_origin": "live_diff",
+      "ai_status": "rule_fallback:no_api_key",
+      "zh_title": "检测到「TVAöD & TVA-L · 公立与大学医院学徒集体薪资表（2026–2028）」官方源实质内容更新",
+      "zh_change_summary": "快照哈希与行级比对器捕获到官方条文或薪资数字发生实质变动，已自动存入多版本历史档案馆。",
+      "bme_impact_assessment": "请核对红绿 Diff 中是否涉及 §16a 免自保金线（≥ 1048 € 税前）、TVAöD/TVA-L 首年津贴或递签清单调整。",
+      "action_required": "前往「政策历史档案」对比前后快照，或复制 Diff 交由 Gemini 参谋深度解读。",
+      "diff_preview": "--- previous_live_snapshot\n+++ current_live_snapshot\n@@ -1,25 +1,2 @@\n-Öffentlicher-Dienst.Info - TVoeD - Auszubildende\n-TVöD\n-Bund\n-Archiv\n-Tarifverträge\n-Kommunen\n-TVöD-SuE\n-TVöD-P\n-TVöD-S\n-TVöD-E/F/V\n-TV-N\n-TV-V\n-TV-Autobahn\n-Tarifrunden\n-TV-L, TV-H\n-Beamte\n-Ärzte\n-Kirchen, Wohlfahrt\n-Sozialversicherungen\n-weitere Tarifverträge\n-Stellenanzeigen\n-Service\n-Forum\n TVöD\n Bund\n@@ -111,29 +88,7 @@\n 1820,36 €\n 1895,36 €\n--->\n \n ---\n \n-Öffentlicher-Dienst.Info - TVA-L BBiG- Auszubildende\n-TVöD\n-TV-L, TV-H\n-TV-L allgemein\n-Archiv\n-Tarifverträge\n-TV-L KR\n-TV-L S\n-TV-L Ärzte\n-TV-L Fahrer\n-TV-H Hessen\n-AT\n-Tarifrunden\n-Beamte\n-Ärzte\n-Kirchen, Wohlfahrt\n-Sozialversicherungen\n-weitere Tarifverträge\n-Stellenanzeigen\n-Service\n-Forum\n TVöD\n TV-L, TV-H\n@@ -287,3 +242,2 @@\n TVdS-L nach Ausbildung Pflege\n 1810,00 €\n--->"
+    },
     {
       "id": "ARCH-diplo-china-16a-2026-12-19",
       "source_id": "diplo-china-16a",

@@ -1,26 +1,3 @@
-Öffentlicher-Dienst.Info - TVoeD - Auszubildende
-TVöD
-Bund
-Archiv
-Tarifverträge
-Kommunen
-TVöD-SuE
-TVöD-P
-TVöD-S
-TVöD-E/F/V
-TV-N
-TV-V
-TV-Autobahn
-Tarifrunden
-TV-L, TV-H
-Beamte
-Ärzte
-Kirchen, Wohlfahrt
-Sozialversicherungen
-weitere Tarifverträge
-Stellenanzeigen
-Service
-Forum
 TVöD
 Bund
 Archiv
@@ -110,31 +87,9 @@ Erzieher
 Kinderpfleger
 1820,36 €
 1895,36 €
--->
 
 ---
 
-Öffentlicher-Dienst.Info - TVA-L BBiG- Auszubildende
-TVöD
-TV-L, TV-H
-TV-L allgemein
-Archiv
-Tarifverträge
-TV-L KR
-TV-L S
-TV-L Ärzte
-TV-L Fahrer
-TV-H Hessen
-AT
-Tarifrunden
-Beamte
-Ärzte
-Kirchen, Wohlfahrt
-Sozialversicherungen
-weitere Tarifverträge
-Stellenanzeigen
-Service
-Forum
 TVöD
 TV-L, TV-H
 TV-L allgemein
@@ -286,4 +241,3 @@ TVdS-L nach Ausbildung Gesundheit
 1680,00 €
 TVdS-L nach Ausbildung Pflege
 1810,00 €
--->
