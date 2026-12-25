@@ -1,7 +1,7 @@
 # Ausbildung-BME-Hub v2.0 · 留德双元制（BME）一手情报周报
 
-> **编译时间**：2026-12-22 07:17 UTC
-> **岗位池规模**：全德有效实抓岗位 **878 条**（近 7 日新增 **80 条** · 原文实标津贴 **237 条** · 提供员工宿舍 **78 条** · 0 假数据）
+> **编译时间**：2026-12-25 07:20 UTC
+> **岗位池规模**：全德有效实抓岗位 **887 条**（近 7 日新增 **85 条** · 原文实标津贴 **245 条** · 提供员工宿舍 **80 条** · 0 假数据）
 > **元文件库状态**：已站内归档 **8 份**官方一手源文件（含存档 PDF 与双语红绿 Diff）
 > **申请人画像**：国内生物医学工程（BME）本科在读 · 18 个月毕业倒计时 · 零中介纯 DIY 申请企业/公立医院双元制（Ausbildung）
 
@@ -16,7 +16,7 @@
   - **公证认证、签证与单程机票**：`6,000 – 8,000 元`（学历公证与海牙认证 Apostille、75 € D 类签证费、入境医保与机票）
   - **落地首月生存底仓（不可动用）**：`16,000 – 21,000 元`（折合 2,000 – 2,600 €，覆盖月底发薪前房租押金 Kaution 与首月生活费）
 - **18 个月节奏与实习纪律**：第 10 月末考出 **B1** 抢跑秋招网申 → 第 14 月末拿下 **B2** 换正式合同；寒暑假仅安排 2–4 周短期见习（`Schnupperpraktikum`），绝不因长实习打断每日 3 小时德语投入。
-- **政策监控状态**：检测到 1 项官方政策/薪资新修订 · 已存入历史档案馆
+- **政策监控状态**：8 大核心官方信源监控正常 · §16a 免自保金红线 ≥ 1,048 € 税前
 
 ---
 
@@ -57,6 +57,7 @@
 | **9.4/10** | `MTR` | [Ausbildung zum Medizinischen Technologen für Radiologie (MT-R) (m/w/d) September 2027](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003668028-S)<br/>放射医学技术员（MTR）双元制职业培训（2027 届） | **Universitätsklinikum Essen**<br/>埃森大学附属医院<br/>📍 45147 Essen, Nordrhein-Westfalen（埃森，北莱茵-威斯特法伦州） | **1,341 €**<br/>`集体协议参考薪资` | 🟢 +293 €<br/>提供宿舍 · 年终津贴 |
 | **9.3/10** | `MTL` | [Ausbildung MTL - Medizinische Technologie für Laboratoriumsanalytik (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003630862-S)<br/>医学检验分析技术员（MTL）双元制职业培训（2027 届） | **Universitätsklinikum Ulm Akademie für Gesundheitsberufe**<br/>乌尔姆大学附属医院<br/>📍 89079 Ulm, Baden-Württemberg（乌尔姆，巴登-符腾堡州） | **1,341 €**<br/>`集体协议参考薪资` | 🟢 +293 €<br/>提供宿舍 · 交通票补贴 |
 | **9.3/10** | `MTL` | [Ausbildung zum Medizinischen Technologen für Laboratoriumsanalytik (MT-L) (m/w/d) Oktober 2027](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003668079-S)<br/>医学检验分析技术员（MTL）双元制职业培训（2027 届） | **Universitätsklinikum Essen**<br/>埃森大学附属医院<br/>📍 45147 Essen, Nordrhein-Westfalen（埃森，北莱茵-威斯特法伦州） | **1,341 €**<br/>`集体协议参考薪资` | 🟢 +293 €<br/>提供宿舍 · 年终津贴 |
+| **9.2/10** | `MTR` | [Ausbildung zum Medizinischen Technologen für Radiologie / MTR (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004199586-S)<br/>放射医学技术员（MTR）双元制职业培训（2027 届） | **Klinikum und Seniorenzentrum Itzehoe ZV des Kreises Steinburg und der Stadt IZ**<br/>伊策霍县立公立医院集团<br/>📍 25524 Itzehoe, Schleswig-Holstein（伊策霍，石勒苏益格-荷尔斯泰因州） | **1,365 €**<br/>`招工原文实标津贴` | 🟢 +317 €<br/>提供宿舍 · 交通票补贴 |
 | **9.2/10** | `MTR` | [Ausbildungsplätze zum/zur Medizinischen Technologen/Medizinische Technologin für Radiologie (w/m/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-92e51421-608e-455b--S)<br/>放射医学技术员（MTR）双元制职业培训（2027 届） | **Uniklinik RWTH Aachen**<br/>亚琛大学附属医院<br/>📍 52062 Aachen, Nordrhein-Westfalen（亚琛，北莱茵-威斯特法伦州） | **1,341 €**<br/>`集体协议参考薪资` | 🟢 +293 €<br/>提供宿舍 · 交通票补贴 |
 | **9.2/10** | `MTR` | [Ausbildung 2027 - Medizinischer Technologe Radiologie - MTR (m/w/d)](https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1208088986-S)<br/>放射医学技术员（MTR）双元制职业培训（2027 届） | **Universitätsklinikum Gießen und Marburg GmbH**<br/>吉森大学附属医院<br/>📍 35392 Gießen, Hessen（吉森，黑森州） | **1,341 €**<br/>`集体协议参考薪资` | 🟢 +293 €<br/>提供宿舍 |
 | **9.1/10** | `OTA-ATA` | [Ausbildung zum Operationstechnischen Assistenten (OTA) (m/w/d) 2027](https://www.arbeitsagentur.de/jobsuche/jobdetail/12951-2be5f583-cb4d-4f66--S)<br/>手术室技术助理（OTA）双元制职业培训（2027 届） | **ukrb Universitätsklinikum Ruppin-Brandenburg**<br/>新鲁平大学附属医院<br/>📍 16816 Neuruppin, Brandenburg（新鲁平，勃兰登堡州） | **1,490 €**<br/>`招工原文实标津贴` | 🟢 +442 €<br/>提供宿舍 · 年终津贴 |
@@ -64,7 +65,6 @@
 | **9.1/10** | `MTR` | [Auszubildende zum Medizinischen Technologen für Radiologie MT-...](https://www.arbeitsagentur.de/jobsuche/jobdetail/16508-6rsuccvib3-S)<br/>放射医学技术员（MTR）双元制职业培训（2027 届） | **Universitätsklinikum Regensburg**<br/>雷根斯堡大学附属医院<br/>📍 93053 Regensburg, Bayern（雷根斯堡，巴伐利亚州） | **1,400 €**<br/>`招工原文实标津贴` | 🟢 +352 €<br/>年终津贴 |
 | **9.1/10** | `MTR` | [Ausbildung zum Medizinischen Technologen (m/w/d) für Radiologie](https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1207886141-S)<br/>放射医学技术员（MTR）双元制职业培训（2027 届） | **Universitätsklinikum Würzburg**<br/>维尔茨堡大学附属医院<br/>📍 97080 Würzburg, Bayern（维尔茨堡，巴伐利亚州） | **1,340 €**<br/>`招工原文实标津贴` | 🟢 +292 € |
 | **9.0/10** | `MTR` | [Ausbildung 2027 - Medizinischer Technologe (m/w/d) für Radiologie](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003717789-S)<br/>放射医学技术员（MTR）双元制职业培训（2027 届） | **Suedharz Klinikum Nordhausen g GmbH**<br/>诺德豪森市立/区域公立综合医院<br/>📍 99734 Nordhausen, Thüringen（诺德豪森，图林根州） | **1,300 €**<br/>`招工原文实标津贴` | 🟢 +252 €<br/>提供宿舍 · 年终津贴 |
-| **9.0/10** | `MTL` | [Ausbildung zum Medizinischen Technologen (m/w/d) für Laboratoriumsanalytik](https://www.arbeitsagentur.de/jobsuche/jobdetail/10000-1207577541-S)<br/>医学检验分析技术员（MTL）双元制职业培训（2027 届） | **Universitätsklinikum Würzburg**<br/>维尔茨堡大学附属医院<br/>📍 97080 Würzburg, Bayern（维尔茨堡，巴伐利亚州） | **1,340 €**<br/>`招工原文实标津贴` | 🟢 +292 € |
 
 ---
 
